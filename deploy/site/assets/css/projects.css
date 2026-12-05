@@ -1,0 +1,65 @@
+/* Other Projects page. Every rule is scoped to #view-projects. */
+#view-projects .page-hero .container { padding: 96px 24px 88px; }
+#view-projects .page-hero h1 { font-size: clamp(3.6rem, 8vw, 6.5rem); margin-bottom: 24px; }
+#view-projects .lead { margin: 0; max-width: 42rem; font-size: clamp(1.7rem, 2.6vw, 2.2rem); line-height: 1.25; }
+#view-projects .tag { margin: 0 0 10px; font-size: 1.5rem; line-height: 1; color: var(--accent); }
+#view-projects .prose.gap { margin-top: 20px; }
+#view-projects .actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 36px; }
+
+/* slideshow */
+#view-projects .slideshow { margin-top: 44px; outline: none; }
+#view-projects .frame {
+  position: relative;
+  aspect-ratio: var(--ar, 16 / 9);
+  padding: 14px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 18px;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
+#view-projects .slideshow:focus-visible .frame { border-color: var(--red); }
+#view-projects .slide { position: absolute; inset: 14px; margin: 0; opacity: 0; visibility: hidden; transition: opacity 0.5s var(--ease), visibility 0.5s; }
+#view-projects .slide.is-active { opacity: 1; visibility: visible; }
+#view-projects .slide img { width: 100%; height: 100%; object-fit: contain; border-radius: 8px; display: block; }
+
+#view-projects .arrow {
+  position: absolute;
+  top: 50%;
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  color: #fff;
+  background: rgba(18, 10, 36, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 50%;
+  cursor: pointer;
+  transform: translateY(-50%);
+  transition: background-color 0.3s var(--ease), border-color 0.3s var(--ease);
+}
+#view-projects .arrow.prev { left: -14px; }
+#view-projects .arrow.next { right: -14px; }
+#view-projects .arrow:hover, #view-projects .arrow:focus-visible { background: var(--red-btn); border-color: var(--red-btn); }
+#view-projects .arrow svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+
+#view-projects .bar-row { display: flex; align-items: center; gap: 18px; margin-top: 16px; flex-wrap: wrap; }
+#view-projects .cap { margin: 0; flex: 1 1 18rem; font-size: 1.5rem; line-height: 1.2; white-space: pre; }
+#view-projects .dots { display: flex; gap: 8px; }
+#view-projects .dot { width: 9px; height: 9px; border-radius: 50%; background: rgba(255, 255, 255, 0.28); transition: background-color 0.3s var(--ease), transform 0.3s var(--ease); }
+#view-projects .dot.on { background: var(--red); transform: scale(1.25); }
+#view-projects .full { font-size: 1.35rem; color: rgba(255, 255, 255, 0.7); text-decoration: underline; text-underline-offset: 3px; }
+#view-projects .full:hover { color: #fff; }
+
+@media (max-width: 700px) {
+  #view-projects .frame { padding: 8px; border-radius: 14px; }
+  #view-projects .slide { inset: 8px; }
+  #view-projects .arrow { width: 40px; height: 40px; }
+  #view-projects .arrow.prev { left: 6px; }
+  #view-projects .arrow.next { right: 6px; }
+  #view-projects .cap { white-space: normal; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #view-projects .slide { transition: none; }
+}
