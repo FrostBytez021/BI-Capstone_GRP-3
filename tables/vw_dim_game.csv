@@ -1,0 +1,991 @@
+﻿app_id,name,is_paid,price_tier,release_date,release_year,metacritic_score,controller_support,achievements_total,windows,mac,linux,n_languages,first_listed_genre,genres_all,developer,publisher,rating_eligible
+10,Counter-Strike,1,<$10,2000-11-01,2000,88.0,none,0,1,1,1,8,Action,Action,Valve,Valve,1
+20,Team Fortress Classic,1,<$10,1999-04-01,1999,,none,0,1,1,1,9,Action,Action,Valve,Valve,1
+30,Day of Defeat,1,<$10,2003-05-01,2003,79.0,none,0,1,1,1,5,Action,Action,Valve,Valve,1
+40,Deathmatch Classic,1,<$10,2001-06-01,2001,,none,0,1,1,1,9,Action,Action,Valve,Valve,1
+50,Half-Life: Opposing Force,1,<$10,1999-11-01,1999,,none,0,1,1,1,4,Action,Action,Gearbox Software,Valve,1
+70,Half-Life,1,<$10,1998-11-19,1998,96.0,full,0,1,1,1,8,Action,Action,Valve,Valve,1
+80,Counter-Strike: Condition Zero,1,<$10,2004-03-01,2004,65.0,none,0,1,1,1,8,Action,Action,Valve,Valve,1
+100,Counter-Strike: Condition Zero,1,<$10,2004-03-01,2004,65.0,none,0,1,1,1,8,Action,Action,Valve,Valve,1
+130,Half-Life: Blue Shift,1,<$10,2001-06-01,2001,71.0,none,0,1,1,1,3,Action,Action,Gearbox Software,Valve,1
+220,Half-Life 2,1,<$10,2004-11-16,2004,96.0,full,69,1,0,1,27,Action,Action,Valve,Valve,1
+240,Counter-Strike: Source,1,<$10,2004-11-01,2004,88.0,none,147,1,0,1,12,Action,Action,Valve,Valve,1
+280,Half-Life: Source,1,<$10,2004-06-01,2004,,none,0,1,1,1,11,Action,Action,Valve,Valve,1
+300,Day of Defeat: Source,1,<$10,2010-07-12,2010,80.0,none,54,1,0,1,1,Action,Action,Valve,Valve,1
+320,Half-Life 2: Deathmatch,1,$10-19.99,2004-11-01,2004,,none,0,1,0,1,1,Action,Action,Valve,Valve,1
+340,Half-Life 2: Lost Coast,1,$10-19.99,2005-10-27,2005,,none,0,1,0,1,9,Action,Action,Valve,Valve,1
+360,Half-Life Deathmatch: Source,1,<$10,2006-05-01,2006,,none,0,1,0,1,1,Action,Action,Valve,Valve,1
+380,Half-Life 2: Episode One,1,$10-19.99,2006-06-01,2006,87.0,full,13,1,0,1,18,Action,Action,Valve,Valve,1
+400,Portal,1,<$10,2007-10-10,2007,90.0,full,15,1,0,1,27,Action,Action,Valve,Valve,1
+420,Half-Life 2: Episode Two,1,$10-19.99,2007-10-10,2007,90.0,full,23,1,0,1,17,Action,Action,Valve,Valve,1
+440,Team Fortress 2,0,Free,2007-10-10,2007,92.0,none,520,1,0,1,27,Action,"Action, Free To Play",Valve,Valve,1
+500,Left 4 Dead,1,<$10,2008-11-17,2008,89.0,full,73,1,0,0,28,Action,Action,Valve,Valve,1
+550,Left 4 Dead 2,1,<$10,2009-11-16,2009,89.0,full,101,1,0,1,28,Action,Action,Valve,Valve,1
+620,Portal 2,1,<$10,2011-04-18,2011,95.0,full,51,1,0,1,27,Action,"Action, Adventure",Valve,Valve,1
+630,Alien Swarm,0,Free,2010-07-19,2010,77.0,none,66,1,0,0,1,Action,"Action, Free To Play",Valve,Valve,1
+730,Counter-Strike 2,0,Free,2012-08-21,2012,,none,1,1,0,1,29,Action,"Action, Free To Play",Valve,Valve,1
+1250,Killing Floor,1,$10-19.99,2009-05-14,2009,72.0,none,285,1,1,1,8,Action,Action,Tripwire Interactive,Tripwire Interactive,1
+1840,Source Filmmaker,0,Free,2012-07-10,2012,,none,0,1,0,0,1,Animation & Modeling,"Animation & Modeling, Video Production",Valve,Valve,1
+1930,Two Worlds Epic Edition,1,$10-19.99,2009-04-30,2009,65.0,none,0,1,1,1,8,RPG,RPG,Reality Pump Studios,Topware Interactive,1
+2100,Dark Messiah of Might & Magic,1,<$10,2006-10-25,2006,72.0,none,0,1,0,0,5,Action,"Action, RPG",Arkane Studios,Ubisoft,1
+2130,Dark Messiah of Might & Magic,1,<$10,2006-10-25,2006,72.0,none,0,1,0,0,5,Action,"Action, RPG",Arkane Studios,Ubisoft,1
+2280,DOOM + DOOM II,1,<$10,2007-08-03,2007,,full,33,1,0,0,12,Action,Action,MachineGames,Bethesda Softworks,1
+2310,Quake,1,<$10,2007-08-03,2007,94.0,full,38,1,0,0,6,Action,Action,MachineGames,Bethesda Softworks,1
+2320,Quake II,1,<$10,2007-08-03,2007,,full,13,1,0,0,6,Action,Action,MachineGames,Bethesda Softworks,1
+2400,The Ship: Murder Party,1,<$10,2006-07-11,2006,76.0,none,0,1,0,0,8,Action,"Action, Indie, RPG",Outerlight Ltd.,Blazing Griffin,1
+2630,Call of Duty® 2,1,$10-19.99,2006-10-13,2006,86.0,none,0,1,1,0,5,Action,Action,Infinity Ward,Activision,1
+3590,Plants vs. Zombies GOTY Edition,1,<$10,2009-05-05,2009,87.0,none,21,1,1,0,1,Strategy,Strategy,"PopCap Games, Inc.",Electronic Arts,1
+3830,Psychonauts,1,<$10,2006-10-11,2006,87.0,none,37,1,1,1,3,Action,Action,Double Fine Productions,Double Fine Productions,1
+3900,Sid Meier's Civilization® IV,1,$10-19.99,2006-10-25,2006,94.0,none,0,1,1,0,5,Strategy,Strategy,Firaxis Games,2K,1
+3910,Sid Meier's Civilization® III Complete,1,<$10,2006-10-25,2006,90.0,none,0,1,0,0,1,Strategy,Strategy,Firaxis Games,2K,1
+4000,Garry's Mod,1,<$10,2006-11-29,2006,,none,29,1,1,1,31,Casual,"Casual, Indie, Simulation",Facepunch Studios,Valve,1
+4500,S.T.A.L.K.E.R.: Shadow of Chernobyl,1,$10-19.99,2007-03-20,2007,82.0,none,0,1,0,0,9,Action,"Action, RPG",GSC Game World,GSC Game World,1
+4560,Company of Heroes - Legacy Edition,1,$20-39.99,2007-07-17,2007,93.0,none,0,1,0,0,11,Action,"Action, Strategy",Relic Entertainment,SEGA,1
+4570,"Warhammer 40,000: Dawn of War - Anniversary Edition (Classic)",1,$10-19.99,2007-08-07,2007,86.0,none,0,1,0,0,10,Strategy,Strategy,Relic Entertainment,Relic Entertainment,1
+4580,"Warhammer® 40,000: Dawn of War® - Dark Crusade",0,Free,2007-08-07,2007,87.0,none,0,1,0,0,5,Strategy,Strategy,Relic Entertainment,SEGA,1
+4700,Total War: MEDIEVAL II – Definitive Edition,1,$10-19.99,2006-11-15,2006,,none,0,1,1,1,9,Strategy,Strategy,CREATIVE ASSEMBLY,Feral Interactive (Linux),1
+4760,Rome: Total War™ - Collection,0,Free,2007-08-28,2007,92.0,none,0,1,0,0,1,Strategy,Strategy,CREATIVE ASSEMBLY,SEGA,1
+4920,Natural Selection 2,1,<$10,2012-10-30,2012,80.0,none,137,1,0,0,10,Action,"Action, Indie, Strategy",Unknown Worlds Entertainment,"KRAFTON, Inc.",1
+6000,STAR WARS™ Republic Commando™,1,<$10,2009-07-08,2009,78.0,none,0,1,0,0,4,Action,Action,LucasArts,Disney,1
+6060,"STAR WARS™ Battlefront II (Classic, 2005)",1,<$10,2009-07-08,2009,78.0,none,0,1,0,0,1,Action,Action,Pandemic Studios,Disney,1
+6850,Hitman 2: Silent Assassin,1,<$10,2007-03-15,2007,87.0,none,0,1,0,0,1,Action,Action,Io-Interactive A/S,Io-Interactive A/S,1
+6860,Hitman: Blood Money,1,<$10,2007-03-15,2007,82.0,none,0,1,0,0,1,Action,Action,Io-Interactive A/S,Io-Interactive A/S,1
+6880,Just Cause,1,<$10,2007-03-15,2007,75.0,none,0,1,0,0,1,Action,Action,Avalanche Studios,Square Enix,1
+6910,Deus Ex: Game of the Year Edition,1,<$10,2007-03-29,2007,90.0,full,0,1,0,0,1,Action,Action,Ion Storm,Eidos Interactive Corp.,1
+6920,Deus Ex: Invisible War,1,<$10,2007-03-29,2007,80.0,full,0,1,0,0,1,Action,Action,Ion Storm,Eidos Interactive Corp.,1
+7670,BioShock™,1,$10-19.99,2007-08-21,2007,96.0,none,0,1,0,0,5,Action,"Action, RPG",2K Australia,2K,1
+7760,X-COM: UFO Defense,1,<$10,2008-09-04,2008,,none,0,1,0,0,1,Strategy,Strategy,"MicroProse Software, Inc",2K,1
+7940,Call of Duty® 4: Modern Warfare® (2007),1,$10-19.99,2007-11-12,2007,92.0,none,0,1,1,0,5,Action,Action,Infinity Ward,Activision,1
+8190,Just Cause 2,1,$10-19.99,2010-03-23,2010,84.0,full,50,1,0,0,7,Action,"Action, Adventure",Avalanche Studios,Square Enix,1
+8500,EVE Online,0,Free,2010-12-15,2010,88.0,none,0,1,1,0,8,Action,"Action, Massively Multiplayer, RPG, Strategy, Free To Play",Fenris Creations,Fenris Creations,1
+8850,BioShock® 2,1,$10-19.99,2010-02-09,2010,88.0,full,68,1,0,0,5,Action,Action,2K Australia,2K,1
+8870,BioShock Infinite,1,$20-39.99,2013-03-25,2013,94.0,full,80,1,1,1,11,Action,Action,Irrational Games,2K,1
+8930,Sid Meier's Civilization® V,1,$20-39.99,2010-09-21,2010,90.0,none,286,1,1,1,10,Strategy,Strategy,Aspyr (Linux),2K,1
+8980,Borderlands Game of the Year,1,$20-39.99,2023-08-31,2023,81.0,none,80,1,0,0,5,Action,"Action, RPG",Gearbox Software,2K,1
+9010,Return to Castle Wolfenstein,1,<$10,2007-08-03,2007,88.0,none,0,1,0,0,1,Action,Action,Gray Matter Studios,Bethesda Softworks,1
+9200,RAGE,1,<$10,2011-10-03,2011,79.0,none,60,1,0,0,9,Action,Action,id Software,Bethesda Softworks,1
+9340,Company of Heroes: Opposing Fronts,1,$10-19.99,2007-09-24,2007,87.0,none,0,1,0,0,1,Action,"Action, Strategy",Relic Entertainment,SEGA,1
+9350,Supreme Commander,1,$10-19.99,2011-09-28,2011,86.0,none,0,1,0,0,8,Strategy,Strategy,Gas Powered Games,Square Enix,1
+9420,Supreme Commander: Forged Alliance,1,$10-19.99,2011-09-28,2011,81.0,none,0,1,0,0,9,Strategy,Strategy,Gas Powered Games,Square Enix,1
+9450,"Warhammer® 40,000: Dawn of War® - Soulstorm",0,Free,2008-03-05,2008,,none,0,1,0,0,3,Strategy,Strategy,Relic Entertainment,SEGA,1
+9480,Saints Row 2,1,<$10,2009-01-07,2009,72.0,none,0,1,0,1,9,Action,Action,Volition,Deep Silver,1
+9900,Star Trek Online,0,Free,2012-01-31,2012,66.0,full,0,1,0,0,2,Massively Multiplayer,"Massively Multiplayer, RPG, Free To Play",Cryptic Studios,Arc Games,1
+10090,Call of Duty: World at War,1,$10-19.99,2008-11-18,2008,83.0,none,0,1,0,0,5,Action,Action,Treyarch,Activision,1
+10150,Prototype™,1,$10-19.99,2009-06-10,2009,79.0,none,0,1,0,0,4,Action,"Action, Adventure",Radical Entertainment,Activision,1
+10180,Call of Duty®: Modern Warfare® 2 (2009),1,$10-19.99,2009-11-11,2009,86.0,none,50,1,1,0,5,Action,Action,Infinity Ward,Activision,1
+10190,Call of Duty®: Modern Warfare® 2 (2009),1,$10-19.99,2009-11-11,2009,86.0,none,50,1,1,0,5,Action,Action,Infinity Ward,Activision,1
+10500,Total War: EMPIRE – Definitive Edition,1,$10-19.99,2009-03-04,2009,90.0,none,30,1,1,1,8,Strategy,Strategy,CREATIVE ASSEMBLY,Feral Interactive (Linux),1
+10680,Aliens vs. Predator™,1,$10-19.99,2010-02-16,2010,68.0,none,50,1,0,0,6,Action,Action,Rebellion,SEGA,1
+11020,TrackMania Nations Forever,0,Free,2008-04-16,2008,,none,0,1,0,0,15,Racing,Racing,Nadeo,Ubisoft,1
+12100,Grand Theft Auto III,0,Free,2008-01-04,2008,93.0,none,0,1,0,0,5,Action,Action,Rockstar Games,Rockstar Games,1
+12110,Grand Theft Auto: Vice City,0,Free,2008-01-04,2008,94.0,none,0,1,0,0,5,Action,Action,Rockstar Games,Rockstar Games,1
+12120,Grand Theft Auto: San Andreas,0,Free,2008-01-04,2008,93.0,none,0,1,0,0,1,Action,Action,Rockstar Games,Rockstar Games,1
+12140,Max Payne,1,<$10,2011-01-06,2011,89.0,none,0,1,0,0,1,Action,Action,Remedy Entertainment,Rockstar Games,1
+12200,Bully: Scholarship Edition,1,$10-19.99,2008-10-21,2008,72.0,none,0,1,0,0,5,Action,"Action, Adventure",Rockstar New England,Rockstar Games,1
+12210,Grand Theft Auto IV: The Complete Edition,1,$10-19.99,2020-03-24,2020,90.0,none,55,1,0,0,5,Action,"Action, Adventure",Rockstar North,Rockstar Games,1
+12220,Grand Theft Auto: Episodes from Liberty City,0,Free,2010-04-12,2010,,none,0,1,0,0,5,Action,Action,Rockstar North / Toronto,Rockstar Games,1
+12810,Overlord II,1,<$10,2009-06-23,2009,79.0,none,0,1,0,0,5,RPG,RPG,Triumph Studios,Codemasters,1
+12900,AudioSurf,1,<$10,2008-02-15,2008,85.0,full,19,1,0,0,2,Indie,Indie,Dylan Fitterer,Unknown,1
+13140,America's Army 3,0,Free,2009-06-17,2009,70.0,none,71,1,0,0,1,Action,Action,U.S. Army,U.S. Army,1
+13210,Unreal Tournament 3,0,Free,2009-03-05,2009,83.0,full,57,1,0,0,7,Action,Action,"Epic Games, Inc.","Epic Games, Inc.",1
+13230,Unreal Tournament 2004: Editor's Choice Edition,0,Free,2008-03-17,2008,93.0,none,0,1,0,0,1,Action,Action,"Epic Games, Inc.","Epic Games, Inc.",1
+13520,Far Cry®,1,<$10,2008-04-01,2008,89.0,none,0,1,0,0,2,Action,Action,Crytek Studios,Ubisoft,1
+15100,Assassin's Creed™: Director's Cut Edition,1,$10-19.99,2008-04-09,2008,79.0,none,0,1,0,0,5,Action,"Action, Adventure",Ubisoft Montreal,Ubisoft,1
+15620,"Warhammer 40,000: Dawn of War II - Anniversary Edition (Classic)",1,$40+,2009-02-18,2009,85.0,none,73,1,1,1,9,Strategy,Strategy,Feral Interactive (Mac/Linux),Feral Interactive (Mac/Linux),1
+16900,GROUND BRANCH,1,$20-39.99,2026-07-16,2026,,none,0,1,0,0,1,Action,"Action, Indie, Simulation",BlackFoot Studios,MicroProse Software,1
+17080,Tribes: Ascend,0,Free,2012-06-27,2012,86.0,none,0,1,0,0,4,Action,"Action, Free To Play",Hi-Rez Studios,Hi-Rez Studios,1
+17300,Crysis,1,$20-39.99,2008-09-17,2008,91.0,none,0,1,0,0,9,Action,Action,Crytek,Electronic Arts,1
+17330,Crysis Warhead®,1,$10-19.99,2008-09-17,2008,84.0,none,0,1,0,0,9,Action,Action,Crytek,Electronic Arts,1
+17390,SPORE™,1,$10-19.99,2008-12-19,2008,84.0,none,0,1,0,0,15,Action,"Action, Adventure, Casual, RPG, Simulation, Strategy",Maxis™,Electronic Arts,1
+17410,Mirror's Edge™,1,$10-19.99,2009-01-14,2009,81.0,full,0,1,0,0,10,Action,"Action, Adventure",DICE,Electronic Arts,1
+17430,Need for Speed Undercover,0,Free,2008-12-19,2008,65.0,none,0,1,0,0,1,Action,"Action, Racing",EA Black Box,Electronic Arts,1
+17460,Mass Effect (2007),1,$20-39.99,2008-12-19,2008,89.0,none,0,1,0,0,5,Action,"Action, RPG",BioWare,Electronic Arts,1
+17470,Dead Space (2008),1,$10-19.99,2009-01-09,2009,87.0,full,0,1,0,0,5,Action,"Action, Adventure",EA Redwood Shores,Electronic Arts,1
+17480,Command & Conquer™ Red Alert™ 3,1,$10-19.99,2009-01-08,2009,82.0,none,0,1,0,0,12,Action,"Action, Strategy",EA Los Angeles,Electronic Arts,1
+17570,Pirates Vikings & Knights II,0,Free,2010-02-12,2010,,none,294,1,0,1,28,Action,"Action, Indie, Free To Play",Octoshark Studios,Octoshark Studios,1
+19680,Alice: Madness Returns,1,<$10,2011-06-17,2011,75.0,none,0,1,0,0,6,Action,"Action, Adventure",Spicy Horse Games,Electronic Arts,1
+19900,Far Cry® 2,1,<$10,2008-10-22,2008,85.0,none,0,1,0,0,5,Action,Action,Ubisoft Montreal,Ubisoft,1
+20500,Red Faction Guerrilla Steam Edition,1,$10-19.99,2009-09-15,2009,82.0,full,60,1,0,0,8,Action,Action,Reactor Zero,Deep Silver,1
+20510,S.T.A.L.K.E.R.: Clear Sky,1,$10-19.99,2008-09-15,2008,75.0,none,0,1,0,0,8,Action,"Action, RPG",GSC Game World,GSC World Publishing,1
+20570,"Warhammer® 40,000: Dawn of War® II Chaos Rising",0,Free,2010-03-11,2010,84.0,none,73,1,1,1,5,Strategy,Strategy,Feral Interactive (Mac/Linux),Feral Interactive (Mac/Linux),1
+20900,The Witcher: Enhanced Edition Director's Cut,1,<$10,2008-09-19,2008,86.0,none,0,1,1,0,10,Action,"Action, RPG",CD PROJEKT RED,1C-SoftClub,1
+20920,The Witcher 2: Assassins of Kings Enhanced Edition,1,$10-19.99,2012-04-16,2012,88.0,none,52,1,1,1,14,RPG,RPG,CD PROJEKT RED,1C-SoftClub,1
+21090,F.E.A.R.,1,<$10,2010-05-21,2010,88.0,none,0,1,0,0,1,Action,Action,"Monolith Productions, Inc.",Warner Bros. Games,1
+21100,F.E.A.R. 3,1,$10-19.99,2011-06-21,2011,74.0,none,50,1,0,0,9,Action,Action,Day 1 Studios,Warner Bros. Interactive Entertainment,1
+21110,F.E.A.R.,1,<$10,2010-05-21,2010,88.0,none,0,1,0,0,1,Action,Action,"Monolith Productions, Inc.",Warner Bros. Games,1
+21120,F.E.A.R.,1,<$10,2010-05-21,2010,88.0,none,0,1,0,0,1,Action,Action,"Monolith Productions, Inc.",Warner Bros. Games,1
+21130,LEGO® Harry Potter: Years 1-4,1,$10-19.99,2010-06-25,2010,79.0,full,0,1,0,0,5,Action,"Action, Adventure",TT Games,Warner Bros. Interactive Entertainment,1
+21690,Resident Evil 5,1,$10-19.99,2009-09-15,2009,86.0,full,70,1,0,0,9,Action,"Action, Adventure",Capcom,Capcom,1
+22000,World of Goo,1,$10-19.99,2008-10-13,2008,90.0,none,8,1,1,1,16,Indie,Indie,2D BOY,2D BOY ,1
+22300,Fallout 3,1,<$10,2008-10-28,2008,91.0,none,0,1,0,0,5,RPG,RPG,Bethesda Game Studios,Bethesda Softworks,1
+22320,The Elder Scrolls III: Morrowind® Game of the Year Edition,1,$10-19.99,2009-06-16,2009,89.0,none,0,1,0,0,3,RPG,RPG,Bethesda Game Studios,Bethesda Softworks,1
+22330,The Elder Scrolls IV: Oblivion® Game of the Year Edition (2009),1,$10-19.99,2009-06-16,2009,94.0,none,0,1,0,0,5,RPG,RPG,Bethesda Game Studios,Bethesda Softworks,1
+22370,Fallout 3: Game of the Year Edition,1,$10-19.99,2009-12-17,2009,91.0,none,0,1,0,0,5,RPG,RPG,Bethesda Game Studios,Bethesda Softworks,1
+22380,Fallout: New Vegas,1,<$10,2010-10-19,2010,84.0,none,75,1,0,0,5,Action,"Action, RPG",Obsidian Entertainment,Bethesda Softworks,1
+23310,The Last Remnant™,0,Free,2009-04-09,2009,66.0,none,0,1,0,0,6,RPG,RPG,Square Enix,Square Enix,1
+23490,Tropico 3,1,<$10,2009-10-20,2009,79.0,none,0,1,0,0,5,Simulation,"Simulation, Strategy",Haemimont Games,Kalypso Media Digital,1
+24010,Train Simulator Classic,1,$20-39.99,2015-09-17,2015,,full,1384,1,0,0,8,Simulation,Simulation,Dovetail Games,Dovetail Games,1
+24200,DC Universe™ Online,0,Free,2011-11-02,2011,72.0,none,202,1,0,0,1,Action,"Action, Adventure, Massively Multiplayer, RPG, Free To Play",Dimensional Ink Games,Daybreak Game Company,1
+24240,PAYDAY™ The Heist,1,<$10,2011-10-20,2011,76.0,none,56,1,0,0,5,Action,Action,OVERKILL - a Starbreeze Studio.,Starbreeze Entertainment,1
+24960,Battlefield: Bad Company™ 2,0,Free,2010-03-02,2010,87.0,none,0,1,0,0,7,Action,Action,DICE,Electronic Arts,1
+26800,Braid,1,$10-19.99,2009-04-10,2009,90.0,full,12,1,1,1,9,Casual,"Casual, Indie, Strategy",Number None,Number None,1
+31280,Poker Night at the Inventory (2010 Original Version),0,Free,2010-11-22,2010,71.0,none,20,1,1,0,1,Casual,"Casual, Sports",Telltale Games,Unknown,1
+32370,STAR WARS™ Knights of the Old Republic™,1,<$10,2009-09-05,2009,,none,0,1,1,0,5,Adventure,"Adventure, RPG",Aspyr (Mac),Aspyr (Mac),1
+32430,STAR WARS™ - The Force Unleashed™ Ultimate Sith Edition,1,$10-19.99,2009-12-15,2009,65.0,none,0,1,1,0,5,Action,Action,LucasArts,Disney,1
+32440,LEGO® Star Wars™ - The Complete Saga,1,$10-19.99,2009-11-12,2009,77.0,full,0,1,0,0,5,Adventure,Adventure,Traveller's Tales,Disney,1
+32470,STAR WARS™ Empire at War - Gold Pack,1,$10-19.99,2010-05-25,2010,,none,0,1,0,0,5,Strategy,Strategy,Petroglyph,Disney,1
+32500,STAR WARS™: The Force Unleashed™ II,1,$10-19.99,2010-10-26,2010,59.0,none,0,1,0,0,7,Action,Action,Aspyr Studios,Disney,1
+32800,Lord of the Rings: War in the North,0,Free,2011-11-01,2011,66.0,none,46,1,0,0,8,Action,"Action, RPG",Snowblind Studios,Warner Bros. Interactive Entertainment,1
+33230,Assassin's Creed 2,1,$10-19.99,2010-03-09,2010,86.0,none,0,1,0,0,11,Action,"Action, Adventure",Ubisoft Montreal,Ubisoft,1
+33930,Arma 2: Operation Arrowhead,1,$10-19.99,2010-06-29,2010,73.0,none,0,1,0,0,8,Action,"Action, Simulation, Strategy",Bohemia Interactive,Bohemia Interactive,1
+34030,Total War: NAPOLEON – Definitive Edition,1,$10-19.99,2010-02-25,2010,81.0,none,71,1,1,0,8,Strategy,Strategy,CREATIVE ASSEMBLY,Feral Interactive (Mac),1
+34270,SEGA Mega Drive and Genesis Classics,0,Free,2010-06-01,2010,,full,25,1,1,1,1,Action,"Action, Adventure, Casual, RPG",D3T Limited,SEGA,1
+34440,Sid Meier's Civilization® IV,1,$10-19.99,2006-10-25,2006,94.0,none,0,1,1,0,5,Strategy,Strategy,Firaxis Games,2K,1
+34450,Civilization IV®: Warlords,1,<$10,2007-04-06,2007,84.0,none,0,1,1,0,5,Strategy,Strategy,Firaxis Games,2K,0
+34460,Civilization IV: Beyond the Sword,1,<$10,2007-07-24,2007,86.0,none,0,1,1,0,5,Strategy,Strategy,Firaxis Games,2K,1
+34830,Sniper: Ghost Warrior,1,<$10,2010-06-24,2010,55.0,none,24,1,0,0,6,Action,Action,City Interactive,CI Games,1
+34870,Sniper: Ghost Warrior 2,1,<$10,2013-03-11,2013,52.0,full,38,1,0,0,10,Action,Action,City Interactive,CI Games,1
+35140,Batman: Arkham Asylum Game of the Year Edition,1,$10-19.99,2010-03-26,2010,91.0,none,47,1,0,0,5,Action,"Action, Adventure",Rocksteady Studios,WB Games,1
+35450,Red Orchestra 2: Heroes of Stalingrad with Rising Storm,1,$10-19.99,2011-09-13,2011,76.0,none,140,1,0,0,5,Action,"Action, Massively Multiplayer, Simulation",Tripwire Interactive,Tripwire Interactive,1
+35700,Trine Enchanted Edition,1,$10-19.99,2009-07-02,2009,80.0,full,33,1,1,1,5,Action,"Action, Adventure, Casual, Indie, RPG, Strategy",Frozenbyte,Frozenbyte,1
+35720,Trine 2: Complete Story,1,$10-19.99,2013-06-06,2013,84.0,full,97,1,1,1,15,Action,"Action, Adventure, Casual, Indie, RPG",Frozenbyte,Frozenbyte,1
+38400,Fallout: A Post Nuclear Role Playing Game,1,<$10,2015-11-01,2015,89.0,none,0,1,0,0,4,RPG,RPG,Interplay Inc.,Bethesda Softworks,1
+38410,Fallout 2: A Post Nuclear Role Playing Game,1,<$10,2009-08-19,2009,86.0,none,0,1,0,0,3,RPG,RPG,Black Isle Studios,Bethesda Softworks,1
+39000,Moonbase Alpha,0,Free,2010-07-06,2010,,none,0,1,0,0,1,Adventure,"Adventure, Simulation, Strategy",Army Game Studio,NASA,1
+39120,RIFT,0,Free,2011-03-01,2011,84.0,none,0,1,0,0,3,Action,"Action, Adventure, Massively Multiplayer, RPG, Free To Play",gamigo US Inc.,gamigo US Inc.,1
+39210,FINAL FANTASY XIV Online,1,$10-19.99,2014-02-18,2014,83.0,none,0,1,0,0,4,Massively Multiplayer,"Massively Multiplayer, RPG",Square Enix,Square Enix,1
+39500,Gothic 3 Classic,1,$10-19.99,2009-12-02,2009,63.0,none,0,1,0,0,7,Action,"Action, RPG",Piranha Bytes,THQ Nordic,1
+40700,Machinarium,1,$10-19.99,2009-10-16,2009,85.0,full,12,1,1,0,16,Adventure,"Adventure, Indie",Amanita Design,Amanita Design,1
+40800,Super Meat Boy,1,$10-19.99,2010-11-30,2010,87.0,full,48,1,1,1,2,Indie,Indie,Team Meat,Unknown,1
+40970,Stronghold Crusader HD (2012),1,<$10,2013-10-21,2013,78.0,none,0,1,0,0,11,Simulation,"Simulation, Strategy",Firefly Studios,Firefly Studios,1
+40990,Mafia,1,$10-19.99,2002-08-28,2002,88.0,none,0,1,0,0,8,Action,"Action, Adventure",Illusion Softworks,2K,1
+41000,Serious Sam HD: The First Encounter,1,$10-19.99,2009-11-24,2009,68.0,none,35,1,0,0,6,Action,"Action, Indie",Croteam,Devolver Digital,1
+41070,Serious Sam 3: BFE,1,$20-39.99,2011-11-22,2011,72.0,full,62,1,1,1,9,Action,"Action, Indie",Croteam,Devolver Digital,1
+41500,Torchlight,1,$10-19.99,2009-10-27,2009,83.0,none,66,1,1,0,1,RPG,RPG,Runic Games,XD,1
+41700,S.T.A.L.K.E.R.: Call of Pripyat,1,$10-19.99,2010-02-11,2010,80.0,none,0,1,0,0,8,Action,"Action, RPG",GSC Game World,GSC Game World,1
+42680,Call of Duty®: Modern Warfare® 3 (2011),1,$20-39.99,2011-11-08,2011,,none,76,1,0,0,5,Action,Action,Infinity Ward,Activision,1
+42700,Call of Duty®: Black Ops,1,$20-39.99,2010-11-09,2010,81.0,none,68,1,0,0,5,Action,Action,Treyarch,Activision,1
+42710,Call of Duty®: Black Ops,1,$20-39.99,2010-11-09,2010,81.0,none,68,1,0,0,5,Action,Action,Treyarch,Activision,1
+42910,Magicka,1,<$10,2011-01-25,2011,74.0,full,88,1,0,0,7,Action,"Action, RPG",Arrowhead Game Studios,Paradox Interactive,1
+42960,Victoria II,1,$10-19.99,2010-08-30,2010,75.0,none,0,1,0,0,3,Strategy,Strategy,Paradox Development Studio,Paradox Interactive,1
+47780,Dead Space™ 2,1,$10-19.99,2011-01-25,2011,87.0,none,0,1,0,0,7,Action,"Action, Adventure",Visceral Games,Electronic Arts,1
+47790,Medal of Honor™,1,$10-19.99,2010-10-12,2010,72.0,none,0,1,0,0,8,Action,Action,Electronic Arts,Electronic Arts,1
+47810,Dragon Age: Origins - Ultimate Edition,1,$20-39.99,2010-10-26,2010,91.0,none,0,1,0,0,4,RPG,RPG,BioWare,Electronic Arts,1
+47830,Medal of Honor™,1,$10-19.99,2010-10-12,2010,72.0,none,0,1,0,0,8,Action,Action,Electronic Arts,Electronic Arts,1
+47870,Need For Speed: Hot Pursuit,0,Free,2010-12-14,2010,85.0,none,0,1,0,0,11,Racing,Racing,Criterion Games,Electronic Arts,1
+47890,The Sims™ 3,1,$10-19.99,2011-01-27,2011,86.0,none,0,1,0,0,17,Simulation,Simulation,Maxis,Electronic Arts,1
+48000,LIMBO,1,$10-19.99,2011-08-02,2011,88.0,full,13,1,1,0,14,Action,"Action, Adventure, Indie",Playdead,Playdead,1
+48190,Assassin’s Creed® Brotherhood,1,$10-19.99,2011-03-22,2011,88.0,none,0,1,0,0,14,Action,"Action, Adventure",Ubisoft Montreal,Ubisoft,1
+48700,Mount & Blade: Warband,1,$10-19.99,2010-03-31,2010,78.0,none,80,1,1,1,10,Action,"Action, RPG",TaleWorlds Entertainment,TaleWorlds Entertainment,1
+48720,Mount & Blade: With Fire & Sword,1,<$10,2011-05-03,2011,68.0,none,21,1,0,0,10,Action,"Action, RPG",TaleWorlds Entertainment,TaleWorlds Entertainment,1
+49520,Borderlands 2,1,$10-19.99,2012-09-17,2012,89.0,full,75,1,1,1,8,Action,"Action, RPG",Aspyr (Linux),2K,1
+50130,Mafia II (Classic),1,$20-39.99,2011-03-22,2011,77.0,none,67,1,0,0,8,Action,Action,2K Czech,2K,1
+50300,Spec Ops: The Line,0,Free,2012-06-29,2012,76.0,full,50,1,1,1,6,Action,"Action, Adventure",YAGER,2K,1
+50620,Darksiders™,1,$10-19.99,2010-09-23,2010,83.0,none,43,1,0,0,9,Action,"Action, Adventure",Vigil Games,THQ Nordic,1
+55100,Homefront,1,$10-19.99,2011-03-14,2011,70.0,none,47,1,0,0,6,Action,Action,Digital Extremes,Deep Silver,1
+55110,Red Faction®: Armageddon™,1,$10-19.99,2011-06-06,2011,74.0,none,58,1,0,0,7,Action,Action,Volition,Deep Silver ,1
+55150,"Warhammer 40,000: Space Marine - Anniversary Edition",1,$20-39.99,2011-09-05,2011,74.0,full,60,1,0,0,9,Action,Action,Relic Entertainment,Relic Entertainment,1
+55230,Saints Row: The Third,1,<$10,2011-11-14,2011,84.0,full,83,1,0,1,9,Action,Action,Volition,Deep Silver,1
+57300,Amnesia: The Dark Descent,1,$10-19.99,2010-09-08,2010,85.0,full,18,1,1,1,7,Action,"Action, Adventure, Indie",Frictional Games,Frictional Games,1
+57690,Tropico 4,1,$10-19.99,2011-09-01,2011,78.0,none,70,1,0,0,6,Simulation,"Simulation, Strategy",Haemimont Games,Kalypso Media Digital,1
+57900,Duke Nukem Forever,1,$10-19.99,2011-06-13,2011,,none,62,1,1,0,5,Action,Action,Gearbox Software,2K,1
+65790,Arma: Cold War Assault Remastered,1,<$10,2011-08-08,2011,,full,0,1,0,1,8,Action,"Action, Simulation, Strategy",Bohemia Interactive,Bohemia Interactive,1
+65800,Dungeon Defenders,1,$10-19.99,2011-10-18,2011,81.0,full,118,1,0,0,5,Action,"Action, Indie, RPG, Strategy",Chromatic Games,Chromatic Games,1
+65930,The Bureau: XCOM Declassified,1,$10-19.99,2013-08-19,2013,66.0,full,41,1,1,0,8,Action,Action,2K Marin,2K,1
+65980,Sid Meier's Civilization®: Beyond Earth™,1,$20-39.99,2014-10-23,2014,81.0,none,90,1,1,1,10,Strategy,Strategy,Aspyr (Linux),2K,1
+67370,The Darkness II,1,$20-39.99,2012-02-09,2012,77.0,none,50,1,1,0,7,Action,Action,Digital Extremes,2K,1
+70000,Dino D-Day,1,<$10,2011-04-08,2011,53.0,none,77,1,0,0,1,Action,"Action, Indie",800 North and Digital Ranch,800 North and Digital Ranch,1
+72850,The Elder Scrolls V: Skyrim,1,$10-19.99,2011-11-10,2011,94.0,none,75,1,0,0,9,RPG,RPG,Bethesda Game Studios,Bethesda Softworks,1
+91600,Sanctum,1,<$10,2011-04-15,2011,70.0,none,100,1,1,0,12,Action,"Action, Casual, Indie, Strategy",Coffee Stain Studios,Coffee Stain Publishing,1
+92800,SpaceChem,1,<$10,2011-03-02,2011,84.0,none,20,1,1,1,8,Indie,"Indie, Simulation",Zachtronics,Zachtronics,1
+96000,The Tiny Bang Story,1,<$10,2011-04-22,2011,63.0,none,0,1,1,1,27,Adventure,"Adventure, Casual, Indie",Colibri Games,Colibri Games,1
+96100,Defy Gravity Extended,1,<$10,2016-03-18,2016,,full,8,1,0,0,1,Action,"Action, Casual, Indie",Paul Fisch,Fish Factory Games,1
+99900,Spiral Knights,0,Free,2011-06-14,2011,64.0,none,54,1,1,1,4,Action,"Action, Adventure, Casual, Indie, Massively Multiplayer, RPG, Free To Play",Grey Havens,Grey Havens,1
+102600,Orcs Must Die!,1,<$10,2011-10-11,2011,83.0,none,27,1,0,0,9,Action,"Action, Indie, Strategy",Robot Entertainment,Robot Entertainment,1
+104900,ORION: Prelude,1,<$10,2013-04-16,2013,,full,251,1,0,0,1,Action,"Action, Adventure, Indie, RPG",DANKIE,DANKIE,1
+105450,Age of Empires® III (2007),0,Free,2012-01-05,2012,81.0,none,0,1,0,0,5,Simulation,"Simulation, Strategy",Ensemble Studios,Xbox Game Studios,1
+105600,Terraria,1,<$10,2011-05-16,2011,83.0,full,137,1,1,1,9,Action,"Action, Adventure, Indie, RPG",Re-Logic,Re-Logic,1
+107100,Bastion,1,$10-19.99,2011-08-16,2011,86.0,full,24,1,1,1,6,Action,"Action, Indie, RPG",Supergiant Games,Supergiant Games,1
+107310,Cthulhu Saves the World,1,<$10,2011-07-13,2011,78.0,full,0,1,0,0,1,Indie,"Indie, RPG",Zeboyd Digital Entertainment LLC,Zeboyd Digital Entertainment LLC,1
+107410,Arma 3,1,$20-39.99,2013-09-12,2013,74.0,none,123,1,1,0,18,Action,"Action, Simulation, Strategy",Bohemia Interactive,Bohemia Interactive,1
+108600,Project Zomboid,1,$20-39.99,2013-11-08,2013,,none,0,1,1,1,24,Indie,"Indie, RPG, Simulation, Early Access",The Indie Stone,The Indie Stone,1
+108710,Alan Wake,1,$10-19.99,2012-02-16,2012,83.0,full,67,1,0,0,11,Action,"Action, Adventure",Remedy Entertainment,Remedy Entertainment,1
+108800,Crysis 2 - Maximum Edition,1,$20-39.99,2011-03-22,2011,,none,0,1,0,0,11,Action,Action,Crytek Studios,Electronic Arts,1
+109600,Neverwinter,0,Free,2013-12-05,2013,74.0,none,0,1,0,0,5,Action,"Action, Adventure, Massively Multiplayer, RPG, Free To Play",Cryptic Studios,Arc Games,1
+110800,L.A. Noire,1,$10-19.99,2011-11-08,2011,83.0,none,60,1,0,0,6,Adventure,"Adventure, Strategy",Rockstar Leeds,Rockstar Games,1
+113020,Monaco: What's Yours Is Mine,1,$10-19.99,2013-04-24,2013,83.0,full,13,1,1,1,3,Action,"Action, Adventure, Casual, Indie, Strategy",Pocketwatch Games,Balor Games,1
+113200,The Binding of Isaac,1,<$10,2011-09-28,2011,84.0,none,99,1,1,0,1,Action,"Action, Adventure, Indie, RPG",Edmund McMillen,Edmund McMillen,1
+113400,APB Reloaded,0,Free,2011-12-06,2011,,none,60,1,0,0,1,Action,"Action, Massively Multiplayer, Free To Play",Little Orbit,Little Orbit,1
+113420,Fallen Earth Classic,0,Free,2012-02-22,2012,71.0,none,650,1,0,0,1,Free To Play,"Free To Play, Massively Multiplayer, RPG",Little Orbit,Little Orbit,1
+115300,Call of Duty®: Modern Warfare® 3 (2011),1,$20-39.99,2011-11-08,2011,,none,76,1,0,0,5,Action,Action,Infinity Ward,Activision,1
+115320,Prototype 2,1,$20-39.99,2012-07-24,2012,76.0,none,43,1,0,0,5,Action,"Action, Adventure",Radical Entertainment,Activision,1
+200260,Batman: Arkham City - Game of the Year Edition,1,$10-19.99,2012-09-07,2012,91.0,none,64,1,0,0,7,Action,"Action, Adventure",Rocksteady Studios,WB Games,1
+200510,XCOM: Enemy Unknown,1,$10-19.99,2012-10-08,2012,89.0,full,85,1,0,1,10,Strategy,Strategy,Feral Interactive (Linux),2K,1
+200710,Torchlight II,1,$10-19.99,2012-09-20,2012,88.0,none,119,1,1,1,7,Action,"Action, Adventure, Indie, RPG",Runic Games,XD,1
+201270,Total War: SHOGUN 2,1,$20-39.99,2011-03-15,2011,90.0,none,106,1,1,1,8,Strategy,Strategy,CREATIVE ASSEMBLY,Feral Interactive (Linux),1
+201790,Orcs Must Die! 2,1,$10-19.99,2012-07-30,2012,83.0,full,27,1,0,0,9,Action,"Action, Adventure, Indie, RPG, Strategy",Robot Entertainment,Robot Entertainment,1
+201810,Wolfenstein: The New Order,1,$10-19.99,2014-05-19,2014,81.0,none,50,1,0,0,7,Action,Action,MachineGames,Bethesda Softworks,1
+201870,Assassin's Creed® Revelations,1,$10-19.99,2011-11-29,2011,80.0,none,48,1,0,0,15,Action,"Action, Adventure",Ubisoft Montreal,Ubisoft,1
+202750,Alan Wake's American Nightmare,1,<$10,2012-05-22,2012,73.0,full,12,1,0,0,10,Action,"Action, Adventure",Remedy Entertainment,Remedy Entertainment,1
+202970,Call of Duty®: Black Ops II,1,$20-39.99,2012-11-12,2012,74.0,full,35,1,0,0,5,Action,Action,Treyarch,Activision,1
+202990,Call of Duty®: Black Ops II,1,$20-39.99,2012-11-12,2012,74.0,full,35,1,0,0,5,Action,Action,Treyarch,Activision,1
+203140,Hitman: Absolution™,1,$10-19.99,2012-11-19,2012,79.0,none,47,1,0,0,8,Action,Action,Io-Interactive A/S,Io-Interactive A/S,1
+203160,Tomb Raider Game of the Year,1,$10-19.99,2013-03-04,2013,86.0,full,50,1,1,0,13,Action,"Action, Adventure",Crystal Dynamics,Crystal Dynamics,1
+203290,America's Army: Proving Grounds,0,Free,2013-08-29,2013,,none,100,1,0,0,1,Action,"Action, Free To Play",U.S. Army,U.S. Army,1
+203770,Crusader Kings II,0,Free,2012-02-14,2012,82.0,none,161,1,1,1,4,RPG,"RPG, Simulation, Strategy, Free To Play",Paradox Development Studio,Paradox Interactive,1
+204100,Max Payne 3,1,$10-19.99,2012-05-31,2012,87.0,none,67,1,0,0,10,Action,Action,Rockstar Studios,Rockstar Games,1
+204300,Awesomenauts,1,$10-19.99,2012-08-01,2012,78.0,full,46,1,0,0,9,Action,"Action, Indie, Strategy",Ronimo Games,Atari,1
+204340,Serious Sam II,1,<$10,2012-01-31,2012,74.0,none,30,1,0,0,1,Action,"Action, Indie",Croteam,Devolver Digital,1
+204360,Castle Crashers®,1,$10-19.99,2012-09-26,2012,,full,12,1,1,0,11,Action,"Action, Adventure, Casual, Indie, RPG",The Behemoth,The Behemoth,1
+204450,Call of Juarez: Gunslinger,1,$10-19.99,2013-05-22,2013,79.0,full,26,1,0,0,9,Action,Action,Techland,Techland Publishing,1
+204880,Sins of a Solar Empire®: Rebellion,1,$10-19.99,2012-06-12,2012,82.0,none,68,1,0,0,8,Action,"Action, Indie, Simulation, Strategy",Ironclad Games Corporation,Stardock Entertainment,1
+205100,Dishonored,1,<$10,2012-10-08,2012,91.0,none,80,1,0,0,5,Action,"Action, Adventure",Arkane Studios,Bethesda Softworks,1
+205230,Hell Yeah! Wrath of the Dead Rabbit,1,$10-19.99,2012-10-03,2012,64.0,full,12,1,0,0,5,Action,Action,Arkedo,SEGA,1
+205950,Jet Set Radio,0,Free,2012-09-19,2012,,full,30,1,0,0,4,Action,Action,Blit Software,SEGA,1
+206210,Gotham City Impostors Free to Play,0,Free,2012-08-30,2012,,none,412,1,0,0,5,Action,"Action, Free To Play","Monolith Productions, Inc.",Warner Bros. Interactive Entertainment,1
+206420,Saints Row IV: Re-Elected,1,$10-19.99,2013-08-19,2013,86.0,full,73,1,0,1,8,Action,"Action, Adventure",Deep Silver Volition,Deep Silver,1
+206440,To the Moon,1,<$10,2012-09-07,2012,81.0,full,1,1,1,1,13,Adventure,"Adventure, Indie, RPG",Freebird Games,Freebird Games,1
+206480,Dungeons & Dragons Online®,0,Free,2012-06-25,2012,,none,0,1,0,0,3,Action,"Action, Adventure, Massively Multiplayer, RPG, Free To Play",Standing Stone Games,Daybreak Game Company LLC,1
+206500,AirMech,0,Free,2018-03-30,2018,,none,91,1,0,0,14,Action,"Action, Indie, Strategy, Free To Play",Carbon Games,Carbon Games,1
+207140,SpeedRunners,1,$10-19.99,2016-04-19,2016,84.0,full,29,1,1,1,19,Action,"Action, Casual, Indie, Racing, Sports",DoubleDutch Games,tinyBuild,1
+207230,ArcheBlade™,0,Free,2014-04-25,2014,,none,77,1,0,0,1,Action,"Action, Free To Play, Indie",CodeBrush Games,Codebrush Games,1
+207610,The Walking Dead,1,$10-19.99,2012-04-24,2012,82.0,full,48,1,1,0,5,Adventure,Adventure,Telltale Games,Skybound Games,1
+208090,Loadout,0,Free,2014-01-31,2014,72.0,none,28,1,0,0,11,Action,"Action, Free To Play, Indie",Edge of Reality,Edge of Reality,1
+208140,ENDLESS Space™ - Definitive Edition,1,<$10,2012-07-04,2012,77.0,none,93,1,1,0,7,Strategy,Strategy,AMPLITUDE Studios,AMPLITUDE Studios,1
+208200,DOOM 3,1,<$10,2012-10-15,2012,,none,65,1,0,0,6,Action,Action,id Software,Bethesda Softworks,1
+208480,Assassin’s Creed® III,0,Free,2012-11-20,2012,80.0,none,44,1,0,0,19,Adventure,Adventure,Ubisoft Montreal,Ubisoft,1
+208580,STAR WARS™ Knights of the Old Republic™ II - The Sith Lords™,1,<$10,2012-08-23,2012,,none,57,1,1,1,5,RPG,RPG,"Aspyr (Mac, Linux, & Windows Update)","Aspyr (Mac, Linux)",1
+208650,Batman™: Arkham Knight,1,$10-19.99,2015-06-23,2015,,full,113,1,0,0,10,Action,"Action, Adventure",Rocksteady Studios,WB Games,1
+209000,Batman™: Arkham Origins,1,$10-19.99,2013-10-24,2013,74.0,full,60,1,0,0,9,Action,"Action, Adventure",Splash Damage,Warner Bros. Interactive Entertainment,1
+209080,Guns of Icarus Online,1,<$10,2012-10-29,2012,64.0,none,849,1,1,1,1,Action,"Action, Adventure, Indie, Simulation",Muse Games,Muse Games,1
+209160,Call of Duty®: Ghosts,1,$20-39.99,2014-03-25,2014,68.0,full,40,1,0,0,5,Action,Action,Infinity Ward,Activision,1
+209170,Call of Duty®: Ghosts,1,$20-39.99,2014-03-25,2014,68.0,full,40,1,0,0,5,Action,Action,Infinity Ward,Activision,1
+209660,Call of Duty®: Advanced Warfare - Gold Edition,1,$20-39.99,2014-11-03,2014,78.0,full,45,1,0,0,6,Action,Action,Raven Software,Activision,1
+209670,Cortex Command,1,$10-19.99,2012-09-28,2012,44.0,full,11,1,1,0,1,Action,"Action, Indie, Strategy",Data Realms,"Data Realms, LLC",1
+210770,Sanctum 2,1,$10-19.99,2013-05-15,2013,77.0,full,50,1,1,1,6,Action,"Action, Indie, Strategy",Coffee Stain Studios,Coffee Stain Publishing,1
+210970,The Witness,1,$20-39.99,2016-01-26,2016,87.0,none,2,1,1,0,15,Adventure,"Adventure, Indie","Thekla, Inc.","Thekla, Inc.",1
+211420,DARK SOULS™: Prepare To Die™ Edition,0,Free,2012-08-24,2012,85.0,none,41,1,0,0,10,Action,"Action, RPG","FromSoftware, Inc.",Bandai Namco Entertainment,1
+211500,RaceRoom Racing Experience,0,Free,2013-02-12,2013,,none,0,1,0,0,5,Racing,"Racing, Simulation, Sports, Free To Play",KW Studios,KW Studios,1
+211820,Starbound,1,$10-19.99,2016-07-22,2016,81.0,none,51,1,1,1,1,Action,"Action, Adventure, Casual, Indie, RPG",Chucklefish,Chucklefish,1
+212070,Star Conflict,0,Free,2013-02-27,2013,75.0,none,214,1,0,0,11,Action,"Action, Adventure, Massively Multiplayer, RPG, Simulation, Free To Play",Star Gem Inc.,Gaijin Network Ltd,1
+212160,Vindictus,0,Free,2012-06-22,2012,76.0,none,0,1,0,0,1,Action,"Action, Adventure, Massively Multiplayer, RPG, Free To Play",NEXON,NEXON America Inc.,1
+212500,The Lord of the Rings Online™,0,Free,2012-06-06,2012,,none,0,1,0,0,3,Action,"Action, Adventure, Massively Multiplayer, RPG, Free To Play",Standing Stone Games,Daybreak Game Company LLC,1
+212680,FTL: Faster Than Light,1,<$10,2012-09-14,2012,84.0,none,51,1,1,1,10,Indie,"Indie, Simulation, Strategy",Subset Games,Subset Games,1
+212740,TERA - Action MMORPG,0,Free,2017-01-31,2017,77.0,none,0,1,0,0,4,Action,"Action, Adventure, Free To Play, Massively Multiplayer, RPG","Bluehole, Inc.",Gameforge 4D GmbH,1
+213610,Sonic Adventure 2,1,<$10,2012-11-19,2012,,none,15,1,0,0,6,Action,Action,SEGA,SEGA,1
+213670,South Park™: The Stick of Truth™,1,$20-39.99,2014-03-03,2014,,full,50,1,0,0,8,Action,"Action, Adventure, RPG",Obsidian Entertainment,Ubisoft,1
+214340,Deponia,1,<$10,2012-08-06,2012,74.0,none,19,1,1,1,16,Adventure,"Adventure, Indie",Daedalic Entertainment,Daedalic Entertainment,1
+214420,Gear Up,0,Free,2015-01-28,2015,,none,27,1,1,1,11,Action,"Action, Free To Play, Indie",Doctor Entertainment AB,Doctor Entertainment AB,1
+214490,Alien: Isolation,1,$20-39.99,2014-10-06,2014,81.0,full,50,1,1,1,9,Action,Action,Creative Assembly,Feral Interactive (Linux),1
+214510,LEGO® The Lord of the Rings™,1,$10-19.99,2012-11-27,2012,80.0,full,48,1,0,0,9,Action,"Action, Adventure",Traveller's Tales,Warner Bros. Interactive Entertainment,1
+214950,Total War: ROME II - Emperor Edition,1,$20-39.99,2013-09-02,2013,76.0,none,188,1,1,0,9,Strategy,Strategy,CREATIVE ASSEMBLY,Feral Interactive,1
+215080,WAKFU,0,Free,2014-09-18,2014,76.0,none,34,1,1,1,4,Action,"Action, Adventure, Casual, Indie, Massively Multiplayer, RPG, Strategy, Free To Play",Ankama Studio,Ankama Games,1
+215100,Ragnarok Online,0,Free,2013-10-31,2013,79.0,none,0,1,0,0,1,Massively Multiplayer,"Massively Multiplayer, RPG, Free To Play",Gravity Interactive,Gravity Interactive,1
+215280,Secret World Legends,0,Free,2017-07-31,2017,76.0,none,0,1,0,0,3,Action,"Action, Adventure, Massively Multiplayer, RPG, Free To Play",Funcom,Funcom,1
+215530,The Incredible Adventures of Van Helsing,1,$10-19.99,2013-05-22,2013,72.0,full,95,1,0,0,10,Action,"Action, Adventure, Indie, RPG",NeocoreGames,NeocoreGames,1
+216150,MapleStory,0,Free,2012-08-09,2012,,none,0,1,1,0,1,Action,"Action, Adventure, Casual, Massively Multiplayer, RPG, Free To Play",NEXON Korea Corporation,Nexon America Inc.,1
+217200,Worms Armageddon,1,$10-19.99,2013-03-19,2013,,none,0,1,0,0,9,Strategy,Strategy,Team17 Digital Ltd,Team17 Digital Ltd,1
+218230,PlanetSide 2,0,Free,2012-11-20,2012,84.0,none,0,1,0,0,7,Action,"Action, Massively Multiplayer, Free To Play",Rogue Planet Games,Daybreak Game Company,1
+218620,PAYDAY 2,1,<$10,2013-08-13,2013,79.0,full,1342,1,0,0,12,Action,"Action, RPG",OVERKILL - a Starbreeze Studio.,Starbreeze Entertainment,1
+218680,Scribblenauts Unlimited,1,$10-19.99,2012-11-19,2012,75.0,none,25,1,0,0,7,Adventure,"Adventure, Casual, Strategy",5th Cell Media,Warner Bros. Interactive Entertainment,1
+219150,Hotline Miami,1,<$10,2012-10-23,2012,85.0,full,35,1,1,1,7,Action,"Action, Indie",Dennaton Games,Devolver Digital,1
+219640,Chivalry: Medieval Warfare,1,$20-39.99,2012-10-16,2012,79.0,full,49,1,1,1,9,Action,"Action, Indie",Torn Banner Studios,Torn Banner Studios,1
+219740,Don't Starve,1,<$10,2013-04-23,2013,79.0,full,0,1,1,1,2,Adventure,"Adventure, Indie, Simulation",Klei Entertainment,Klei Entertainment,1
+219890,Antichamber,1,$10-19.99,2013-01-31,2013,82.0,none,0,1,1,1,1,Adventure,"Adventure, Indie",Alexander Bruce,Demruth,1
+219990,Grim Dawn,1,$20-39.99,2016-02-25,2016,83.0,full,234,1,0,0,13,Action,"Action, Adventure, Indie, RPG",Crate Entertainment,Crate Entertainment,1
+220200,Kerbal Space Program,1,$20-39.99,2015-04-27,2015,88.0,none,0,1,1,1,9,Indie,"Indie, Simulation",Squad,Private Division,1
+220240,Far Cry 3,1,$10-19.99,2012-12-04,2012,88.0,none,44,1,0,0,17,Action,"Action, Adventure","Ubisoft Montreal, Massive Entertainment, and Ubisoft Shanghai",Ubisoft,1
+220440,DmC: Devil May Cry,1,$20-39.99,2013-01-24,2013,85.0,full,58,1,0,0,9,Action,"Action, Adventure",Ninja Theory,Capcom,1
+221040,Resident Evil 6,1,$10-19.99,2013-03-21,2013,69.0,none,70,1,0,0,8,Action,"Action, Adventure",Capcom,Capcom,1
+221100,DayZ,1,$40+,2018-12-13,2018,,none,13,1,0,0,12,Action,"Action, Adventure, Massively Multiplayer",Bohemia Interactive,Bohemia Interactive,1
+221380,Age of Empires II (Retired),1,$10-19.99,2013-04-09,2013,68.0,none,294,1,0,0,11,Strategy,Strategy,Ensemble Studios,Xbox Game Studios,1
+221640,Super Hexagon,1,<$10,2012-11-27,2012,88.0,full,6,1,1,1,1,Action,"Action, Indie",Terry Cavanagh,Terry Cavanagh,1
+221910,The Stanley Parable,1,$10-19.99,2013-10-17,2013,88.0,full,10,1,1,1,12,Adventure,"Adventure, Indie",Galactic Cafe,Galactic Cafe,1
+222480,Resident Evil Revelations,1,$10-19.99,2013-05-20,2013,77.0,full,50,1,0,0,13,Action,"Action, Adventure",Capcom,Capcom,1
+222880,Insurgency,1,$10-19.99,2014-01-22,2014,74.0,full,100,1,1,1,11,Action,"Action, Indie, Strategy",New World Interactive,New World Interactive,1
+223470,POSTAL 2,1,<$10,2012-11-02,2012,59.0,full,89,1,0,1,5,Action,"Action, Adventure, Indie",Running With Scissors,Running With Scissors,1
+223710,Cry of Fear,0,Free,2013-04-25,2013,,none,0,1,0,0,7,Action,"Action, Adventure, Indie",Team Psykskallar,Team Psykskallar,1
+223750,DCS World Steam Edition,0,Free,2013-08-02,2013,,none,0,1,0,0,7,Simulation,"Simulation, Free To Play",Eagle Dynamics SA,Eagle Dynamics SA,1
+224260,No More Room in Hell,0,Free,2013-10-31,2013,,none,115,1,0,1,17,Action,"Action, Indie, Free To Play",No More Room in Hell Team,Lever Games,1
+224480,Octodad: Dadliest Catch,1,$10-19.99,2014-01-30,2014,69.0,full,32,1,1,1,12,Action,"Action, Adventure, Indie",Young Horses,Young Horses,1
+224600,Defiance,0,Free,2014-06-04,2014,64.0,none,0,1,0,0,3,Action,"Action, Free To Play, Massively Multiplayer, RPG",Trion Worlds,Trion Worlds,1
+224760,FEZ,1,<$10,2013-05-01,2013,91.0,full,12,1,1,1,9,Indie,Indie,Polytron Corporation,Trapdoor,1
+225080,Brothers - A Tale of Two Sons,1,$10-19.99,2013-09-03,2013,90.0,full,12,1,0,0,9,Action,"Action, Adventure, Indie",Starbreeze Studios AB,505 Games,1
+225260,Brutal Legend,1,$10-19.99,2013-02-26,2013,80.0,full,59,1,1,1,5,Action,"Action, Adventure, Strategy",Double Fine Productions,Double Fine Productions,1
+225540,Just Cause™ 3,1,$10-19.99,2015-11-30,2015,74.0,full,66,1,0,0,10,Action,"Action, Adventure",Avalanche Studios,Square Enix,1
+225840,Sven Co-op,0,Free,2016-01-22,2016,,none,0,1,0,1,1,Action,"Action, Casual, Indie, Free To Play",Sven Co-op team,Sven Co-op team,1
+226840,Age of Wonders III,1,$20-39.99,2014-03-31,2014,80.0,none,74,1,1,1,5,RPG,"RPG, Strategy",Triumph Studios,Paradox Interactive,1
+226860,Galactic Civilizations III,1,$20-39.99,2015-05-14,2015,81.0,none,102,1,0,0,4,Strategy,Strategy,Stardock Entertainment,Stardock Entertainment,1
+227300,Euro Truck Simulator 2,1,$10-19.99,2012-10-12,2012,79.0,none,114,1,1,1,30,Indie,"Indie, Simulation",SCS Software,SCS Software,1
+227940,Heroes & Generals,0,Free,2016-10-18,2016,,none,0,1,0,0,12,Action,"Action, Free To Play, Indie, Massively Multiplayer, Strategy",TLM Partners,TLM Partners,1
+228200,Company of Heroes,1,$10-19.99,2006-09-11,2006,93.0,none,0,1,0,0,11,Action,"Action, Strategy",Relic Entertainment,Relic Entertainment,1
+228280,Baldur's Gate: Enhanced Edition,1,$10-19.99,2013-01-16,2013,78.0,none,129,1,1,1,15,Adventure,"Adventure, RPG",Beamdog,Beamdog,1
+228380,Wreckfest,1,$20-39.99,2018-06-14,2018,81.0,none,20,1,0,0,13,Action,"Action, Indie, Racing, Simulation, Sports",Bugbear,THQ Nordic,1
+230290,Universe Sandbox,1,$20-39.99,2015-08-24,2015,,none,0,1,1,0,28,Casual,"Casual, Indie, Simulation, Early Access",Giant Army,Giant Army,1
+230410,Warframe,0,Free,2013-03-25,2013,69.0,full,193,1,0,0,15,Action,"Action, RPG, Free To Play",Digital Extremes,Digital Extremes,1
+231060,Ragnarok Online 2,0,Free,2013-05-01,2013,,none,0,1,0,0,3,Free To Play,"Free To Play, Massively Multiplayer, RPG","Gravity, Inc.",Gravity Interactive,1
+231430,Company of Heroes 2,1,$10-19.99,2013-06-25,2013,80.0,none,452,1,1,1,8,Strategy,Strategy,Feral Interactive (Linux),Feral Interactive (Linux),1
+232010,Euro Truck Simulator,1,<$10,2013-03-08,2013,,none,0,1,1,0,7,Indie,"Indie, Simulation",SCS Software,SCS Software,1
+232050,Eador. Masters of the Broken World,1,$10-19.99,2013-04-19,2013,74.0,none,56,1,0,0,7,Indie,"Indie, RPG, Strategy",Snowbird Games,Snowbird Games,1
+232090,Killing Floor 2,1,$20-39.99,2016-11-18,2016,75.0,full,307,1,0,0,12,Action,Action,Tripwire Interactive,Tripwire Interactive,1
+232770,POSTAL,0,$40+,1997-11-14,1997,56.0,full,27,1,1,1,1,Action,"Action, Indie",Running With Scissors,Running With Scissors,1
+232890,Stronghold Crusader 2,1,$20-39.99,2014-09-22,2014,,none,81,1,0,0,10,Simulation,"Simulation, Strategy",Firefly Studios,Firefly Studios,1
+233130,Shadow Warrior,1,$20-39.99,2013-09-26,2013,74.0,full,92,1,1,1,11,Action,"Action, Adventure",Flying Wild Hog,Devolver Digital,1
+233270,Far Cry 3 - Blood Dragon,1,$10-19.99,2013-05-01,2013,81.0,none,19,1,0,0,8,Action,"Action, Adventure",Ubisoft Montreal,Ubisoft,1
+233290,Murdered: Soul Suspect,1,$10-19.99,2014-06-03,2014,59.0,full,48,1,0,0,7,Action,"Action, Adventure, RPG",Airtight Games,Square Enix,1
+233450,Prison Architect,1,$20-39.99,2015-10-06,2015,83.0,none,18,1,1,1,15,Indie,"Indie, Simulation, Strategy",Double Eleven,Paradox Interactive,1
+233720,Surgeon Simulator,1,<$10,2013-04-19,2013,71.0,none,123,1,1,1,13,Action,"Action, Indie, Simulation",Bossa Studios,Atari,1
+233860,Kenshi,1,$20-39.99,2018-12-06,2018,75.0,none,0,1,0,0,9,Action,"Action, Indie, RPG, Simulation, Strategy",Lo-Fi Games,Lo-Fi Games,1
+234140,Mad Max,1,$10-19.99,2015-09-01,2015,73.0,full,49,1,0,0,9,Action,"Action, Adventure",Avalanche Studios,Warner Bros. Games,1
+234630,Project CARS,0,Free,2015-05-06,2015,83.0,none,45,1,0,0,8,Racing,"Racing, Simulation, Sports",Slightly Mad Studios,Codemasters,1
+234650,Shadowrun Returns,1,$10-19.99,2013-07-25,2013,76.0,none,0,1,1,1,6,Adventure,"Adventure, Indie, RPG, Strategy",Harebrained Schemes,Paradox Interactive,1
+234710,Poker Night 2,0,Free,2013-04-26,2013,75.0,full,18,1,1,0,1,Casual,"Casual, Sports",Telltale Games,Telltale Games,1
+235340,Prime World,0,Free,2014-03-31,2014,65.0,none,0,1,0,0,4,Action,"Action, Free To Play, Massively Multiplayer, RPG",Nival,Nival,1
+235460,METAL GEAR RISING: REVENGEANCE,1,$20-39.99,2014-01-09,2014,83.0,full,60,1,1,0,7,Action,Action,PlatinumGames,KONAMI,1
+235540,Warhammer: End Times - Vermintide,1,$20-39.99,2015-10-23,2015,79.0,none,108,1,0,0,8,Action,"Action, Indie",Fatshark,Fatshark,1
+235600,Tom Clancy’s Splinter Cell Blacklist,1,$10-19.99,2013-08-20,2013,,none,28,1,0,0,16,Action,"Action, Adventure",Ubisoft Toronto,Ubisoft,1
+236090,Dust: An Elysian Tail,1,$10-19.99,2013-05-24,2013,,full,30,1,1,1,6,Action,"Action, Adventure, Indie, RPG",Humble Hearts LLC,Xbox Game Studios,1
+236110,Dungeon Defenders II,0,Free,2017-06-20,2017,,none,18,1,0,0,1,Action,"Action, Indie, RPG, Strategy, Free To Play",Chromatic Games,Chromatic Games,1
+236390,War Thunder,0,Free,2013-08-15,2013,81.0,full,91,1,1,1,18,Action,"Action, Massively Multiplayer, Simulation, Free To Play",Gaijin Entertainment,Gaijin Network Ltd,1
+236690,Blood Bowl 2: Legendary Edition (Classic),1,$20-39.99,2017-09-05,2017,76.0,full,31,1,1,0,6,Sports,"Sports, Strategy",Cyanide Studios,Slitherine Ltd.,1
+236850,Europa Universalis IV,1,$40+,2013-08-13,2013,87.0,none,373,1,1,1,4,Simulation,"Simulation, Strategy",Paradox Development Studio,Paradox Interactive,1
+236870,HITMAN™,0,Free,2016-03-11,2016,,full,69,1,1,1,10,Action,Action,Feral Interactive (Linux),Feral Interactive (Linux),1
+237310,Elsword,0,Free,2014-07-02,2014,,none,0,1,0,0,3,Action,"Action, Adventure, Casual, Massively Multiplayer, RPG, Free To Play",KOG,KOG Games,1
+237930,Transistor,1,$10-19.99,2014-05-20,2014,83.0,full,33,1,1,1,10,Action,"Action, Indie, RPG",Supergiant Games,Supergiant Games,1
+238010,Deus Ex: Human Revolution - Director's Cut,1,$10-19.99,2013-10-25,2013,91.0,full,59,1,0,0,5,Action,"Action, RPG",Eidos Montreal,Eidos Interactive Corp.,1
+238090,Sniper Elite 3,1,$20-39.99,2014-06-27,2014,,full,77,1,0,0,13,Action,"Action, Adventure",Rebellion,Rebellion,1
+238320,Outlast,1,$10-19.99,2013-09-04,2013,80.0,full,14,1,1,1,9,Action,"Action, Adventure, Indie",Red Barrels,Red Barrels,1
+238370,Magicka 2,1,$10-19.99,2015-05-26,2015,,full,47,1,1,1,8,Action,"Action, Adventure",Pieces Interactive,Paradox Interactive,1
+238430,Contagion,1,<$10,2013-10-25,2013,62.0,none,165,1,0,0,11,Action,"Action, Adventure, Indie","Monochrome, Inc","Monochrome, Inc",1
+238460,BattleBlock Theater®,1,$10-19.99,2014-05-15,2014,85.0,full,30,1,1,0,11,Action,"Action, Adventure, Casual, Indie",The Behemoth,The Behemoth,1
+238960,Path of Exile,0,Free,2013-10-23,2013,86.0,full,127,1,1,0,9,Action,"Action, Adventure, Indie, Massively Multiplayer, RPG, Free To Play",Grinding Gear Games,Grinding Gear Games,1
+239030,"Papers, Please",1,<$10,2013-08-08,2013,85.0,none,13,1,1,1,15,Adventure,"Adventure, Indie",Lucas Pope,3909,1
+239140,Dying Light,1,$20-39.99,2015-01-26,2015,87.0,full,78,1,1,1,17,Action,"Action, Adventure, RPG",Techland,Techland,1
+239160,Thief,1,$10-19.99,2014-02-27,2014,70.0,full,37,1,1,0,8,Action,"Action, Adventure",Eidos-Montréal,Eidos Interactive Corp.,1
+239200,Amnesia: A Machine for Pigs,1,$10-19.99,2013-09-10,2013,72.0,full,7,1,1,1,10,Action,"Action, Adventure, Indie",The Chinese Room,Frictional Games,1
+239350,Spelunky,1,$10-19.99,2013-08-08,2013,90.0,full,20,1,0,0,6,Indie,Indie,Mossmouth,Mossmouth,1
+239820,Game Dev Tycoon,1,<$10,2013-08-29,2013,68.0,none,35,1,1,1,17,Casual,"Casual, Indie, Simulation, Strategy",Greenheart Games 💚,Greenheart Games 💚,1
+240320,Panzar,0,Free,2013-11-25,2013,,none,0,1,0,0,7,Action,"Action, Massively Multiplayer, RPG, Free To Play",Panzar Studio,OVALIS INVESTMENTS LIMITED,1
+240720,Getting Over It with Bennett Foddy,1,<$10,2017-12-06,2017,,none,3,1,1,1,5,Action,Action,Bennett Foddy,Bennett Foddy,1
+241930,Middle-earth™: Shadow of Mordor™,1,$10-19.99,2014-09-30,2014,84.0,full,74,1,0,0,8,Unknown,Unknown,Monolith Productions,Warner Bros. Games,1
+242700,Injustice: Gods Among Us Ultimate Edition,1,$10-19.99,2013-11-12,2013,79.0,full,50,1,0,0,9,Action,Action,High Voltage Software,Warner Bros. Interactive Entertainment,1
+242720,GunZ 2: The Second Duel,0,Free,2014-05-01,2014,,none,183,1,0,0,2,Action,"Action, Indie, Free To Play",Masangsoft,Masangsoft,1
+242760,The Forest,1,$10-19.99,2018-04-30,2018,83.0,none,45,1,0,0,16,Action,"Action, Adventure, Indie, Simulation",Endnight Games Ltd,Endnight Games Ltd,1
+242860,Verdun,1,$10-19.99,2015-04-28,2015,70.0,none,59,1,1,1,12,Action,"Action, Indie, Massively Multiplayer, Simulation, Strategy",BlackMill Games,BlackMill Games,1
+242920,Banished,1,$10-19.99,2014-02-18,2014,73.0,none,36,1,0,0,1,Indie,"Indie, Simulation, Strategy",Shining Rock Software LLC,Shining Rock Software LLC,1
+243470,Watch_Dogs™,1,$10-19.99,2014-05-26,2014,77.0,none,49,1,0,0,15,Action,"Action, Adventure",Ubisoft,Ubisoft,1
+243970,"Invisible, Inc.",1,$10-19.99,2015-05-12,2015,82.0,none,23,1,1,1,1,Action,"Action, Indie, Strategy",Klei Entertainment,Klei Entertainment,1
+244160,Homeworld Remastered Collection,1,$20-39.99,2015-02-25,2015,86.0,none,34,1,1,0,6,Simulation,"Simulation, Strategy",Aspyr (Mac),2K,1
+244210,Assetto Corsa,1,$10-19.99,2014-12-19,2014,85.0,none,709,1,0,0,4,Indie,"Indie, Racing, Simulation, Sports",Kunos Simulazioni,505 Games,1
+244450,Men of War: Assault Squad 2,1,$20-39.99,2014-05-15,2014,68.0,none,415,1,0,0,9,Action,"Action, Simulation, Strategy",Digitalmindsoft,Fulqrum Publishing,1
+244850,Space Engineers,1,$10-19.99,2019-02-28,2019,,none,30,1,0,0,16,Action,"Action, Indie, Simulation, Strategy",Keen Software House,Keen Software House,1
+244930,SNOW - The Ultimate Edition,0,Free,2019-02-14,2019,,full,33,1,0,0,1,Casual,"Casual, Indie, Simulation, Sports",Crytek,Crytek,1
+245170,Skullgirls 2nd Encore,1,$20-39.99,2013-08-22,2013,83.0,full,45,1,1,1,7,Action,"Action, Indie",Hidden Variable Studios,Autumn Games,1
+245620,Tropico 5,1,$10-19.99,2014-05-23,2014,75.0,none,70,1,0,1,8,RPG,"RPG, Simulation, Strategy",Haemimont Games,Kalypso Media Digital,1
+246420,Kingdom Rush  - Tower Defense,1,<$10,2014-01-06,2014,,none,74,1,1,1,10,Strategy,Strategy,Ironhide Game Studio,Ironhide Game Studio,1
+246620,Plague Inc: Evolved,1,$10-19.99,2016-02-18,2016,,none,250,1,1,1,15,Casual,"Casual, Indie, Simulation, Strategy",Ndemic Creations,Ndemic Creations,1
+246900,Viscera Cleanup Detail,1,$10-19.99,2015-10-23,2015,,full,85,1,1,0,1,Indie,"Indie, Simulation",RuneStorm,RuneStorm,1
+247080,Crypt of the NecroDancer,1,$10-19.99,2015-04-23,2015,87.0,full,61,1,1,1,11,Action,"Action, Indie, RPG",Brace Yourself Games,Brace Yourself Games,1
+247120,Portal 2 Sixense Perceptual Pack,0,Free,2013-09-20,2013,,none,0,1,0,0,1,Action,"Action, Adventure",Unknown,Sixense,1
+248570,Toribash,0,Free,2014-05-16,2014,,none,106,1,1,1,5,Action,"Action, Indie, Strategy, Free To Play",Nabi Studios,"Nicalis, Inc.",1
+249050,Dungeon of the ENDLESS™,1,$10-19.99,2014-10-27,2014,,none,33,1,1,0,3,Adventure,"Adventure, Indie, RPG, Strategy",AMPLITUDE Studios,AMPLITUDE Studios,1
+249130,LEGO® Marvel™ Super Heroes,1,$10-19.99,2013-10-22,2013,78.0,full,45,1,0,0,10,Action,"Action, Adventure",Traveller's Tales,Warner Bros. Interactive Entertainment,1
+250180,METAL SLUG 3,1,<$10,2014-02-14,2014,,full,30,1,0,0,7,Action,Action,Dotemu,SNK CORPORATION,1
+250320,The Wolf Among Us,1,$10-19.99,2013-10-11,2013,85.0,full,35,1,0,0,1,Action,"Action, Adventure, Casual",Telltale,Telltale,1
+250400,How to Survive,1,$10-19.99,2014-08-29,2014,60.0,full,43,1,0,0,7,Action,"Action, Adventure, RPG",Eko Software,505 Games,1
+250900,The Binding of Isaac: Rebirth,1,$10-19.99,2014-11-04,2014,,full,641,1,1,1,1,Action,Action,Edmund McMillen,"Nicalis, Inc.",1
+251060,Wargame: Red Dragon,1,$20-39.99,2014-04-17,2014,78.0,none,0,1,1,1,11,Indie,"Indie, Simulation, Strategy",Eugen Systems,Eugen Systems,1
+251570,7 Days to Die,1,$40+,2024-07-25,2024,,full,43,1,1,1,14,Action,"Action, Adventure, Indie, RPG, Simulation, Strategy",The Fun Pimps,The Fun Pimps Entertainment LLC,1
+251950,WWII Online,0,Free,2023-07-06,2023,73.0,none,0,1,1,0,9,Action,"Action, Casual, Indie, Massively Multiplayer, RPG, Simulation, Strategy, Free To Play",Cornered Rat Software,"Playnet, Inc.",1
+252130,Divide By Sheep,1,<$10,2015-07-02,2015,83.0,none,19,1,1,0,1,Adventure,"Adventure, Casual, Indie",Denis Novikov,tinyBuild,1
+252490,Rust,1,$20-39.99,2018-02-08,2018,69.0,none,116,1,1,0,25,Action,"Action, Adventure, Indie, Massively Multiplayer, RPG",Facepunch Studios,Facepunch Studios,1
+252530,OMSI 2: Steam Edition,1,$20-39.99,2013-12-11,2013,,full,0,1,0,0,3,Casual,"Casual, Simulation",MR-Software GbR,Aerosoft GmbH,1
+252950,Rocket League®,0,Free,2015-07-06,2015,86.0,none,88,1,0,0,12,Action,"Action, Indie, Racing, Sports",Psyonix LLC,Psyonix LLC,1
+253710,theHunter Classic,0,Free,2014-06-03,2014,,none,170,1,0,0,17,Action,"Action, Adventure, Free To Play, Simulation, Sports",Avalanche Studios,Avalanche Studios,1
+253900,Knights and Merchants,1,<$10,2013-10-14,2013,,none,0,1,1,1,9,Simulation,"Simulation, Strategy",Topware Interactive,Topware Interactive,1
+253960,Jack Orlando: Director's Cut,1,<$10,2013-10-04,2013,,none,0,1,1,1,3,Adventure,Adventure,Toontraxx Studios,Topware Interactive,1
+253980,Enclave,1,<$10,2013-10-04,2013,71.0,none,0,1,1,1,6,Action,"Action, RPG",Starbreeze,Topware Interactive,1
+254700,Resident Evil 4 (2005),1,$10-19.99,2014-02-27,2014,79.0,full,12,1,0,0,5,Action,"Action, Adventure",Capcom,Capcom,1
+255710,Cities: Skylines,1,$20-39.99,2015-03-10,2015,85.0,none,135,1,1,1,10,Simulation,"Simulation, Strategy",Colossal Order,Paradox Interactive,1
+257350,Baldur's Gate II: Enhanced Edition,1,$10-19.99,2013-11-15,2013,78.0,none,93,1,1,1,12,Adventure,"Adventure, RPG",Beamdog,Beamdog,1
+257420,Serious Sam 4,1,$20-39.99,2020-09-24,2020,68.0,full,54,1,0,0,13,Action,"Action, Adventure, Indie",Croteam,Devolver Digital,1
+257510,The Talos Principle,1,$20-39.99,2014-12-11,2014,85.0,full,40,1,1,1,13,Action,"Action, Adventure, Indie",Croteam,Croteam,1
+257850,Hyper Light Drifter,1,$10-19.99,2016-03-31,2016,84.0,full,23,1,1,1,6,Action,"Action, Adventure, Indie, RPG",Heart Machine,Heart Machine,1
+258970,Gauntlet™ Slayer Edition,1,$10-19.99,2014-09-23,2014,,full,46,1,0,0,8,Action,"Action, Adventure, RPG",Arrowhead Game Studios,WB Games,1
+259080,Just Cause 2: Multiplayer Mod,0,Free,2013-12-16,2013,,none,20,1,0,0,7,Action,"Action, Adventure",Avalanche Studios,Square Enix,1
+261030,The Walking Dead: Season Two,1,$10-19.99,2013-12-17,2013,80.0,full,40,1,1,0,1,Adventure,Adventure,Telltale Games,Skybound Games,1
+261110,Killer is Dead - Nightmare Edition,1,$10-19.99,2014-05-23,2014,,full,48,1,0,0,6,Action,Action,KADOKAWA GAMES / GRASSHOPPER MANUFACTURE,Deep Silver,1
+261550,Mount & Blade II: Bannerlord,1,$40+,2022-10-25,2022,77.0,none,50,1,0,0,13,Action,"Action, Indie, RPG, Simulation, Strategy",TaleWorlds Entertainment,TaleWorlds Entertainment,1
+261570,Ori and the Blind Forest,0,Free,2015-03-10,2015,88.0,full,50,1,0,0,9,Action,Action,Moon Studios GmbH,Xbox Game Studios,1
+261640,Borderlands: The Pre-Sequel,1,$20-39.99,2014-10-13,2014,75.0,full,63,1,1,1,8,Action,"Action, RPG",2K Australia,2K,1
+262060,Darkest Dungeon®,1,$20-39.99,2016-01-19,2016,84.0,none,126,1,1,1,12,Indie,"Indie, RPG, Strategy",Red Hook Studios,Red Hook Studios,1
+262280,Dungeons 2,1,$10-19.99,2015-04-24,2015,70.0,none,25,1,1,1,10,RPG,"RPG, Simulation, Strategy",Realmforge Studios,Kalypso Media Digital,1
+262410,World of Guns: Gun Disassembly,0,Free,2014-05-21,2014,,none,42,1,1,1,17,Casual,"Casual, Indie, Simulation, Free To Play",Noble Empire Corp.,Noble Empire Corp.,1
+263500,Dragons and Titans,0,Free,2014-03-12,2014,43.0,none,52,1,1,1,6,Action,"Action, Adventure, Free To Play, Indie, RPG",Wyrmbyte,Versus Evil	,1
+264710,Subnautica,1,$20-39.99,2018-01-23,2018,87.0,full,17,1,1,0,27,Adventure,"Adventure, Indie",Unknown Worlds Entertainment,Unknown Worlds Entertainment,1
+265550,Dead Rising 3 Apocalypse Edition,1,$20-39.99,2014-09-05,2014,,full,88,1,0,0,11,Action,Action,Capcom Game Studio Vancouver,Capcom,1
+265590,The Red Solstice,1,<$10,2015-07-09,2015,74.0,none,73,1,0,0,1,Strategy,Strategy,Ironward,Ironward,1
+265630,Fistful of Frags,0,Free,2014-05-09,2014,,none,20,1,1,1,15,Action,"Action, Free To Play, Indie",Fistful of Frags Team,Fistful of Frags Team,1
+265930,Goat Simulator,1,<$10,2014-04-01,2014,62.0,full,127,1,1,1,14,Casual,"Casual, Indie, Simulation",Coffee Stain Studios,Coffee Stain Publishing,1
+266840,Age of Mythology: Extended Edition,1,$20-39.99,2014-05-08,2014,66.0,none,70,1,0,0,8,Simulation,"Simulation, Strategy",Ensemble Studios,Xbox Game Studios,1
+268050,The Evil Within,1,$10-19.99,2014-10-13,2014,68.0,full,71,1,0,0,7,Action,Action,Tango Gameworks,Bethesda Softworks,1
+268420,Aura Kingdom,0,Free,2014-07-04,2014,,none,0,1,0,0,1,Adventure,"Adventure, Casual, Free To Play, Massively Multiplayer, RPG",X-Legend,Aeria Games,1
+268500,XCOM® 2,1,$10-19.99,2016-02-04,2016,88.0,none,88,1,1,1,11,Strategy,Strategy,Feral Interactive (Linux),2K,1
+268870,Satellite Reign,1,$20-39.99,2015-08-27,2015,75.0,none,40,1,1,1,7,Action,"Action, Indie, Strategy",5 Lives Studios,5 Lives Studios,1
+268910,Cuphead,1,$10-19.99,2017-09-29,2017,88.0,full,42,1,1,0,12,Action,"Action, Indie",Studio MDHR Entertainment Inc.,Studio MDHR Entertainment Inc.,1
+269210,Hero Siege,1,<$10,2014-01-29,2014,,full,135,1,0,1,11,Action,"Action, Adventure, Indie, Massively Multiplayer, RPG",Panic Art Studios Ltd,Panic Art Studios Ltd,1
+269950,X-Plane 11,1,$20-39.99,2017-03-30,2017,,none,0,1,1,1,7,Simulation,Simulation,Laminar Research,Laminar Research,1
+270150,RUNNING WITH RIFLES,1,$10-19.99,2015-04-02,2015,78.0,none,45,1,1,1,12,Action,"Action, Indie",Osumia Games,Osumia Games,1
+270880,American Truck Simulator,1,$10-19.99,2016-02-02,2016,76.0,none,140,1,1,1,30,Indie,"Indie, Simulation",SCS Software,SCS Software,1
+271590,Grand Theft Auto V Legacy,0,Free,2015-04-13,2015,96.0,full,77,1,0,0,13,Action,"Action, Adventure",Rockstar North,Rockstar Games,1
+273110,Counter-Strike Nexon,0,Free,2014-10-07,2014,,none,196,1,0,0,7,Action,"Action, Casual, Indie, Massively Multiplayer, Free To Play",NEXON,NEXON,1
+273350,Evolve Stage 2,0,Free,2015-02-10,2015,77.0,full,0,1,0,0,11,Action,"Action, Free To Play",Turtle Rock Studios,2K,1
+274170,Hotline Miami 2: Wrong Number,1,$10-19.99,2015-03-10,2015,,full,29,1,1,1,7,Action,"Action, Indie",Dennaton Games,Devolver Digital,1
+274190,Broforce,1,$10-19.99,2015-10-15,2015,83.0,full,17,1,1,1,9,Action,"Action, Adventure, Casual, Indie",Free Lives,Devolver Digital,1
+274520,Darkwood,1,$10-19.99,2017-08-17,2017,80.0,full,15,1,1,1,11,Action,"Action, Adventure, RPG, Strategy",Acid Wizard Studio,Acid Wizard Studio,1
+274940,Depth,1,$10-19.99,2014-11-03,2014,65.0,full,40,1,0,0,13,Action,"Action, Indie",Ammobox Studios,Ammobox Studios,0
+275390,Guacamelee! Super Turbo Championship Edition,1,$10-19.99,2014-08-21,2014,,full,30,1,0,0,6,Action,"Action, Adventure, Indie",Drinkbox Studios,Drinkbox Studios,1
+275850,No Man's Sky,1,$40+,2016-08-12,2016,61.0,full,27,1,1,0,14,Action,"Action, Adventure",Hello Games,Hello Games,1
+278360,A Story About My Uncle,1,$10-19.99,2014-05-28,2014,73.0,full,15,1,1,1,5,Adventure,"Adventure, Casual, Indie",Gone North Games,Coffee Stain Publishing,1
+279720,The I of the Dragon,1,<$10,2015-03-06,2015,,none,0,1,1,1,5,RPG,RPG,Primal,TopWare Interactive,1
+281990,Stellaris,1,$40+,2016-05-09,2016,78.0,none,219,1,1,1,10,Simulation,"Simulation, Strategy",Paradox Development Studio,Paradox Interactive,1
+282070,This War of Mine,1,$10-19.99,2014-11-14,2014,83.0,none,59,1,0,1,12,Adventure,"Adventure, Indie, Simulation",11 bit studios,11 bit studios,1
+282140,SOMA,1,$20-39.99,2015-09-21,2015,84.0,full,10,1,1,1,8,Action,"Action, Adventure, Indie",Frictional Games,Frictional Games,1
+282440,Quake Live,1,<$10,2014-09-17,2014,,none,58,1,0,0,1,Action,Action,id Software,Bethesda Softworks,1
+284160,BeamNG.drive,1,$20-39.99,2015-05-29,2015,,none,58,1,0,0,13,Racing,"Racing, Simulation, Early Access",BeamNG,BeamNG,1
+285800,Braveland,1,<$10,2014-03-17,2014,,full,21,1,1,1,12,Adventure,"Adventure, Casual, Indie, RPG, Strategy",Tortuga Team,Tortuga Team,1
+285900,Gang Beasts,1,$10-19.99,2017-12-12,2017,,full,19,1,1,1,10,Action,"Action, Adventure, Casual, Indie, Simulation",Boneloaf,Boneloaf,1
+286160,Tabletop Simulator,1,$10-19.99,2015-06-05,2015,,full,26,1,1,1,1,Casual,"Casual, Indie, RPG, Simulation, Strategy",Berserk Games,Berserk Games,1
+286570,F1 2015,0,Free,2015-07-09,2015,61.0,full,45,1,0,1,9,Racing,"Racing, Sports",Codemasters,Codemasters,1
+286690,Metro 2033 Redux,1,$10-19.99,2014-08-25,2014,,full,49,1,1,1,10,Action,Action,4A Games,Deep Silver,1
+286940,S.K.I.L.L. - Special Force 2 (Shooter),0,Free,2015-05-19,2015,,none,0,1,0,0,13,Action,"Action, Adventure, Free To Play, Sports, Strategy","Dragonfly GF Co., LTD",Unknown,1
+287390,Metro: Last Light Redux,1,$10-19.99,2014-08-25,2014,76.0,full,49,1,1,1,10,Action,Action,4A Games,Deep Silver,1
+287700,METAL GEAR SOLID V: THE PHANTOM PAIN,1,$10-19.99,2015-09-01,2015,91.0,full,42,1,0,0,8,Action,"Action, Adventure",KONAMI,KONAMI,1
+289070,Sid Meier’s Civilization® VI,1,$40+,2016-10-20,2016,88.0,none,320,1,1,1,12,Strategy,Strategy,Aspyr (Linux),2K,1
+289130,ENDLESS Legend™,1,$20-39.99,2014-09-18,2014,82.0,none,139,1,1,0,9,RPG,"RPG, Strategy",AMPLITUDE Studios,AMPLITUDE Studios,1
+289650,Assassin's Creed® Unity,1,$20-39.99,2014-11-11,2014,,none,57,1,0,0,13,Action,"Action, Adventure",Ubisoft,Ubisoft,1
+291480,Warface: Clutch,0,Free,2014-07-01,2014,,none,67,1,0,0,10,Action,"Action, Massively Multiplayer, Free To Play",MY.GAMES,MY.GAMES,1
+291550,Brawlhalla,0,Free,2017-10-17,2017,,none,65,1,1,0,13,Action,"Action, Indie, Free To Play",Blue Mammoth Games,Ubisoft,1
+292030,The Witcher 3: Wild Hunt — Remastered,1,$40+,2015-05-18,2015,93.0,none,78,1,0,0,18,RPG,RPG,CD PROJEKT RED,CD PROJEKT RED,1
+294100,RimWorld,1,$20-39.99,2018-10-17,2018,87.0,none,0,1,1,1,24,Indie,"Indie, Simulation, Strategy",Ludeon Studios,Ludeon Studios,1
+298110,Far Cry® 4,1,$20-39.99,2014-11-17,2014,80.0,none,57,1,0,0,18,Action,"Action, Adventure","Ubisoft Montreal, Red Storm, Shanghai, Toronto, Kiev",Ubisoft,1
+299360,Block N Load,0,Free,2015-04-30,2015,72.0,none,66,1,0,0,6,Action,"Action, Massively Multiplayer, Strategy, Free To Play",Artplant,Toadman Interactive,1
+301520,Robocraft,0,Free,2017-08-24,2017,,none,43,1,1,1,11,Action,"Action, Indie, Massively Multiplayer, RPG, Simulation, Free To Play",Freejam,Freejam,1
+302510,Ryse: Son of Rome,1,<$10,2014-10-10,2014,61.0,full,73,1,0,0,6,Action,Action,Crytek,Crytek ,1
+302830,BLOCKADE 3D,0,Free,2014-12-19,2014,,none,0,1,0,0,2,Action,"Action, Free To Play, Early Access",Novalink,Novalink,1
+303390,Dead Bits,1,<$10,2014-06-07,2014,,none,0,1,1,0,1,Action,"Action, Casual, Indie",Microblast Games,SA Industry,1
+304050,Trove,0,Free,2015-07-09,2015,,none,19,1,0,0,6,Action,"Action, Adventure, Casual, Massively Multiplayer, RPG, Free To Play",gamigo US Inc.,gamigo US Inc.,1
+304390,FOR HONOR™,1,$20-39.99,2017-02-13,2017,76.0,full,60,1,0,0,14,Action,Action,Blue Byte,Ubisoft,1
+304430,INSIDE,1,$20-39.99,2016-07-07,2016,87.0,full,14,1,0,0,14,Action,"Action, Adventure, Indie",Playdead,Playdead,1
+304930,Unturned,0,Free,2017-07-07,2017,,none,95,1,1,1,1,Action,"Action, Adventure, Casual, Indie, Free To Play",Smartly Dressed Games,Smartly Dressed Games,1
+305620,The Long Dark,1,$10-19.99,2017-08-01,2017,,full,87,1,1,1,19,Adventure,"Adventure, Indie, Simulation, Strategy",Hinterland Studio Inc.,Hinterland Studio Inc.,1
+306130,The Elder Scrolls® Online,1,$10-19.99,2017-05-22,2017,80.0,none,0,1,1,0,7,Action,"Action, Adventure, Massively Multiplayer, RPG",ZeniMax Online Studios,Bethesda Softworks,1
+307690,Sleeping Dogs: Definitive Edition,1,$10-19.99,2014-10-08,2014,,full,59,1,1,0,7,Action,"Action, Adventure, Racing",Feral Interactive (Mac),Feral Interactive (Mac),1
+307780,Mortal Kombat X,1,$10-19.99,2015-04-13,2015,84.0,full,73,1,0,0,8,Action,Action,NetherRealm Studios,Warner Bros. Games,1
+308040,Back to Bed,1,<$10,2014-08-06,2014,,full,20,1,1,1,10,Action,"Action, Casual, Indie",Bedtime Digital Games,Bedtime Digital Games,1
+310560,DiRT Rally,0,Free,2015-12-07,2015,86.0,full,170,1,1,1,7,Racing,"Racing, Simulation, Sports",Codemasters,Codemasters,1
+310950,Street Fighter V,1,$10-19.99,2016-02-15,2016,89.0,full,45,1,0,0,14,Action,Action,"CAPCOM Co., Ltd.","CAPCOM Co., Ltd.",1
+311210,Call of Duty®: Black Ops III,1,$40+,2015-11-05,2015,73.0,full,98,1,1,0,11,Action,"Action, Adventure",Aspyr (Mac),Activision,1
+311690,Enter the Gungeon,1,$10-19.99,2016-04-05,2016,84.0,full,54,1,0,1,11,Action,"Action, Adventure, Indie",Dodge Roll,Devolver Digital,1
+312530,Duck Game,1,$10-19.99,2015-06-04,2015,82.0,full,18,1,0,0,1,Action,"Action, Indie",Landon Podbielski,CORPTRON GAMES CORP.,1
+312660,Sniper Elite 4,1,$40+,2017-02-13,2017,78.0,full,85,1,0,0,10,Action,"Action, Adventure",Rebellion,Rebellion,1
+312990,The Expendabros,0,Free,2014-08-05,2014,,full,0,1,1,0,1,Action,"Action, Adventure, Indie, Free To Play",Free Lives,Devolver Digital,1
+314160,Microsoft Flight Simulator X: Steam Edition,1,$20-39.99,2014-12-18,2014,,none,0,1,0,0,1,Simulation,Simulation,Microsoft Game Studios,Xbox Game Studios,1
+316010,Magic Duels,0,Free,2015-07-29,2015,,full,49,1,0,0,11,Free To Play,"Free To Play, Strategy",Stainless Games Ltd.,Wizards of the Coast LLC,1
+319510,Five Nights at Freddy's,1,<$10,2014-08-19,2014,78.0,none,0,1,0,0,1,Indie,"Indie, Simulation",Scott Cawthon,Scott Cawthon,1
+319630,Life is Strange - Episode 1,0,Free,2015-01-29,2015,,full,60,1,1,1,6,Action,"Action, Adventure",DONTNOD Entertainment,Feral Interactive (Linux),1
+322170,Geometry Dash,1,<$10,2014-12-22,2014,,none,547,1,1,0,1,Action,"Action, Indie",RobTop Games,RobTop Games,1
+322330,Don't Starve Together,1,$10-19.99,2016-04-21,2016,83.0,full,0,1,1,1,12,Action,"Action, Adventure, Indie, RPG, Simulation, Strategy",Klei Entertainment,Klei Entertainment,1
+323190,Frostpunk,1,$20-39.99,2018-04-24,2018,84.0,none,115,1,0,0,12,Simulation,"Simulation, Strategy",11 bit studios,11 bit studios,1
+323580,Jotun: Valhalla Edition,1,$10-19.99,2015-09-29,2015,79.0,full,36,1,1,1,13,Action,"Action, Adventure, Indie",Thunder Lotus,Thunder Lotus,1
+323850,Move or Die,1,$10-19.99,2016-01-21,2016,80.0,full,66,1,0,1,16,Action,"Action, Indie",Those Awesome Guys,Those Awesome Guys,1
+324800,Shadow Warrior 2,1,$20-39.99,2016-10-13,2016,78.0,full,64,1,0,0,8,Action,"Action, Adventure",Flying Wild Hog,Devolver Digital,1
+325610,Total War: ATTILA,1,$10-19.99,2015-02-17,2015,80.0,none,118,1,1,1,9,Strategy,Strategy,CREATIVE ASSEMBLY,Feral Interactive,1
+326460,ShellShock Live,1,<$10,2020-05-22,2020,,full,63,1,1,1,11,Action,"Action, Casual, Indie, Massively Multiplayer, Strategy",kChamp Games,kChamp Games,1
+327690,Gigantic,0,Free,2017-07-19,2017,76.0,none,0,1,0,0,3,Action,"Action, Free To Play, Strategy",Motiga Inc.,Perfect World Entertainment,1
+329050,Devil May Cry 4 Special Edition,1,$20-39.99,2015-06-23,2015,,full,42,1,0,0,8,Action,Action,"CAPCOM Co., Ltd.","CAPCOM Co., Ltd. ",1
+329110,Gems of War - Puzzle RPG,0,Free,2014-11-20,2014,,none,168,1,0,0,7,Action,"Action, Adventure, Casual, RPG, Strategy, Free To Play",Infinity Plus 2,505 Games,1
+329430,State of Decay: YOSE,1,$10-19.99,2015-04-27,2015,,full,72,1,0,0,7,Action,"Action, RPG, Simulation",Undead Labs,Xbox Game Studios,1
+330020,Children of Morta,1,$20-39.99,2019-09-03,2019,82.0,full,45,1,1,1,13,Action,"Action, Adventure, Indie, RPG",Dead Mage,11 bit studios,1
+331360,Heavy Metal Machines,0,Free,2018-09-19,2018,,full,0,1,0,0,9,Action,"Action, Casual, Free To Play, Indie, Sports",Hoplon,Forthright Entertainment,1
+332070,School of Dragons,0,Free,2014-12-04,2014,,none,110,1,0,0,9,Adventure,"Adventure, Free To Play, Massively Multiplayer, RPG","JumpStart Games, Inc.","JumpStart Games, Inc.",1
+332800,Five Nights at Freddy's 2,1,<$10,2014-11-10,2014,62.0,none,0,1,0,0,1,Indie,Indie,Scott Cawthon,Scott Cawthon,1
+332950,Dark Deception,0,Free,2018-09-26,2018,,none,40,1,0,0,12,Action,"Action, Adventure, Indie, Free To Play",Glowstick Entertainment,Glowstick Entertainment,1
+333420,Cossacks 3,1,$10-19.99,2016-09-20,2016,,none,103,1,0,1,12,Action,"Action, Adventure, Strategy",GSC Game World,GSC Game World,1
+333930,Dirty Bomb®,0,Free,2015-06-02,2015,63.0,none,77,1,0,0,6,Action,"Action, Free To Play",Splash Damage,Warchest Ltd.,1
+334210,Fortified,1,$10-19.99,2016-02-03,2016,,full,23,1,0,0,1,Action,"Action, Indie, Strategy",Siege Camp,Siege Camp,1
+334230,Town of Salem,1,<$10,2014-12-15,2014,,none,361,1,1,0,3,Action,"Action, Casual, RPG, Strategy",BlankMediaGames,Digital Bandidos,1
+335240,Transformice,0,Free,2015-01-30,2015,,none,14,1,1,1,24,Free To Play,"Free To Play, Indie, Massively Multiplayer",Atelier 801,Atelier 801,1
+335300,DARK SOULS™ II: Scholar of the First Sin,1,$20-39.99,2015-04-01,2015,79.0,full,38,1,0,0,10,Action,"Action, RPG","FromSoftware, Inc.",Bandai Namco Entertainment,1
+335330,Brick-Force,0,Free,2014-12-11,2014,,none,0,1,0,0,6,Action,"Action, Free To Play",Exe Games Inc.,Infernum Games GmbH,1
+337000,Deus Ex: Mankind Divided,1,$20-39.99,2016-08-23,2016,83.0,full,81,1,1,1,8,Action,"Action, RPG",Eidos Montreal,Eidos Interactive Corp.,1
+337320,Paint the Town Red,1,$10-19.99,2021-07-29,2021,,full,30,1,1,1,27,Action,"Action, Indie",South East Games,South East Games,1
+339280,Strife®,0,Free,2015-05-22,2015,,none,46,1,0,1,1,Action,"Action, RPG, Strategy, Free To Play",S2 Games,S2 Games,1
+339340,Resident Evil 0,1,$10-19.99,2016-01-19,2016,,full,47,1,0,0,8,Action,"Action, Adventure","CAPCOM Co., Ltd.","CAPCOM Co., Ltd.",1
+339600,VEGA Conflict,0,Free,2015-12-14,2015,,none,40,1,1,0,12,Massively Multiplayer,"Massively Multiplayer, Strategy, Free To Play",KIXEYE,KIXEYE,1
+339800,HuniePop,1,<$10,2015-01-19,2015,,none,20,1,1,1,1,Indie,"Indie, RPG, Simulation, Strategy",HuniePot,HuniePot,1
+341800,Keep Talking and Nobody Explodes,1,$10-19.99,2015-10-08,2015,71.0,full,10,1,1,1,26,Indie,Indie,Steel Crate Games,Steel Crate Games,1
+341940,Hatred,1,<$10,2015-06-01,2015,,full,74,1,0,1,9,Action,"Action, Indie",Destructive Creations,Destructive Creations,1
+342200,MechWarrior Online™ Legends,0,Free,2015-12-10,2015,,none,36,1,0,0,1,Action,"Action, Massively Multiplayer, Simulation, Strategy, Free To Play",Piranha Games Inc.,Piranha Games Inc.,1
+343710,Kholat,1,$10-19.99,2015-06-09,2015,64.0,full,20,1,0,0,14,Adventure,"Adventure, Indie",IMGN.PRO,IMGN.PRO,1
+346010,Besiege,1,$10-19.99,2020-02-18,2020,,none,54,1,1,1,14,Indie,"Indie, Simulation",Spiderling Studios,Spiderling Studios,1
+346110,ARK: Survival Evolved,1,$10-19.99,2017-08-27,2017,70.0,full,32,1,1,0,21,Action,"Action, Adventure, Indie, Massively Multiplayer, RPG",Efecto Studios,Snail Games USA,1
+346330,BrainBread 2,0,Free,2022-03-09,2022,,none,100,1,1,1,19,Action,"Action, Adventure, Indie, Free To Play",Reperio Studios,Reperio Studios,1
+346900,AdVenture Capitalist,0,Free,2015-03-30,2015,,none,31,1,1,1,1,Casual,"Casual, Indie, Free To Play",Hyper Hippo Games,Hyper Hippo Games,1
+347560,Terra Incognita Chapter One: The Descendant,1,<$10,2015-02-03,2015,,full,15,1,0,0,1,Adventure,"Adventure, Indie, RPG, Early Access",Back To Basics Gaming,Back To Basics Gaming,1
+349040,NARUTO SHIPPUDEN: Ultimate Ninja STORM 4,1,$10-19.99,2016-02-04,2016,,full,53,1,0,0,12,Action,"Action, Adventure",CyberConnect2 Co. Ltd.,BANDAI NAMCO Entertainment,1
+349700,Romero's Aftermath,0,Free,2015-09-24,2015,,none,0,1,0,0,2,Violent,"Violent, Action, Free To Play, Indie, Massively Multiplayer",Free Reign Entertainment,Free Reign East LLC,1
+350080,Wolfenstein: The Old Blood,1,$10-19.99,2015-05-04,2015,76.0,none,50,1,0,0,6,Action,Action,MachineGames,Bethesda Softworks,1
+350640,Sherlock Holmes: The Devil's Daughter,1,$20-39.99,2016-06-10,2016,65.0,full,25,1,0,0,16,Action,"Action, Adventure",Frogwares,Frogwares,1
+351940,The Descendant,1,$10-19.99,2016-03-24,2016,59.0,full,50,1,1,0,5,Adventure,"Adventure, Casual, Indie",Gaming Corps AB,Microids,1
+352400,LEGO® Jurassic World,1,$10-19.99,2015-06-11,2015,72.0,full,49,1,0,0,10,Action,"Action, Adventure",TT Games Ltd,Warner Bros. Interactive Entertainment,1
+355180,Codename CURE,0,Free,2017-10-31,2017,,none,44,1,0,1,12,Action,"Action, Free To Play",Raptor Byte,Raptor Byte,1
+355840,Survarium,0,Free,2015-04-02,2015,,none,73,1,0,0,10,Action,"Action, Free To Play, Massively Multiplayer, RPG, Early Access",Vostok Games,Vostok Games,1
+356190,Middle-earth™: Shadow of War™,1,$40+,2017-10-09,2017,,full,72,1,0,0,13,Action,"Action, Adventure, RPG",Monolith Productions,WB Games,1
+356670,Spooky's Jump Scare Mansion,0,Free,2015-07-28,2015,,none,0,1,0,0,1,Action,"Action, Adventure, Free To Play, Indie",Lag Studios,Lag Studios,1
+357900,Make it indie!,1,<$10,2015-04-01,2015,,none,9,1,1,1,2,Adventure,"Adventure, Indie, Simulation",Sometimes You,Sometimes You,1
+359320,Elite Dangerous,1,$10-19.99,2015-04-02,2015,80.0,none,0,1,0,0,6,Action,"Action, Adventure, Massively Multiplayer, RPG, Simulation, Strategy",Frontier Developments,Frontier Developments,1
+359550,Tom Clancy's Rainbow Six Siege,0,$10-19.99,2015-12-01,2015,,full,48,1,0,0,16,Action,"Action, Free To Play",Ubisoft Montreal,Ubisoft,1
+359870,FINAL FANTASY X/X-2 HD Remaster,1,$20-39.99,2016-05-12,2016,,none,69,1,0,0,8,RPG,RPG,Square Enix,Square Enix,1
+360430,Mafia III: Definitive Edition,1,$20-39.99,2020-05-19,2020,,full,85,1,1,0,14,Action,"Action, Adventure",Aspyr (Mac),2K,1
+360970,Heaven Forest NIGHTS,1,<$10,2017-03-14,2017,,none,24,1,1,1,1,Action,"Action, Adventure",Fabio Ferrara,Chubby Pixel,1
+361280,Turmoil,1,$10-19.99,2016-06-02,2016,73.0,none,39,1,1,1,14,Indie,"Indie, Simulation, Strategy",Gamious,Gamious,1
+361420,ASTRONEER,1,$20-39.99,2019-02-05,2019,,full,56,1,0,0,13,Adventure,"Adventure, Indie",System Era Softworks,System Era Softworks,1
+362680,Fran Bow,1,$10-19.99,2015-08-27,2015,70.0,none,18,1,1,1,6,Adventure,"Adventure, Indie",Killmonday Games AB,Killmonday Games AB,1
+362890,Black Mesa,1,$10-19.99,2020-03-06,2020,84.0,none,50,1,0,1,30,Action,"Action, Adventure, Indie",Crowbar Collective,Crowbar Collective,1
+362960,Tyranny,1,$20-39.99,2016-11-10,2016,80.0,none,70,1,1,1,6,Adventure,"Adventure, RPG",Obsidian Entertainment,Paradox Interactive,1
+363970,Clicker Heroes,0,Free,2015-05-13,2015,,full,111,1,1,0,26,Adventure,"Adventure, Casual, Indie, RPG, Simulation, Strategy, Free To Play",Playsaurus,Playsaurus,1
+364360,Total War: WARHAMMER,1,$40+,2016-05-24,2016,86.0,none,185,1,1,1,13,Action,"Action, Strategy",CREATIVE ASSEMBLY,Feral Interactive (Linux),1
+364470,The Elder Scrolls®: Legends™,0,Free,2017-05-31,2017,,none,0,1,1,0,8,Free To Play,Free To Play,"Sparkypants Studios, LLC",Bethesda Softworks,1
+365360,Battle Brothers,1,$20-39.99,2017-03-24,2017,80.0,none,101,1,0,0,1,RPG,"RPG, Simulation, Strategy",Overhype Studios,Hooded Horse,1
+365450,Hacknet,1,<$10,2015-08-12,2015,82.0,none,11,1,1,1,9,Indie,"Indie, Simulation",Team Fractal Alligator,Fellow Traveller,1
+365590,Tom Clancy’s The Division™,1,$20-39.99,2016-03-07,2016,,full,60,1,0,0,15,Action,"Action, Adventure, RPG",Massive Entertainment,Ubisoft,1
+365670,Blender,0,Free,2015-04-24,2015,,none,0,1,1,1,12,Animation & Modeling,"Animation & Modeling, Design & Illustration, Video Production",Blender Foundation,Blender Foundation,1
+367500,Dragon's Dogma: Dark Arisen,1,$20-39.99,2016-01-15,2016,81.0,full,59,1,0,0,7,Action,"Action, Adventure, RPG",Capcom,Capcom,1
+367520,Hollow Knight,1,$10-19.99,2017-02-24,2017,87.0,full,63,1,1,1,11,Action,"Action, Adventure, Indie",Team Cherry,Team Cherry,1
+368070,Sniper Ghost Warrior 3,1,$10-19.99,2017-04-24,2017,,none,48,1,0,0,11,Action,Action,CI Games,CI Games,1
+368230,Kingdom: Classic,0,Free,2015-10-21,2015,74.0,full,34,1,1,1,10,Indie,"Indie, Simulation, Strategy",Licorice,Raw Fury,1
+368260,Marvel's Midnight Suns,1,$40+,2022-12-01,2022,,full,72,1,0,0,11,RPG,"RPG, Strategy",Firaxis Games,2K,1
+368370,Her Story,1,<$10,2015-06-24,2015,86.0,none,13,1,1,0,2,Adventure,"Adventure, Casual, Indie, Simulation",Sam Barlow,Sam Barlow,1
+368500,Assassin's Creed® Syndicate,1,$20-39.99,2015-11-18,2015,74.0,none,56,1,0,0,15,Action,"Action, Adventure","Ubisoft Quebec, in collaboration with Ubisoft Annecy, Bucharest, Kiev, Montreal, Montpellier, Shanghai, Singapore, Sofia, Toronto studios",Ubisoft,1
+370910,Kathy Rain,1,<$10,2016-05-05,2016,77.0,none,20,1,1,0,6,Adventure,"Adventure, Indie",Clifftop Games,Raw Fury,1
+371660,Far Cry® Primal,1,$20-39.99,2016-02-29,2016,74.0,none,55,1,0,0,19,Action,"Action, Adventure",Ubisoft,Ubisoft,1
+372000,Tree of Savior (English Ver.),0,Free,2016-03-28,2016,,none,37,1,0,0,7,Massively Multiplayer,"Massively Multiplayer, RPG, Free To Play","IMCGAMES Co.,Ltd.","IMCGAMES Co.,Ltd.",1
+373420,Divinity: Original Sin - Enhanced Edition,1,$20-39.99,2015-10-27,2015,94.0,full,54,1,1,1,11,Adventure,"Adventure, Indie, RPG, Strategy",Larian Studios,Larian Studios,1
+374040,Portal Knights,1,$10-19.99,2017-05-18,2017,72.0,none,40,1,0,0,17,Action,"Action, Adventure, RPG",Keen Games GmbH,505 Games,1
+374320,DARK SOULS™ III,1,$40+,2016-04-11,2016,89.0,full,43,1,0,0,12,Action,Action,"FromSoftware, Inc.",Bandai Namco Entertainment,1
+375480,Chronicon,1,$10-19.99,2020-08-21,2020,,full,160,1,0,1,5,Action,"Action, Adventure, Indie, RPG",Subworld,Subworld,1
+375910,Anno 2205™,1,$20-39.99,2015-11-02,2015,72.0,none,198,1,0,0,6,Simulation,"Simulation, Strategy",Blue Byte,Ubisoft,1
+376570,WildStar,0,Free,2016-06-09,2016,82.0,none,142,1,0,0,3,Free To Play,"Free To Play, Massively Multiplayer, RPG",Carbine Studios,NCSOFT,1
+377160,Fallout 4,1,$10-19.99,2015-11-09,2015,84.0,full,84,1,0,0,10,RPG,RPG,Bethesda Game Studios,Bethesda Softworks,1
+377300,Thunder Tier One,0,Free,2021-12-07,2021,65.0,none,36,1,0,0,6,Action,"Action, Simulation, Free To Play","KRAFTON, Inc.","KRAFTON, Inc.",1
+377840,FINAL FANTASY IX,1,$20-39.99,2016-04-14,2016,84.0,none,85,1,0,0,5,RPG,RPG,Square Enix,Square Enix,1
+378540,The Surge,1,$10-19.99,2017-05-15,2017,72.0,full,67,1,0,0,11,Action,"Action, RPG",Deck13,Focus Entertainment,1
+378860,Project CARS 2,0,Free,2017-09-21,2017,84.0,none,47,1,0,0,12,Racing,Racing,Slightly Mad Studios,BANDAI NAMCO Entertainment,1
+379430,Kingdom Come: Deliverance,1,$20-39.99,2018-02-13,2018,76.0,full,82,1,0,0,14,Action,"Action, Adventure, RPG",Warhorse Studios,Deep Silver,1
+379720,DOOM,1,$10-19.99,2016-05-12,2016,85.0,none,54,1,0,0,10,Action,Action,id Software,Bethesda Softworks,1
+380600,Fishing Planet,0,Free,2017-08-28,2017,,full,17,1,1,1,13,Massively Multiplayer,"Massively Multiplayer, Simulation, Sports, Free To Play",Fishing Planet LLC,Fishing Planet LLC,1
+380840,Teeworlds,0,Free,2015-08-24,2015,,none,0,1,1,1,19,Action,"Action, Free To Play, Indie",Teeworlds Team,Teeworlds Team,1
+381210,Dead by Daylight,1,$10-19.99,2016-06-14,2016,,full,311,1,0,0,15,Action,Action,Behaviour Interactive Inc.,Behaviour Interactive Inc.,1
+382490,Relic Hunters Zero: Remix,0,Free,2015-08-18,2015,,full,44,1,1,1,21,Action,"Action, Indie, Free To Play",Rogue Snail,Akupara Games,1
+383080,Sakura Clicker,0,Free,2015-07-29,2015,,none,0,1,0,0,1,Casual,"Casual, Free To Play, Indie",Winged Cloud,Winged Cloud,1
+383120,Empyrion - Galactic Survival,1,$10-19.99,2020-08-05,2020,,none,22,1,0,0,8,Adventure,"Adventure, Indie, Simulation, Strategy",Eleon Game Studios,Eleon Game Studios,1
+383150,Dead Island Definitive Edition,1,$10-19.99,2016-05-31,2016,,full,57,1,0,1,8,Action,Action,Techland,Deep Silver,1
+383180,Dead Island: Riptide Definitive Edition,1,$10-19.99,2016-05-31,2016,,full,35,1,0,1,8,Action,Action,Techland,Deep Silver,1
+383870,Firewatch,1,$10-19.99,2016-02-09,2016,81.0,full,10,1,1,1,7,Adventure,"Adventure, Indie",Campo Santo,Campo Santo,1
+383980,Rivals of Aether,1,$20-39.99,2017-03-28,2017,,full,36,1,0,0,2,Indie,Indie,Aether Studios,Aether Studios,1
+386180,Crossout,0,Free,2017-07-26,2017,,full,193,1,0,0,9,Action,"Action, Adventure, Massively Multiplayer, Racing, Free To Play",Targem Games,Gaijin Network Ltd,1
+386360,SMITE®,0,Free,2015-09-08,2015,83.0,full,319,1,0,0,10,Action,"Action, Adventure, Casual, Indie, Massively Multiplayer, RPG, Simulation, Strategy, Free To Play",Titan Forge Games,Hi-Rez Studios,1
+386940,Ultimate Chicken Horse,1,$10-19.99,2016-03-04,2016,,full,31,1,1,1,15,Action,"Action, Casual, Indie",Clever Endeavour Games,Clever Endeavour Games,1
+387290,Ori and the Blind Forest: Definitive Edition,1,$10-19.99,2016-04-27,2016,88.0,full,57,1,0,0,8,Action,Action,Moon Studios GmbH,Xbox Game Studios,1
+387990,Scrap Mechanic,1,$20-39.99,2026-07-24,2026,,none,34,1,0,0,11,Action,"Action, Adventure, Indie, Simulation",Axolot Games,Axolot Games,1
+388410,Darksiders II Deathinitive Edition,1,$20-39.99,2015-11-05,2015,,full,50,1,0,0,9,Action,"Action, Adventure, RPG",Gunfire Games,THQ Nordic,1
+389430,Knight Online,0,Free,2016-01-25,2016,,none,0,1,0,0,2,Action,"Action, Adventure, Free To Play, Massively Multiplayer, RPG",Mgame,NTTGame,1
+389570,Mitos.is: The Game,0,Free,2015-07-29,2015,,full,0,1,1,0,19,Casual,"Casual, Simulation, Free To Play",Freakinware Studios,Freakinware Studios,1
+389730,TEKKEN 7,1,$20-39.99,2017-06-01,2017,82.0,full,42,1,0,0,11,Action,"Action, Sports",BANDAI NAMCO Studios Inc.,BANDAI NAMCO Entertainment,1
+391220,Rise of the Tomb Raider™,1,$20-39.99,2016-02-09,2016,86.0,full,143,1,1,1,14,Action,"Action, Adventure",Crystal Dynamics,Crystal Dynamics,1
+391460,WARMODE,0,Free,2019-09-13,2019,,none,0,1,0,0,3,Action,"Action, Free To Play",Novalink,Novalink,1
+391540,Undertale,1,<$10,2015-09-15,2015,92.0,none,0,1,1,1,2,Indie,"Indie, RPG",tobyfox,tobyfox,1
+391720,Layers of Fear (2016),1,$10-19.99,2016-02-15,2016,73.0,none,27,1,1,1,12,Adventure,"Adventure, Indie",Bloober Team SA,Bloober Team SA,1
+392110,ENDLESS Space™ 2,1,$20-39.99,2017-05-18,2017,80.0,none,115,1,1,0,10,Strategy,Strategy,AMPLITUDE Studios,AMPLITUDE Studios,1
+392160,X4: Foundations,1,$40+,2018-11-30,2018,,full,172,1,0,1,14,Action,"Action, Simulation, Strategy",Egosoft,Egosoft,1
+393380,Squad,1,$20-39.99,2020-09-23,2020,,none,0,1,0,0,10,Action,"Action, Indie, Massively Multiplayer, Strategy",Offworld,Offworld,1
+394310,Punch Club,1,<$10,2016-01-08,2016,73.0,none,47,1,0,1,13,Indie,"Indie, RPG, Strategy",Lazy Bear Games,tinyBuild,1
+394360,Hearts of Iron IV,1,$40+,2016-06-06,2016,83.0,none,293,1,1,1,10,Simulation,"Simulation, Strategy",Paradox Development Studio,Paradox Interactive,1
+394510,HELLDIVERS™ Dive Harder Edition,1,$10-19.99,2015-12-07,2015,83.0,none,39,1,0,0,19,Action,Action,Arrowhead Game Studios,PlayStation Publishing LLC,1
+395170,DISTRAINT: Deluxe Edition,1,<$10,2015-10-21,2015,76.0,full,16,1,0,0,12,Adventure,"Adventure, Casual, Indie",Jesse Makkonen,Jesse Makkonen,1
+397540,Borderlands 3,1,$40+,2020-03-13,2020,81.0,full,81,1,0,0,11,Action,"Action, RPG",Gearbox Software,2K,1
+397900,Business Tour - Board Game with Online Multiplayer,0,Free,2017-07-27,2017,,full,19,1,1,0,23,Adventure,"Adventure, Casual, Indie, Massively Multiplayer, Simulation, Strategy, Free To Play",8Floor,8Floor,1
+397950,Clustertruck,1,$10-19.99,2016-09-27,2016,76.0,full,19,1,1,1,1,Action,"Action, Indie",Landfall,tinyBuild,1
+399810,Call of Cthulhu®,1,$10-19.99,2018-10-29,2018,,full,49,1,0,0,12,Adventure,"Adventure, RPG",Cyanide Studio,Focus Entertainment,1
+400040,ShareX,0,Free,2015-10-02,2015,,none,0,1,0,0,22,Free To Play,"Free To Play, Audio Production, Design & Illustration, Photo Editing, Utilities, Video Production, Web Publishing",ShareX Team,ShareX Team,1
+400250,Heaven Island - VR MMO,1,<$10,2015-12-23,2015,,full,12,1,1,1,1,Adventure,"Adventure, Indie, Massively Multiplayer",Fabio Ferrara,Chubby Pixel,1
+400750,Call to Arms - Gates of Hell: Ostfront,1,$20-39.99,2021-06-11,2021,,none,414,1,0,0,10,Action,"Action, Simulation, Strategy",Barbedwire Studios,Digitalmindsoft,1
+403190,Planetbase,1,$10-19.99,2015-10-15,2015,,none,30,1,1,0,4,Indie,"Indie, Simulation, Strategy",Madruga Works,Madruga Works,1
+403640,Dishonored 2,1,$20-39.99,2016-11-11,2016,86.0,none,50,1,0,0,10,Action,Action,Arkane Studios,Bethesda Softworks,1
+404410,Endless Sky,0,Free,2015-10-30,2015,,none,0,1,1,1,1,Action,"Action, Adventure, Indie, RPG, Simulation, Free To Play",Michael Zahniser,Michael Zahniser,1
+404790,Godot Engine,0,Free,2016-02-23,2016,,none,0,1,1,1,29,Game Development,Game Development,Godot Engine,Godot Engine,1
+407530,ARK: The Survival Of The Fittest,1,$10-19.99,2017-08-29,2017,,none,0,1,0,0,20,Action,"Action, Adventure, Indie, Massively Multiplayer, RPG, Strategy",Efecto Studios,Studio Wildcard,1
+409710,BioShock™ Remastered,1,$10-19.99,2016-09-15,2016,80.0,full,65,1,1,0,7,Action,"Action, RPG",2K Australia,2K,1
+409720,BioShock™ 2 Remastered,1,$10-19.99,2016-09-15,2016,,full,53,1,1,0,7,Action,"Action, RPG",2K Australia,2K,1
+410110,12 is Better Than 6,1,<$10,2015-11-20,2015,74.0,full,46,1,1,1,6,Action,"Action, Indie",Ink Stains Games,HypeTrain Digital,1
+410320,EARTH DEFENSE FORCE 4.1 The Shadow of New Despair,1,$10-19.99,2016-07-18,2016,79.0,full,51,1,0,0,2,Action,Action,SANDLOT,D3PUBLISHER,1
+410900,Forts,1,$10-19.99,2017-04-19,2017,74.0,none,68,1,0,0,17,Action,"Action, Indie, Strategy",EarthWork Games,EarthWork Games,1
+411300,ELEX,1,$20-39.99,2017-10-17,2017,67.0,full,50,1,0,0,9,Action,"Action, Adventure, RPG",Piranha Bytes,THQ Nordic,1
+412020,Metro Exodus,1,$20-39.99,2020-02-14,2020,85.0,full,68,1,1,1,15,Action,Action,4A Games,Deep Silver,1
+412220,DDNet,0,Free,2020-08-17,2020,,none,0,1,1,1,35,Action,"Action, Indie, Free To Play",DDNet Team,DDNet Team,1
+412880,Drift Streets Japan,1,<$10,2015-12-21,2015,,none,0,1,0,0,1,Action,"Action, Indie, Massively Multiplayer, Racing, Simulation, Sports",JDM4iK Games,BATYSTORE LTD,1
+413150,Stardew Valley,1,$10-19.99,2016-02-26,2016,89.0,full,49,1,1,1,12,Indie,"Indie, RPG, Simulation",ConcernedApe,ConcernedApe,1
+413410,Danganronpa: Trigger Happy Havoc,1,$10-19.99,2016-02-18,2016,82.0,full,38,1,1,1,3,Adventure,Adventure,Abstraction Games,"Spike Chunsoft Co., Ltd.",1
+414340,Hellblade: Senua's Sacrifice,1,$20-39.99,2017-08-07,2017,83.0,full,14,1,0,0,20,Action,"Action, Adventure, Indie",Ninja Theory,Ninja Theory,1
+414700,Outlast 2,1,$10-19.99,2017-04-24,2017,75.0,full,24,1,0,0,10,Action,"Action, Adventure, Indie",Red Barrels,Red Barrels,1
+417860,Emily is Away,0,Free,2015-11-20,2015,,none,20,1,1,1,1,Adventure,"Adventure, Casual, Free To Play, Indie, Simulation",Kyle Seeley,Kyle Seeley,1
+417910,Street Warriors Online,1,<$10,2016-12-16,2016,,none,43,1,0,0,7,Action,"Action, Massively Multiplayer, Simulation, Sports",Crazy Rocks Studios,Crazy Rocks Studios,1
+418070,Turbo Pug,1,<$10,2015-11-09,2015,,none,0,1,0,0,1,Casual,"Casual, Indie",Back To Basics Gaming,Back To Basics Gaming,1
+418240,Shadow Tactics: Blades of the Shogun,1,$20-39.99,2016-12-06,2016,85.0,full,44,1,1,1,13,Indie,"Indie, Strategy",Mimimi Games,Daedalic Entertainment,1
+418370,Resident Evil 7 Biohazard,1,$10-19.99,2017-01-23,2017,83.0,full,58,1,0,0,15,Action,"Action, Adventure","CAPCOM Co., Ltd.","CAPCOM Co., Ltd.",1
+418460,Rising Storm 2: Vietnam,1,$20-39.99,2017-05-30,2017,81.0,none,132,1,0,0,10,Action,"Action, Massively Multiplayer, Simulation, Strategy",Antimatter Games,Tripwire Interactive,1
+418530,Spelunky 2,1,$10-19.99,2020-09-29,2020,91.0,full,32,1,0,0,13,Action,"Action, Indie",BlitWorks,Mossmouth,1
+420530,OneShot,1,<$10,2016-12-08,2016,80.0,none,11,1,1,1,9,Adventure,"Adventure, Casual, Indie",Future Cat LLC,KOMODO,1
+422100,Heaven Island Life,1,<$10,2016-04-21,2016,,none,0,1,0,0,1,Indie,"Indie, Simulation",Fabio Ferrara,Chubby Pixel,1
+423230,Furi,1,$10-19.99,2016-07-05,2016,76.0,full,33,1,0,0,11,Action,"Action, Indie",The Game Bakers,The Game Bakers,1
+424280,Iron Snout,0,Free,2016-01-27,2016,,none,37,1,1,1,1,Action,"Action, Indie, Free To Play",SnoutUp,SnoutUp,1
+424370,Wolcen: Lords of Mayhem,1,$10-19.99,2020-02-13,2020,60.0,none,64,1,0,0,11,Action,"Action, Adventure, Indie, RPG",WOLCEN Studio,WOLCEN Studio,1
+424840,Little Nightmares,1,$10-19.99,2017-04-27,2017,81.0,full,22,1,0,0,13,Adventure,Adventure,Tarsier Studios,BANDAI NAMCO Entertainment,1
+427270,Orcs Must Die! Unchained,0,Free,2017-04-19,2017,87.0,none,132,1,0,0,5,Action,"Action, Free To Play, Strategy",Robot Entertainment,Robot Entertainment,1
+427290,Vampyr,1,$20-39.99,2018-06-04,2018,72.0,full,28,1,0,0,9,Action,"Action, RPG",DONTNOD Entertainment,Focus Entertainment,1
+427520,Factorio,1,$20-39.99,2020-08-14,2020,90.0,none,88,1,1,1,30,Casual,"Casual, Indie, Simulation, Strategy",Wube Software LTD.,Wube Software LTD.,1
+427730,Who's Your Daddy?!,1,<$10,2016-05-13,2016,,none,44,1,1,0,11,Action,"Action, Casual, Indie",Evil Tortilla Games,Evil Tortilla Games,1
+429660,Tales of Berseria™,1,$40+,2017-01-26,2017,80.0,full,51,1,0,0,8,Action,"Action, RPG",BANDAI NAMCO Studios Inc.,BANDAI NAMCO Entertainment,1
+431240,Golf With Your Friends,1,$10-19.99,2020-05-19,2020,,none,83,1,1,1,10,Casual,"Casual, Indie, Sports",Blacklight Interactive,Team17,1
+431730,Aseprite,1,$10-19.99,2016-02-22,2016,,none,0,1,1,1,19,Animation & Modeling,"Animation & Modeling, Design & Illustration, Game Development",Igara Studio,Igara Studio,1
+431960,Wallpaper Engine,1,<$10,2018-11-16,2018,,none,17,1,0,0,23,Casual,"Casual, Indie, Animation & Modeling, Design & Illustration, Photo Editing, Utilities",Wallpaper Engine Team,Wallpaper Engine Team,1
+433340,Slime Rancher,1,$10-19.99,2017-08-01,2017,81.0,full,57,1,1,1,10,Action,"Action, Adventure, Indie, Simulation",Monomi Park,Monomi Park,1
+433850,Z1 Battle Royale,0,Free,2018-02-28,2018,70.0,none,0,1,0,0,8,Action,"Action, Adventure, Free To Play, Massively Multiplayer",Daybreak Game Company,Daybreak Game Company,1
+434570,Blood and Bacon,1,<$10,2016-02-01,2016,,full,42,1,0,0,1,Action,"Action, Adventure, Casual",Big Corporation,Grunge Games LTD,1
+434650,Lost Castle / 失落城堡,1,<$10,2016-08-31,2016,,full,98,1,1,0,9,Action,"Action, Adventure, Indie, RPG",Hunter Studio,Neon Doctrine,1
+435150,Divinity: Original Sin 2 - Definitive Edition,1,$40+,2017-09-14,2017,93.0,full,97,1,1,0,13,Adventure,"Adventure, RPG, Strategy",Larian Studios,Larian Studios,1
+436520,Line of Sight,0,Free,2017-01-31,2017,,none,408,1,0,0,1,Action,"Action, Free To Play, Indie, Massively Multiplayer",BlackSpot Entertainment,BlackSpot Entertainment,1
+437220,The Culling,0,Free,2017-10-05,2017,,full,20,1,0,1,1,Action,"Action, Free To Play, Indie",Xaviant,Xaviant Games,1
+437900,Party Jousting,0,Free,2016-03-01,2016,,full,18,1,0,0,103,Casual,"Casual, Indie, Sports",vikingfabian,vikingfabian,1
+437920,Tricky Towers,1,$10-19.99,2016-08-02,2016,80.0,full,29,1,1,1,20,Casual,"Casual, Indie",WeirdBeard,WeirdBeard,1
+438040,Shakes and Fidget,0,Free,2016-02-24,2016,,none,0,1,1,0,9,Adventure,"Adventure, Casual, Indie, Massively Multiplayer, RPG, Strategy, Free To Play",Playa Games GmbH,Playa Games GmbH,1
+438100,VRChat,0,Free,2017-02-01,2017,,full,0,1,0,0,11,Adventure,"Adventure, Casual, Massively Multiplayer, Simulation, Sports, Free To Play, Early Access",VRChat Inc.,VRChat Inc.,1
+438740,Friday the 13th: The Game,0,Free,2017-05-25,2017,61.0,full,53,1,0,0,6,Action,Action,IllFonic,Gun Media,1
+439190,Stories: The Path of Destinies,1,$10-19.99,2016-04-12,2016,74.0,full,37,1,0,0,7,Action,"Action, Adventure, Indie, RPG",Spearhead Games,Spearhead Games,1
+439700,Z1 Battle Royale: Test Server,0,Free,2016-02-24,2016,,none,0,1,0,0,1,Massively Multiplayer,Massively Multiplayer,Daybreak Game Company,Daybreak Game Company,1
+440900,Conan Exiles Enhanced,1,$20-39.99,2018-05-08,2018,,full,36,1,0,0,12,Action,"Action, Adventure, Massively Multiplayer, RPG, Simulation, Strategy",Funcom,Funcom,1
+442080,Riders of Icarus,0,Free,2016-07-06,2016,,none,0,1,0,0,3,Adventure,"Adventure, Massively Multiplayer, RPG, Free To Play",VALOFE,VALOFE,1
+443110,Armored Warfare,0,Free,2017-11-17,2017,,none,0,1,0,0,5,Action,"Action, Massively Multiplayer, Simulation, Free To Play",Obsidian Entertainment,Wishlist Games,1
+444090,Paladins®,0,Free,2018-05-08,2018,83.0,full,58,1,0,0,9,Action,"Action, Adventure, Massively Multiplayer, Strategy, Free To Play",Evil Mojo Games,Hi-Rez Studios,1
+444200,World of Tanks Blitz,0,Free,2016-11-09,2016,,none,0,1,1,0,20,Action,"Action, Massively Multiplayer, Simulation, Strategy, Free To Play",Wargaming Group Limited,Wargaming Group Limited,1
+444640,Bloons TD Battles,0,Free,2016-04-20,2016,,none,16,1,1,0,1,Action,"Action, Strategy, Free To Play",Ninja Kiwi,Ninja Kiwi,1
+446800,Transport Fever,1,$20-39.99,2016-11-08,2016,71.0,none,53,1,1,1,13,Simulation,Simulation,Urban Games,Good Shepherd Entertainment,1
+447020,Farming Simulator 17,1,$10-19.99,2016-10-24,2016,69.0,full,17,1,1,0,18,Simulation,Simulation,GIANTS Software,GIANTS Software,1
+447040,Watch_Dogs® 2,1,$40+,2016-11-28,2016,,none,55,1,0,0,16,Action,"Action, Adventure",Ubisoft,Ubisoft,1
+447820,Day of Infamy,1,$10-19.99,2017-03-23,2017,77.0,none,97,1,1,1,7,Action,"Action, Indie, Strategy",New World Interactive,New World Interactive,1
+448470,Bacteria,1,<$10,2016-03-23,2016,,none,6,1,1,1,1,Casual,"Casual, Indie",Sometimes You,Sometimes You,1
+448510,Overcooked,1,$10-19.99,2016-08-03,2016,81.0,full,12,1,0,0,7,Action,"Action, Casual, Indie, Simulation",Ghost Town Games Ltd.,Team17 Digital Ltd,1
+450390,The Lab,0,Free,2016-04-05,2016,,none,0,1,0,0,21,Free To Play,Free To Play,Valve,Valve,1
+450540,"Hot Dogs, Horseshoes & Hand Grenades",1,$10-19.99,2026-07-04,2026,,none,34,1,0,0,1,Action,"Action, Simulation",RUST LTD.,RUST LTD.,1
+453480,Shadowverse CCG,0,Free,2016-10-27,2016,,none,0,1,1,0,9,Strategy,"Strategy, Free To Play","Cygames, Inc.",Cygames Korea Inc.,1
+454650,DRAGON BALL XENOVERSE 2,1,$10-19.99,2016-10-27,2016,78.0,full,61,1,0,0,13,Action,"Action, Adventure, Casual, Massively Multiplayer",Dimps Corporation,Bandai Namco Entertainment,1
+457140,Oxygen Not Included,1,$20-39.99,2019-07-30,2019,85.0,none,51,1,1,1,4,Indie,"Indie, Simulation",Klei Entertainment,Klei Entertainment,1
+457330,High Octane Drift,0,Free,2016-10-14,2016,,none,59,1,0,0,2,Racing,"Racing, Simulation, Sports, Early Access",Cruderocks,Cruderocks,1
+459820,Crush Crush,0,Free,2016-10-18,2016,,none,25,1,1,1,13,Casual,"Casual, Indie, Free To Play",Sad Panda Studios,Sad Panda Studios,1
+460790,Bayonetta,1,$10-19.99,2017-04-11,2017,90.0,full,50,1,0,0,6,Action,"Action, Adventure",PlatinumGames,SEGA,1
+460920,Steep™,1,$20-39.99,2016-12-02,2016,72.0,none,41,1,0,0,12,Action,"Action, Sports",Ubisoft Annecy,Ubisoft,1
+460930,Tom Clancy's Ghost Recon® Wildlands,1,$40+,2017-03-06,2017,,none,57,1,0,0,16,Action,"Action, Adventure",Reflections,Ubisoft,1
+460950,Katana ZERO,1,$10-19.99,2019-04-18,2019,83.0,full,22,1,1,0,10,Action,"Action, Indie",Askiisoft,Devolver Digital,1
+464920,Surviving Mars,1,$20-39.99,2018-03-15,2018,76.0,full,80,1,1,1,9,Simulation,"Simulation, Strategy",Abstraction,Paradox Interactive,1
+466240,Deceit,0,Free,2017-03-03,2017,,none,14,1,0,0,16,Action,"Action, Indie, Free To Play",World Makers,World Makers,1
+466560,Northgard: Definitive Edition,1,$20-39.99,2018-03-07,2018,81.0,none,289,1,1,1,11,Adventure,"Adventure, Indie, Simulation, Strategy",Shiro Games,Shiro Games,1
+470220,UNO,1,<$10,2017-01-03,2017,,full,12,1,0,0,12,Casual,Casual,Ubisoft Entertainment,Ubisoft Entertainment,1
+471710,Rec Room,0,Free,2021-09-02,2021,,full,0,1,0,0,1,Adventure,"Adventure, Casual, Massively Multiplayer, Free To Play",Rec Room,Rec Room,1
+475150,Titan Quest Anniversary Edition,1,$10-19.99,2016-08-31,2016,,none,115,1,0,0,12,Action,"Action, RPG",Iron Lore Entertainment,THQ Nordic,1
+476480,Heaven Forest - VR MMO,1,<$10,2016-12-14,2016,,none,24,1,1,1,2,Adventure,"Adventure, Massively Multiplayer",Fabio Ferrara,Chubby Pixel,1
+476600,Call of Duty®: WWII,1,$40+,2017-11-02,2017,,full,35,1,0,0,12,Action,Action,Raven Software,Activision,1
+477160,Human Fall Flat,1,$10-19.99,2016-07-22,2016,70.0,full,155,1,1,0,16,Adventure,"Adventure, Casual, Indie, Simulation",No Brakes Games,Curve Games,1
+482730,Football Manager 2017,0,Free,2016-11-03,2016,80.0,none,86,1,1,1,17,Simulation,"Simulation, Sports",Sports Interactive,SEGA,1
+485510,Nioh: Complete Edition,1,$40+,2017-11-07,2017,84.0,none,79,1,0,0,13,Action,"Action, RPG","KOEI TECMO GAMES CO., LTD.","KOEI TECMO GAMES CO., LTD.",1
+488790,South Park™: The Fractured But Whole™,1,$20-39.99,2017-10-16,2017,,none,35,1,0,0,9,RPG,RPG,Ubisoft San Francisco,Ubisoft,1
+489830,The Elder Scrolls V: Skyrim Special Edition,1,$20-39.99,2016-10-27,2016,74.0,none,75,1,0,0,9,RPG,RPG,Bethesda Game Studios,Bethesda Softworks,1
+493340,Planet Coaster,1,$40+,2016-11-17,2016,84.0,none,32,1,1,0,9,Action,"Action, Adventure, Casual, Simulation, Strategy",Aspyr (Mac),Aspyr (Mac),1
+493520,GTFO,1,$20-39.99,2021-12-09,2021,78.0,none,57,1,0,0,12,Action,Action,10 Chambers,10 Chambers,1
+495420,State of Decay 2: Juggernaut Edition,1,$20-39.99,2020-03-13,2020,69.0,full,153,1,0,0,8,Action,"Action, RPG, Simulation",Undead Labs,Xbox Game Studios,1
+502500,ACE COMBAT™ 7: SKIES UNKNOWN,1,$40+,2019-01-31,2019,78.0,full,49,1,0,0,13,Action,"Action, Simulation",Bandai Namco Studios Inc.,Bandai Namco Entertainment,1
+504230,Celeste,1,$10-19.99,2018-01-25,2018,88.0,full,32,1,1,1,9,Action,"Action, Adventure, Indie","Extremely OK Games, Ltd.",Maddy Makes Games Inc.,1
+504370,Battlerite,0,Free,2017-11-08,2017,85.0,none,0,1,0,0,11,Action,"Action, Free To Play",Stunlock Studios,Stunlock Studios,1
+506540,Last Man Standing,0,Free,2017-03-29,2017,,none,0,1,0,0,1,Action,"Action, Adventure, Free To Play, Indie, Massively Multiplayer, Strategy",Free Reign Entertainment,Free Reign Entertainment,1
+508440,Totally Accurate Battle Simulator,1,$10-19.99,2021-04-01,2021,,none,64,1,1,0,9,Indie,"Indie, Simulation, Strategy",Landfall,Landfall,1
+511470,Glass Masquerade,1,<$10,2016-11-18,2016,,none,32,1,1,0,12,Casual,"Casual, Indie",Onyx Lute,Onyx Lute,1
+513710,SCUM,1,$40+,2025-06-17,2025,,none,69,1,0,0,10,Action,"Action, Adventure, Indie, Massively Multiplayer",Gamepires,Gamepires,1
+518790,theHunter: Call of the Wild™,0,$10-19.99,2017-02-16,2017,,full,160,1,0,0,10,Adventure,"Adventure, Simulation, Sports",Expansive Worlds,Avalanche Studios,1
+524220,NieR:Automata™,1,$20-39.99,2017-03-17,2017,84.0,none,47,1,0,0,6,Action,"Action, RPG",PlatinumGames Inc.,Square Enix,1
+526870,Satisfactory,1,$20-39.99,2024-09-10,2024,91.0,none,44,1,0,0,13,Adventure,"Adventure, Indie, Simulation, Strategy",Coffee Stain Studios,Coffee Stain Publishing,1
+527230,For The King,1,$10-19.99,2018-04-19,2018,79.0,full,78,1,1,1,12,Adventure,"Adventure, Indie, RPG, Strategy",IronOak Games,Curve Games,1
+530700,Argo,0,Free,2017-06-22,2017,,none,0,1,0,0,11,Action,"Action, Free To Play",Bohemia Interactive,Bohemia Interactive,1
+532210,Life is Strange 2,0,$20-39.99,2018-09-26,2018,,full,46,1,1,1,10,Adventure,Adventure,DONTNOD Entertainment,Feral Interactive (Linux),1
+534380,Dying Light 2 Stay Human: Reloaded Edition,1,$40+,2022-02-03,2022,,full,65,1,0,0,17,Action,"Action, Adventure, RPG",Techland,Techland,1
+544810,KARDS - The WW2 Card Game,0,Free,2020-04-15,2020,80.0,none,0,1,0,0,14,Casual,"Casual, Indie, Strategy, Free To Play",1939 Games,1939 Games,1
+546560,Half-Life: Alyx,1,$40+,2020-03-23,2020,93.0,none,42,1,0,0,28,Action,"Action, Adventure",Valve,Valve,1
+548430,Deep Rock Galactic,1,$20-39.99,2020-05-13,2020,85.0,full,69,1,0,0,17,Action,Action,Ghost Ship Games,Coffee Stain Publishing,1
+550650,Black Squad,0,Free,2019-06-26,2019,,none,36,1,0,0,14,Action,"Action, Free To Play",NS STUDIO,VALOFE,1
+550900,Metin2,0,Free,2017-05-08,2017,,none,0,1,0,0,16,Action,"Action, Adventure, Free To Play, Massively Multiplayer, RPG",WEBZEN Inc.,Gameforge 4D GmbH,1
+552500,Warhammer: Vermintide 2,1,$20-39.99,2018-03-08,2018,82.0,full,26,1,0,0,9,Action,"Action, Indie, RPG",Fatshark,Fatshark,1
+552520,Far Cry® 5,1,$40+,2018-03-26,2018,,none,72,1,0,0,15,Action,"Action, Adventure",Red Storm,Ubisoft,1
+552990,World of Warships,0,Free,2017-11-15,2017,81.0,none,43,1,0,0,18,Action,"Action, Massively Multiplayer, Simulation, Strategy, Free To Play",Wargaming Group Limited,Wargaming Group Limited,1
+553850,HELLDIVERS™ 2,1,$20-39.99,2024-02-08,2024,,none,38,1,0,0,14,Action,Action,Arrowhead Game Studios,PlayStation Publishing LLC,1
+554620,Life is Strange: Before the Storm,1,$10-19.99,2017-08-31,2017,77.0,full,34,1,1,1,7,Action,"Action, Adventure",Deck Nine,Feral Interactive (Linux),1
+555570,Infestation: The New Z,0,Free,2016-11-22,2016,,none,69,1,0,0,15,Action,"Action, Indie, Massively Multiplayer, RPG, Free To Play",Fredaikis AB,OP Productions LLC,1
+570940,DARK SOULS™: REMASTERED,1,$20-39.99,2018-05-23,2018,84.0,full,41,1,0,0,12,Action,Action,"FromSoftware, Inc.",Bandai Namco Entertainment,1
+578080,PUBG: BATTLEGROUNDS,0,Free,2017-12-21,2017,,none,37,1,0,0,17,Action,"Action, Adventure, Massively Multiplayer, Free To Play",PUBG Corporation,"KRAFTON, Inc.",1
+581320,Insurgency: Sandstorm,1,$20-39.99,2018-12-12,2018,78.0,full,35,1,0,0,23,Action,Action,New World Interactive,Focus Entertainment,1
+582010,Monster Hunter: World,1,$20-39.99,2018-08-08,2018,88.0,none,100,1,0,0,14,Action,Action,"CAPCOM Co., Ltd.","CAPCOM Co., Ltd.",1
+582660,Black Desert,1,<$10,2017-05-24,2017,80.0,none,0,1,0,0,11,Action,"Action, Adventure, Massively Multiplayer, RPG, Strategy",Pearl Abyss,Pearl Abyss,1
+585690,Minimalism,1,<$10,2017-02-08,2017,,full,165,1,0,0,103,Action,"Action, Adventure, Casual, Indie",PixelMouse,PixelMouse,1
+588430,Fallout Shelter,0,Free,2017-03-29,2017,63.0,full,35,1,0,0,6,RPG,"RPG, Simulation, Free To Play",Bethesda Game Studios,Bethesda Softworks,1
+588650,Dead Cells,1,$20-39.99,2018-08-06,2018,89.0,full,121,1,1,1,15,Action,"Action, Adventure, Indie",Motion Twin,Motion Twin,1
+594570,Total War: WARHAMMER II,1,$40+,2017-09-28,2017,87.0,none,152,1,1,1,13,Action,"Action, Strategy",CREATIVE ASSEMBLY,Feral Interactive (Linux),1
+594650,Hunt: Showdown 1896,1,$20-39.99,2019-08-27,2019,81.0,full,36,1,0,0,14,Action,Action,Crytek,Crytek,1
+601150,Devil May Cry 5,1,$20-39.99,2019-03-07,2019,89.0,full,55,1,0,0,12,Action,Action,"CAPCOM Co., Ltd.","CAPCOM Co., Ltd.",1
+601510,Yu-Gi-Oh! Duel Links,0,Free,2017-11-16,2017,,none,20,1,0,0,10,Strategy,"Strategy, Free To Play",KONAMI,KONAMI,1
+602960,Barotrauma,1,$20-39.99,2023-03-13,2023,81.0,none,76,1,1,1,13,Action,"Action, Indie, Simulation, Strategy",FakeFish,Daedalic Entertainment,1
+606150,Moonlighter,1,$10-19.99,2018-05-29,2018,74.0,full,67,1,1,1,13,Action,"Action, Adventure, Indie",Digital Sun,11 bit studios,1
+611500,Quake Champions,1,<$10,2022-08-18,2022,,none,52,1,0,0,8,Action,Action,id Software,Bethesda Softworks,1
+613010,Secret in Story,1,<$10,2017-06-19,2017,,none,32,1,1,0,4,Adventure,"Adventure, Indie",Naivus Luo,Naivus Luo,1
+613100,House Flipper,1,$20-39.99,2018-05-17,2018,67.0,full,96,1,1,0,22,Action,"Action, Adventure, Casual, Indie, Massively Multiplayer, Simulation, Strategy",Empyrean,Frozen District,1
+617290,Remnant: From the Ashes,1,$20-39.99,2019-08-19,2019,78.0,full,50,1,0,0,9,Action,"Action, Adventure, RPG",Gunfire Games,Arc Games,1
+620980,Beat Saber,1,$10-19.99,2019-05-21,2019,93.0,none,26,1,0,0,7,Indie,Indie,Beat Games,Beat Games,1
+629520,Soundpad,1,<$10,2017-09-30,2017,,none,0,1,0,0,27,Audio Production,"Audio Production, Utilities",Leppsoft,Leppsoft,1
+629760,MORDHAU,1,$20-39.99,2019-04-29,2019,81.0,none,38,1,0,0,10,Action,"Action, Indie",Triternion,Triternion,1
+630100,SoulWorker - Anime Action MMO,0,Free,2018-02-26,2018,,none,0,1,0,0,3,Action,"Action, Free To Play, Massively Multiplayer, RPG","Lion Games Co., Ltd.",Gameforge 4D GmbH,1
+632360,Risk of Rain 2,1,$20-39.99,2020-08-11,2020,85.0,full,205,1,0,0,11,Action,"Action, Indie",Hopoo Games,2K,1
+632470,Disco Elysium - The Final Cut,1,$20-39.99,2019-10-15,2019,97.0,full,45,1,1,0,13,RPG,RPG,ZA/UM,ZA/UM,1
+633230,NARUTO TO BORUTO: SHINOBI STRIKER,1,$10-19.99,2023-06-29,2023,,none,48,1,0,0,12,Action,Action,Soleil Ltd.,Bandai Namco Entertainment,1
+635260,CarX Drift Racing Online,1,$10-19.99,2017-11-17,2017,,none,36,1,0,0,12,Action,"Action, Casual, Massively Multiplayer, Racing, Simulation, Sports","CarX Technologies, LLC","CarX Technologies, LLC",1
+637650,FINAL FANTASY XV WINDOWS EDITION,1,$20-39.99,2018-03-06,2018,,full,97,1,0,0,11,RPG,RPG,Square Enix,Square Enix,1
+640820,Pathfinder: Kingmaker — Enhanced Plus Edition,1,$10-19.99,2018-09-25,2018,73.0,full,74,1,1,1,5,Adventure,"Adventure, RPG",Owlcat Games,Knights Peak,1
+641990,The Escapists 2,1,$20-39.99,2017-08-21,2017,75.0,full,58,1,1,1,7,Indie,"Indie, Simulation, Strategy",Mouldy Toof Studios,Team17,1
+644560,Mirror,1,<$10,2018-04-19,2018,,none,114,1,1,0,10,Adventure,"Adventure, Indie, RPG",KAGAMI WORKS,Paradise Project,1
+644930,They Are Billions,1,$20-39.99,2019-06-18,2019,77.0,none,34,1,0,0,12,Strategy,Strategy,Numantian Games,Numantian Games,1
+645630,Car Mechanic Simulator 2018,1,$10-19.99,2017-07-28,2017,,none,60,1,1,0,17,Racing,"Racing, Simulation",Red Dot Games,PlayWay S.A.,1
+646570,Slay the Spire,1,$20-39.99,2019-01-23,2019,89.0,full,46,1,1,1,17,Indie,"Indie, Strategy",Mega Crit,Mega Crit,1
+646910,The Crew™ 2,1,$20-39.99,2018-06-28,2018,,none,34,1,0,0,14,Action,"Action, Massively Multiplayer, Racing",Ivory Tower,Ubisoft,1
+648350,Jurassic World Evolution,1,$40+,2018-06-11,2018,69.0,full,73,1,0,0,12,Simulation,"Simulation, Strategy",Frontier Developments,Frontier Developments,1
+648800,Raft,1,$10-19.99,2022-06-20,2022,,none,104,1,0,0,12,Adventure,"Adventure, Indie, Simulation",Redbeet Interactive,Axolot Games,1
+671860,BattleBit Remastered,1,$10-19.99,2023-06-15,2023,,none,0,1,0,0,27,Action,"Action, Massively Multiplayer, Early Access",SgtOkiDoki,SgtOkiDoki,1
+674020,World War 3,0,Free,2022-12-10,2022,,none,0,1,0,0,11,Action,"Action, Free To Play",New Generation Games,Wishlist Games,1
+674940,Stick Fight: The Game,1,<$10,2017-09-28,2017,,none,28,1,1,0,1,Action,"Action, Casual, Indie",Landfall West,Landfall,1
+677620,Splitgate,0,Free,2019-05-24,2019,,full,30,1,0,1,15,Action,"Action, Free To Play, Indie",1047 Games,1047 Games,1
+678950,DRAGON BALL FighterZ,1,$40+,2018-01-26,2018,85.0,full,35,1,0,0,13,Action,Action,Arc System Works,Bandai Namco Entertainment,1
+678960,CODE VEIN,1,$40+,2019-09-26,2019,72.0,none,43,1,0,0,11,Action,"Action, RPG",Bandai Namco Studios,Bandai Namco Entertainment,1
+680420,OUTRIDERS,1,$10-19.99,2021-04-01,2021,,full,52,1,0,0,13,Action,"Action, Adventure, RPG",People Can Fly,Square Enix,1
+683320,GRIS,1,$10-19.99,2018-12-13,2018,84.0,full,17,1,1,0,10,Adventure,"Adventure, Indie",Nomada Studio,Devolver Digital,1
+686810,Hell Let Loose,1,$40+,2021-07-27,2021,79.0,none,195,1,0,0,11,Action,"Action, Indie, Massively Multiplayer, Simulation, Strategy",Expression Games,Team17,1
+698780,Doki Doki Literature Club!,0,Free,2017-10-06,2017,,none,0,1,1,0,1,Casual,"Casual, Free To Play, Indie",Team Salvato,Team Salvato,1
+700330,SCP: Secret Laboratory,0,Free,2017-12-29,2017,,none,52,1,0,0,18,Action,"Action, Casual, Indie, RPG, Free To Play",Northwood Studios,Northwood Studios,1
+701160,Kingdom Two Crowns,1,$10-19.99,2018-12-11,2018,,full,46,1,1,1,11,Adventure,"Adventure, Indie, Simulation, Strategy",Coatsink,Raw Fury,1
+703080,Planet Zoo,1,$40+,2019-11-05,2019,81.0,none,38,1,0,0,18,Casual,"Casual, Simulation, Strategy",Frontier Developments,Frontier Developments,1
+728880,Overcooked! 2,1,$20-39.99,2018-08-07,2018,81.0,full,54,1,1,1,12,Action,"Action, Casual, Indie",Ghost Town Games Ltd.,Team17,1
+736590,Operation: Harsh Doorstop,0,Free,2023-02-15,2023,,none,0,1,0,0,1,Action,"Action, Casual, Indie, Simulation, Strategy, Free To Play, Early Access",Drakeling Labs,Unknown,1
+738060,Freddy Fazbear's Pizzeria Simulator,0,Free,2017-12-04,2017,,none,0,1,0,0,1,Free To Play,"Free To Play, Indie, Simulation",Scott Cawthon,Scott Cawthon,1
+739630,Phasmophobia,1,$10-19.99,2020-09-18,2020,,full,54,1,0,0,28,Action,"Action, Indie, Early Access",Kinetic Games,Kinetic Games,1
+740130,Tales of ARISE,1,$40+,2023-11-08,2023,84.0,full,58,1,0,0,12,Action,"Action, RPG",Bandai Namco Studios Inc.,Bandai Namco Entertainment,1
+744900,Dead Frontier 2,0,Free,2019-07-15,2019,,none,141,1,0,0,12,Action,"Action, Indie, Massively Multiplayer, RPG, Free To Play",Creaky Corpse Ltd,Creaky Corpse Ltd,1
+750920,Shadow of the Tomb Raider: Definitive Edition,1,$20-39.99,2018-09-14,2018,77.0,full,99,1,1,1,12,Action,"Action, Adventure",Crystal Dynamics,Crystal Dynamics,1
+755790,Ring of Elysium,0,Free,2019-06-24,2019,,none,0,1,0,0,5,Action,"Action, Free To Play, Massively Multiplayer",Aurora Studio,TCH Scarlet Limited,1
+760160,Vampire: The Masquerade - Bloodhunt,0,Free,2022-04-27,2022,,full,35,1,0,0,13,Action,"Action, Free To Play",Sharkmob AB,Sharkmob AB,1
+761890,Albion Online,0,Free,2018-05-16,2018,,none,154,1,1,1,17,Massively Multiplayer,"Massively Multiplayer, RPG, Free To Play",Sandbox Interactive GmbH,Sandbox Interactive GmbH,1
+766570,Russian Fishing 4,0,Free,2021-11-10,2021,,none,145,1,0,0,15,Adventure,"Adventure, Casual, Massively Multiplayer, RPG, Simulation, Sports, Free To Play",FishSoft LLC,FishSoft LLC,1
+767560,War Robots,0,Free,2018-04-04,2018,,full,0,1,0,0,15,Action,"Action, Free To Play",MY.GAMES,MY.GAMES,1
+774171,Muse Dash,1,<$10,2019-06-19,2019,,none,39,1,1,0,5,Action,"Action, Casual, Indie",peropero,peropero,1
+779340,Total War: THREE KINGDOMS,1,$20-39.99,2019-05-23,2019,85.0,none,99,1,1,1,13,Action,"Action, Strategy",CREATIVE ASSEMBLY,Feral Interactive (Linux),1
+782330,DOOM Eternal,1,$20-39.99,2020-03-19,2020,88.0,none,50,1,0,0,13,Action,Action,id Software,Bethesda Softworks,1
+783770,Ironsight,0,Free,2019-06-19,2019,,none,19,1,0,0,14,Action,"Action, Free To Play","WipleGames Inc.,","WipleGames Inc.,",1
+787860,Farming Simulator 19,1,$10-19.99,2018-11-19,2018,73.0,full,23,1,1,0,18,Simulation,Simulation,GIANTS Software,GIANTS Software,1
+788100,Neon Abyss,1,$10-19.99,2020-07-14,2020,,full,35,1,0,0,9,Action,"Action, Adventure, Indie, RPG",Veewo Games,Team17,1
+812140,Assassin's Creed® Odyssey,1,$40+,2018-10-05,2018,,none,93,1,0,0,15,Action,"Action, Adventure, RPG",Ubisoft Bucharest,Ubisoft,1
+813780,Age of Empires II: Definitive Edition,1,$20-39.99,2019-11-14,2019,84.0,none,370,1,1,0,17,Strategy,Strategy,CaptureAge,Xbox Game Studios,1
+813820,Realm Royale Reforged,0,Free,2018-06-05,2018,,none,22,1,0,0,8,Action,"Action, Free To Play, Early Access",Heroic Leap Games,Hi-Rez Studios,1
+814380,Sekiro™: Shadows Die Twice - GOTY Edition,1,$40+,2019-03-21,2019,88.0,full,34,1,0,0,13,Action,"Action, Adventure","FromSoftware, Inc.",Activision (Excluding Japan and Asia),1
+815370,Green Hell,1,$20-39.99,2019-09-05,2019,78.0,none,68,1,0,0,20,Action,"Action, Adventure, Indie, Simulation",Creepy Jar,Creepy Jar,1
+823130,Totally Accurate Battlegrounds,0,Free,2018-06-05,2018,,none,0,1,0,0,1,Action,"Action, Indie, Free To Play",Landfall,Landfall,1
+838350,The Scroll of Taiwu : Beyond The Dome,1,$20-39.99,2026-06-16,2026,,none,176,1,0,0,4,Adventure,"Adventure, Casual, Indie, RPG, Strategy",ConchShip Games,ConchShip Games,1
+844870,KurtzPel,0,Free,2019-04-30,2019,,full,85,1,0,0,18,Action,"Action, Free To Play, Early Access",KOG,KOG,1
+845070,The Awesome Adventures of Captain Spirit,0,Free,2018-06-25,2018,79.0,full,0,1,0,0,9,Adventure,"Adventure, Free To Play",DONTNOD Entertainment,Square Enix,1
+848450,Subnautica: Below Zero,1,$20-39.99,2021-05-13,2021,,full,13,1,1,0,19,Adventure,"Adventure, Indie",Unknown Worlds Entertainment,Unknown Worlds Entertainment,1
+858820,Tribes of Midgard,1,$10-19.99,2021-07-27,2021,,full,26,1,0,0,19,Action,"Action, Adventure, Indie, RPG",Norsfell,2K,1
+863550,HITMAN™ 2,0,Free,2018-11-13,2018,82.0,full,146,1,0,0,11,Action,Action,IO Interactive A/S,IO Interactive A/S,1
+868270,The Cycle: Frontier,0,Free,2022-06-08,2022,,none,0,1,0,0,11,Action,"Action, Free To Play, Massively Multiplayer",YAGER,YAGER,1
+871720,Ultimate Custom Night,0,Free,2018-06-27,2018,,none,0,1,0,0,1,Action,"Action, Free To Play, Indie",Scott Cawthon,Scott Cawthon,1
+880940,Pummel Party,1,$10-19.99,2018-09-20,2018,,full,31,1,0,0,11,Action,"Action, Casual, Indie",Rebuilt Games,Rebuilt Games,1
+881020,Granblue Fantasy: Relink,1,$20-39.99,2024-01-31,2024,82.0,none,96,1,0,0,10,Action,"Action, Adventure, RPG","Cygames, Inc.","Cygames, Inc.",1
+881100,Noita,1,$10-19.99,2020-10-15,2020,,none,14,1,0,0,11,Action,"Action, Adventure, Indie, RPG, Simulation",Nolla Games,Nolla Games,1
+883710,Resident Evil 2,1,$20-39.99,2019-01-24,2019,89.0,full,44,1,0,0,15,Action,Action,"CAPCOM Co., Ltd.","CAPCOM Co., Ltd.",1
+884660,CRSED: Cuisine Royale,0,Free,2018-06-15,2018,,full,13,1,0,0,8,Action,"Action, Massively Multiplayer, Free To Play",Darkflow Software,Gaijin Network Ltd,1
+892970,Valheim,1,$20-39.99,2026-09-09,2026,89.0,full,53,1,1,1,14,Action,"Action, Adventure, Indie, RPG",Iron Gate AB,Coffee Stain Publishing,1
+893520,Creative Destruction,0,Free,2018-08-02,2018,,none,0,1,0,0,10,Action,"Action, Adventure, Casual, Massively Multiplayer",NetEase Games,NetEase Games,1
+899770,Last Epoch,1,$20-39.99,2024-02-21,2024,80.0,full,0,1,0,0,10,Action,"Action, Adventure, Indie, RPG",Eleventh Hour Games,Eleventh Hour Games,1
+900883,The Elder Scrolls IV: Oblivion® Game of the Year Edition Deluxe (2009),1,$10-19.99,2009-06-16,2009,,none,0,1,0,0,1,Unknown,Unknown,Bethesda Game Studios®,Bethesda Softworks,0
+905370,Conqueror's Blade,0,Free,2019-05-30,2019,,none,48,1,0,0,8,Action,"Action, Massively Multiplayer, Strategy, Free To Play",Booming Tech,Poros Interactive,1
+918570,Century: Age of Ashes,0,Free,2021-12-02,2021,,full,33,1,0,0,8,Action,"Action, Indie, Racing, Free To Play",Playwing LTD,Playwing LTD,1
+945360,Among Us,1,<$10,2018-11-16,2018,85.0,full,33,1,0,0,14,Casual,Casual,Innersloth,Innersloth,1
+949230,Cities: Skylines II,1,$40+,2023-10-24,2023,,full,44,1,0,0,12,Simulation,Simulation,Colossal Order,Paradox Interactive,1
+952060,Resident Evil 3,1,$20-39.99,2020-04-02,2020,77.0,full,32,1,0,0,15,Action,Action,"CAPCOM Co., Ltd.","CAPCOM Co., Ltd.",1
+960090,Bloons TD 6,1,$10-19.99,2018-12-17,2018,,none,156,1,1,0,21,Strategy,Strategy,Ninja Kiwi,Ninja Kiwi,1
+962130,Grounded,1,$20-39.99,2022-09-27,2022,83.0,full,45,1,0,0,16,Action,"Action, Adventure",Obsidian Entertainment,Xbox Game Studios,1
+967050,Pacify,1,<$10,2019-02-22,2019,,full,52,1,1,0,23,Action,"Action, Adventure, Casual, Indie, Strategy",Shawn Hitchcock,Hitchcock Games,1
+975370,Dwarf Fortress,1,$20-39.99,2022-12-06,2022,91.0,none,0,1,0,1,1,Indie,"Indie, Simulation, Strategy",Bay 12 Games,Kitfox Games,1
+976310,Mortal Kombat 11,1,$40+,2019-04-23,2019,82.0,full,58,1,0,0,12,Action,Action,NetherRealm Studios,Warner Bros. Games,1
+976730,Halo: The Master Chief Collection,1,$20-39.99,2019-12-03,2019,,full,700,1,0,0,12,Action,Action,343 Industries,Xbox Game Studios,1
+977950,A Dance of Fire and Ice,1,<$10,2019-01-24,2019,,none,47,1,1,1,15,Indie,Indie,7th Beat Games,7th Beat Games,1
+990080,Hogwarts Legacy,1,$40+,2023-02-10,2023,83.0,full,45,1,0,0,14,Action,"Action, Adventure, RPG",Avalanche Software,Warner Bros. Games,1
+993090,Lossless Scaling,1,<$10,2018-12-28,2018,,none,0,1,0,0,35,Utilities,Utilities,THS,THS,1
+1029690,Sniper Elite 5,1,$40+,2022-05-25,2022,79.0,none,71,1,0,0,12,Action,"Action, Adventure",Rebellion,Rebellion,1
+1030830,Mafia II: Definitive Edition,1,$20-39.99,2020-05-19,2020,,full,67,1,0,0,12,Action,"Action, Adventure",D3T,2K,1
+1046930,Dota Underlords,0,Free,2019-06-20,2019,,none,0,1,1,1,28,Casual,"Casual, Strategy, Free To Play",Valve,Valve,1
+1049590,Eternal Return,0,Free,2023-07-19,2023,,none,0,1,0,0,14,Unknown,Unknown,Nimble Neuron,"KRAFTON, Inc.",1
+1056640,Phantasy Star Online 2 New Genesis,0,Free,2020-08-05,2020,,none,45,1,0,0,2,Action,"Action, Massively Multiplayer, RPG, Free To Play",SEGA,SEGA,1
+1056960,Wolfenstein: Youngblood,1,$10-19.99,2019-07-25,2019,69.0,none,60,1,0,0,12,Action,Action,Arkane Studios,Bethesda Softworks,1
+1057090,Ori and the Will of the Wisps,1,$20-39.99,2020-03-10,2020,88.0,full,37,1,0,0,21,Action,Action,Moon Studios GmbH,Xbox Game Studios,1
+1057240,Crucible Beta,0,Free,2020-05-20,2020,56.0,none,0,1,0,0,8,Action,"Action, Free To Play",Relentless Studios,Amazon Games,1
+1063730,New World: Aeternum,1,$40+,2021-09-28,2021,,none,133,1,0,0,8,Action,"Action, Adventure, Massively Multiplayer, RPG",Amazon Game Studios,Amazon Game Studios,1
+1085660,Destiny 2,0,Free,2019-10-01,2019,83.0,none,23,1,0,0,13,Action,"Action, Adventure, Free To Play",Bungie,Bungie,1
+1086940,Baldur's Gate 3,1,$40+,2023-08-03,2023,96.0,full,54,1,1,0,15,Adventure,"Adventure, RPG, Strategy",Larian Studios,Larian Studios,1
+1089350,NBA 2K20,0,Free,2019-09-06,2019,74.0,full,50,1,0,0,9,Simulation,"Simulation, Sports",Visual Concepts,2K,1
+1091500,Cyberpunk 2077,1,$40+,2020-12-09,2020,86.0,full,57,1,1,0,19,RPG,RPG,CD PROJEKT RED,CD PROJEKT RED,1
+1092790,Inscryption,1,$10-19.99,2021-10-19,2021,85.0,none,40,1,1,1,12,Adventure,"Adventure, Indie, Strategy",Daniel Mullins Games,Devolver Digital,1
+1097150,Fall Guys,0,Free,2020-08-03,2020,80.0,none,34,1,0,0,11,Action,"Action, Casual, Indie, Massively Multiplayer, Sports",Mediatonic,Unknown,1
+1100600,Football Manager 2020,0,Free,2019-11-19,2019,84.0,none,97,1,1,0,17,Simulation,"Simulation, Sports",Sports Interactive,SEGA,1
+1116170,CyberCorp,1,$10-19.99,2025-04-22,2025,,none,31,1,0,0,14,Action,"Action, Adventure, Indie, RPG",Megame LLC,Megame LLC,1
+1118200,People Playground,1,<$10,2019-07-23,2019,,none,17,1,0,0,1,Action,"Action, Casual, Indie, Simulation",mestiez,Studio Minus,1
+1128810,RISK: Global Domination,0,Free,2020-02-19,2020,,none,55,1,1,0,9,Casual,"Casual, Strategy, Free To Play",SMG Studio,SMG Studio,1
+1139900,Ghostrunner,1,$20-39.99,2020-10-27,2020,81.0,none,45,1,0,0,14,Action,Action,3D Realms,505 Games,1
+1142710,Total War: WARHAMMER III,1,$40+,2022-02-16,2022,86.0,none,138,1,1,1,13,Action,"Action, Strategy",CREATIVE ASSEMBLY,Feral Interactive,1
+1144200,Ready or Not,1,$40+,2023-12-13,2023,,full,66,1,0,0,12,Action,"Action, Adventure, Indie",VOID Interactive,VOID Interactive,1
+1145350,Hades II,1,$20-39.99,2025-09-25,2025,94.0,full,50,1,1,0,15,Action,"Action, Indie, RPG",Supergiant Games,Supergiant Games,1
+1145360,Hades,1,$20-39.99,2020-09-17,2020,93.0,full,49,1,1,0,11,Action,"Action, Indie, RPG",Supergiant Games,Supergiant Games,1
+1151340,Fallout 76,1,$20-39.99,2020-04-14,2020,,none,72,1,0,0,13,RPG,RPG,Bethesda Game Studios,Bethesda Softworks,1
+1158310,Crusader Kings III,1,$40+,2020-09-01,2020,91.0,none,198,1,1,1,9,RPG,"RPG, Simulation, Strategy",Paradox Development Studio,Paradox Interactive,1
+1167630,Teardown,1,$20-39.99,2022-04-21,2022,80.0,full,27,1,0,0,9,Action,"Action, Indie, Simulation, Strategy",Tuxedo Labs,Tuxedo Labs,1
+1172380,STAR WARS Jedi: Fallen Order™,1,$20-39.99,2019-11-14,2019,81.0,full,39,1,0,0,13,Action,"Action, Adventure",Respawn Entertainment,Electronic Arts,1
+1172470,Apex Legends™,0,Free,2020-11-04,2020,88.0,full,12,1,0,0,14,Action,"Action, Adventure, Free To Play",Respawn,Electronic Arts,1
+1172620,Sea of Thieves: 2026 Edition,1,$20-39.99,2020-06-03,2020,,none,293,1,0,0,15,Action,"Action, Adventure",Rare Ltd,Xbox Game Studios,1
+1174180,Red Dead Redemption 2,1,$40+,2019-12-05,2019,93.0,none,51,1,0,0,13,Action,"Action, Adventure",Rockstar Games,Rockstar Games,1
+1184370,Pathfinder: Wrath of the Righteous - Enhanced Edition,1,$10-19.99,2021-09-02,2021,83.0,full,153,1,1,0,8,Action,"Action, Adventure, Indie, RPG, Strategy",Owlcat Games,META Publishing,1
+1196590,Resident Evil Village,1,$20-39.99,2021-05-06,2021,83.0,full,56,1,0,0,15,Action,Action,"CAPCOM Co., Ltd.","CAPCOM Co., Ltd.",1
+1203220,NARAKA: BLADEPOINT,0,Free,2021-08-11,2021,,none,40,1,0,0,13,Action,"Action, Adventure, Massively Multiplayer, Free To Play",24 Entertainment,NetEase Games ,1
+1203620,Enshrouded,1,$20-39.99,2026-10-15,2026,,full,58,1,0,0,15,Action,"Action, Adventure, Indie, RPG",Keen Games GmbH,Keen Games GmbH,1
+1217060,Gunfire Reborn,1,$10-19.99,2021-11-17,2021,,full,134,1,0,0,18,Action,"Action, Adventure, Indie, RPG",Gunfire Reborn Studio,Duoyi Games,1
+1222140,Detroit: Become Human,1,$20-39.99,2020-06-18,2020,80.0,full,48,1,0,0,24,Action,"Action, Adventure",Quantic Dream,Quantic Dream,1
+1222670,The Sims™ 4,0,Free,2020-06-18,2020,,none,0,1,0,0,18,Adventure,"Adventure, Casual, Simulation, Free To Play",Maxis,Electronic Arts,1
+1222680,Need for Speed™ Heat,1,$40+,2020-06-04,2020,72.0,none,42,1,0,0,13,Action,"Action, Adventure, Racing, Sports",Ghost Games,Electronic Arts,1
+1222700,A Way Out,1,$20-39.99,2020-06-18,2020,78.0,full,14,1,0,0,8,Action,"Action, Adventure, Indie",Hazelight Studios,Electronic Arts,1
+1229490,ULTRAKILL,1,$20-39.99,2020-09-03,2020,,full,0,1,0,0,1,Action,"Action, Indie, Early Access","Arsi ""Hakita"" Patala",New Blood Interactive,1
+1237950,STAR WARS™ Battlefront™ II,1,$20-39.99,2020-06-11,2020,,none,43,1,0,0,11,Action,"Action, Adventure",DICE,Electronic Arts,1
+1237970,Titanfall® 2,1,$20-39.99,2020-06-18,2020,86.0,full,50,1,0,0,10,Action,Action,Respawn Entertainment,Electronic Arts,1
+1238810,Battlefield™ V,1,$40+,2020-10-22,2020,,full,21,1,0,0,14,Action,Action,DICE,Electronic Arts,1
+1238840,Battlefield™ 1,1,$20-39.99,2020-06-11,2020,,full,50,1,0,0,13,Action,"Action, Massively Multiplayer",DICE,Electronic Arts,1
+1240440,Halo Infinite,0,Free,2021-11-15,2021,,full,144,1,0,0,18,Action,"Action, Free To Play",343 Industries,Xbox Game Studios,1
+1245620,ELDEN RING,1,$40+,2022-02-24,2022,94.0,full,42,1,0,0,15,Action,"Action, RPG","FromSoftware, Inc.",Bandai Namco Entertainment,1
+1248130,Farming Simulator 22,1,$10-19.99,2021-11-21,2021,,full,45,1,1,0,23,Simulation,Simulation,GIANTS Software,GIANTS Software,1
+1250410,Microsoft Flight Simulator (2020) 40th Anniversary Edition,1,$40+,2026-08-25,2026,91.0,full,43,1,0,0,13,Simulation,Simulation,Asobo Studio,Xbox Game Studios,1
+1254120,Bless Unleashed,0,Free,2021-08-06,2021,,full,43,1,0,0,6,Action,"Action, Massively Multiplayer, RPG, Free To Play",VALOFE,VALOFE,1
+1259420,Days Gone,1,$20-39.99,2021-05-17,2021,,full,67,1,0,0,22,Action,"Action, Adventure",Bend Studio,PlayStation Publishing LLC,1
+1260320,Party Animals,1,$10-19.99,2023-09-20,2023,,full,116,1,0,0,10,Action,"Action, Casual, Indie",Recreate Games,Source Technology,1
+1263850,Football Manager 2021,0,Free,2020-11-24,2020,,none,98,1,1,0,17,Simulation,"Simulation, Sports",Sports Interactive,SEGA,1
+1272080,PAYDAY 3,1,$20-39.99,2023-09-21,2023,66.0,none,22,1,0,0,14,Action,"Action, Adventure, RPG",Starbreeze Studios,Starbreeze Entertainment,1
+1274570,DEVOUR,1,<$10,2021-01-28,2021,,full,131,1,1,0,23,Indie,Indie,Straight Back Games,Straight Back Games,1
+1277400,Monster Hunter Stories 2: Wings of Ruin,1,$20-39.99,2021-07-08,2021,82.0,full,48,1,0,0,14,Adventure,"Adventure, RPG","CAPCOM Co., Ltd.","CAPCOM Co., Ltd.",1
+1284210,Guild Wars 2®,0,Free,2022-08-23,2022,90.0,none,0,1,0,0,4,Adventure,"Adventure, Massively Multiplayer, RPG, Free To Play",ArenaNet®,ArenaNet®,1
+1286830,STAR WARS™: The Old Republic™,0,Free,2020-07-21,2020,85.0,none,191,1,0,0,3,Massively Multiplayer,"Massively Multiplayer, RPG, Free To Play",Broadsword,Electronic Arts,1
+1289310,Helltaker,0,Free,2020-05-11,2020,,none,10,1,1,1,1,Adventure,"Adventure, Free To Play, Indie",vanripper,vanripper,1
+1293830,Forza Horizon 4,0,Free,2021-03-09,2021,,full,178,1,0,0,16,Racing,Racing,Playground Games,Xbox Game Studios,1
+1304930,The Outlast Trials,1,$20-39.99,2024-03-05,2024,,full,27,1,0,0,14,Action,"Action, Adventure, Indie",Red Barrels,Red Barrels,1
+1313140,Cult of the Lamb,1,$20-39.99,2022-08-11,2022,82.0,full,57,1,1,0,14,Action,"Action, Adventure, Indie, Strategy",Massive Monster,Devolver Digital,1
+1326470,Sons Of The Forest,1,$20-39.99,2024-02-22,2024,,full,32,1,0,0,16,Action,"Action, Adventure, Indie, Simulation",Endnight Games Ltd,Newnight ,1
+1332010,Stray,1,$20-39.99,2022-07-19,2022,82.0,full,24,1,1,0,16,Adventure,"Adventure, Indie",BlueTwelve Studio,Annapurna Interactive,1
+1343400,RuneScape ®,0,Free,2020-10-14,2020,,none,20,1,1,0,4,Massively Multiplayer,"Massively Multiplayer, RPG, Free To Play",Jagex Ltd,Jagex Ltd,1
+1361210,"Warhammer 40,000: Darktide",1,$20-39.99,2022-11-30,2022,,none,36,1,0,0,12,Action,"Action, Adventure, RPG",Fatshark,Fatshark,1
+1363080,Manor Lords,1,$20-39.99,2024-04-26,2024,,none,11,1,0,0,19,Simulation,"Simulation, Strategy, Early Access",Slavic Magic,Hooded Horse,1
+1364780,Street Fighter™ 6,1,$20-39.99,2023-06-01,2023,92.0,none,43,1,0,0,14,Action,"Action, Adventure","CAPCOM Co., Ltd.","CAPCOM Co., Ltd.",1
+1366540,Dyson Sphere Program,1,$10-19.99,2021-01-20,2021,,none,128,1,0,0,5,Indie,"Indie, Simulation, Strategy, Early Access",Youthcat Studio,Gamirror Games,1
+1366800,Crosshair X,1,<$10,2020-08-17,2020,,none,17,1,0,0,15,Action,"Action, Adventure, Indie, Software Training, Utilities",CenterPoint Gaming,CenterPoint Gaming,1
+1371980,No Rest for the Wicked,1,$20-39.99,2024-04-18,2024,,none,0,1,0,0,12,Action,"Action, Adventure, RPG, Early Access",Moon Studios GmbH,Moon Studios GmbH,1
+1372880,The Day Before,0,Free,2023-12-07,2023,,none,0,1,0,0,13,Action,"Action, Adventure, Massively Multiplayer, Early Access",FNTASTIC, Mytona Fntastic,1
+1399780,Spellbreak,0,Free,2020-12-15,2020,,none,11,1,0,0,12,Action,"Action, Adventure, Free To Play, RPG","Proletariat, Inc.","Proletariat, Inc.",1
+1404210,Red Dead Online,1,$10-19.99,2020-12-01,2020,,none,0,1,0,0,13,Action,"Action, Adventure",Rockstar Games,Rockstar Games,1
+1408720,Krunker,0,Free,2021-02-01,2021,,none,1,1,1,0,9,Action,"Action, Casual",FRVR,FRVR,1
+1426210,It Takes Two,1,$20-39.99,2021-03-25,2021,89.0,full,20,1,0,0,12,Action,"Action, Adventure",Hazelight Studios,Electronic Arts,1
+1446780,MONSTER HUNTER RISE,1,$20-39.99,2022-01-12,2022,86.0,full,100,1,0,0,14,Action,Action,"CAPCOM Co., Ltd.","CAPCOM Co., Ltd.",1
+1454400,Cookie Clicker,1,<$10,2021-09-01,2021,,none,637,1,1,0,17,Casual,"Casual, Indie, Simulation, Strategy",DashNet,Playsaurus,1
+1466860,Age of Empires IV: Anniversary Edition,1,$20-39.99,2021-10-28,2021,81.0,full,175,1,0,0,26,Strategy,Strategy,Climax Studios,Xbox Game Studios,1
+1468810,鬼谷八荒 Tale of Immortal,1,$10-19.99,2023-05-26,2023,,full,169,1,0,0,4,Action,"Action, Adventure, Indie, RPG, Simulation",鬼谷工作室,Lightning Games,1
+1491000,War Robots: Frontiers,0,Free,2025-03-04,2025,,full,33,1,0,0,12,Action,"Action, Simulation, Free To Play",MY.GAMES,MY.GAMES,1
+1506830,FIFA 22,0,Free,2021-10-01,2021,,none,37,1,0,0,21,Simulation,"Simulation, Sports",EA Canada & EA Romania,Electronic Arts,1
+1517290,Battlefield™ 2042,1,$40+,2021-11-19,2021,,full,34,1,0,0,14,Action,"Action, Adventure, Casual",DICE,Electronic Arts,1
+1520470,Soul Dossier,0,Free,2021-03-29,2021,,none,0,1,0,0,28,Action,"Action, Adventure, Massively Multiplayer, RPG, Strategy, Free To Play",HongKongGKDGameStudio,HongKongGKDGameStudio,1
+1551360,Forza Horizon 5,1,$40+,2021-11-08,2021,,full,164,1,0,0,16,Action,"Action, Adventure, Racing, Simulation, Sports",Playground Games,Xbox Game Studios,1
+1557740,ROUNDS,1,<$10,2021-04-01,2021,,none,24,1,1,0,9,Action,"Action, Indie",Landfall,Landfall,1
+1569040,Football Manager 2022,0,Free,2021-11-09,2021,85.0,none,98,1,1,0,17,Simulation,"Simulation, Sports",Sports Interactive,SEGA,1
+1593500,God of War,1,$40+,2022-01-14,2022,93.0,full,37,1,0,0,18,Action,"Action, Adventure, RPG",Jetpack Interactive,PlayStation Publishing LLC,1
+1599340,Lost Ark,0,Free,2022-02-11,2022,,none,156,1,0,0,2,Action,"Action, Adventure, Massively Multiplayer, RPG, Free To Play",Smilegate RPG,Amazon Game Studios,1
+1604030,V Rising,1,$20-39.99,2024-05-08,2024,,none,49,1,0,0,18,Action,"Action, Adventure, Massively Multiplayer",Stunlock Studios,Stunlock Studios,1
+1611910,"Warhammer 40,000: Chaos Gate - Daemonhunters",1,$40+,2022-05-05,2022,81.0,full,68,1,0,0,12,RPG,"RPG, Strategy",Complex Games,Frontier Foundry,1
+1619450,Heart of a Warrior,1,$10-19.99,2022-02-01,2022,,none,0,1,0,0,1,Action,"Action, Adventure, Indie, RPG",Techworld Communication,Techworld Communication ,0
+1623730,Palworld,1,$20-39.99,2026-07-09,2026,,full,75,1,0,0,17,Action,"Action, Adventure, Indie, RPG",Pocketpair,Pocketpair,1
+1637320,Dome Keeper,1,$10-19.99,2022-09-27,2022,,full,47,1,1,1,31,Action,"Action, Adventure, Indie, Simulation",Bippinbits,Raw Fury,1
+1643320,S.T.A.L.K.E.R. 2: Heart of Chornobyl,1,$40+,2024-11-20,2024,,none,76,1,0,0,18,Action,"Action, Adventure, RPG",GSC Game World,4Divinity (China and South East Asia),1
+1659040,HITMAN World of Assassination,1,$20-39.99,2022-01-20,2022,87.0,full,83,1,1,0,9,Action,"Action, Adventure",IO Interactive A/S,IO Interactive A/S,1
+1665460,eFootball™,0,Free,2021-09-29,2021,,none,0,1,0,0,17,Simulation,"Simulation, Sports, Free To Play",KONAMI,KONAMI,1
+1677740,Stumble Guys,0,Free,2021-10-07,2021,,none,36,1,0,0,13,Action,"Action, Casual, Indie, Massively Multiplayer, Racing, Free To Play",Scopely,Scopely,1
+1687950,Persona 5 Royal,1,$40+,2022-10-20,2022,95.0,full,53,1,0,0,9,RPG,RPG,ATLUS,SEGA,1
+1716740,Starfield,1,$40+,2023-09-05,2023,,full,82,1,0,0,9,RPG,RPG,Bethesda Game Studios,Bethesda Softworks,1
+1721470,Poppy Playtime,0,Free,2021-10-12,2021,,none,100,1,0,0,9,Action,"Action, Adventure, Indie",Mob Entertainment,Mob Entertainment,1
+1771300,Kingdom Come: Deliverance II,1,$40+,2025-02-04,2025,89.0,full,83,1,0,0,15,Action,"Action, Adventure, RPG",Warhorse Studios,Deep Silver,1
+1782210,Crab Game,0,Free,2021-10-29,2021,,none,0,1,1,1,1,Action,"Action, Casual, Free To Play, Indie, Racing",Dani,Dani,1
+1790600,DRAGON BALL: Sparking! ZERO,1,$40+,2024-10-10,2024,83.0,full,50,1,0,0,16,Action,Action,"Spike Chunsoft Co., Ltd.",Bandai Namco Entertainment,1
+1794680,Vampire Survivors,1,<$10,2022-10-20,2022,86.0,full,243,1,1,0,14,Action,"Action, Casual, Indie, RPG",poncle,poncle,1
+1811260,EA SPORTS™ FIFA 23,0,Free,2022-09-30,2022,,full,39,1,0,0,21,Simulation,"Simulation, Sports",EA Canada,Electronic Arts,1
+1817070,Marvel’s Spider-Man Remastered,1,$40+,2022-08-12,2022,,full,78,1,0,0,21,Action,"Action, Adventure, Casual",Insomniac Games,PlayStation Publishing LLC,1
+1818750,MultiVersus,0,Free,2022-07-19,2022,75.0,full,28,1,0,0,13,Action,"Action, Free To Play",Player First Games,Warner Bros. Games,1
+1824220,Chivalry 2,1,$20-39.99,2022-06-12,2022,82.0,none,41,1,0,0,12,Action,"Action, Massively Multiplayer",Torn Banner Studios,Tripwire Presents,1
+1832640,Mirror 2: Project X,1,<$10,2022-01-20,2022,,none,1,1,0,0,6,Adventure,"Adventure, Indie, RPG, Early Access",KAGAMI Ⅱ WORKs,NIJICO,1
+1845910,Dragon Age™: The Veilguard,1,$40+,2024-10-31,2024,,full,52,1,0,0,12,Action,"Action, Adventure, RPG, Strategy",BioWare,Electronic Arts,1
+1868140,DAVE THE DIVER,1,$10-19.99,2023-06-28,2023,90.0,full,43,1,1,0,14,Adventure,"Adventure, Casual, RPG, Simulation",MINTROCKET,MINTROCKET,1
+1888160,ARMORED CORE™ VI FIRES OF RUBICON™,1,$40+,2023-08-24,2023,86.0,none,30,1,0,0,13,Action,Action,"FromSoftware, Inc.",Bandai Namco Entertainment Inc.,1
+1903340,Clair Obscur: Expedition 33,1,$40+,2025-04-24,2025,91.0,full,55,1,0,0,20,Action,"Action, RPG",Sandfall Interactive,Kepler Interactive,1
+1904540,Football Manager 2023,0,Free,2022-11-08,2022,,none,100,1,1,0,16,Simulation,"Simulation, Sports",Sports Interactive,SEGA,1
+1938090,Call of Duty®,1,$40+,2022-10-27,2022,,none,157,1,0,0,14,Action,Action,Activision Shanghai,Activision,1
+1942280,Brotato,1,<$10,2023-06-23,2023,,full,179,1,1,1,13,Action,"Action, Casual, Indie, RPG",Blobfish,Blobfish,1
+1943950,Escape the Backrooms,1,<$10,2025-10-23,2025,,none,34,1,0,0,12,Action,"Action, Indie",Blackbird Interactive,Secret Mode,1
+1966720,Lethal Company,1,<$10,2023-10-23,2023,,none,0,1,0,0,1,Action,"Action, Adventure, Indie, Early Access",Zeekerss,Zeekerss,1
+2001120,Split Fiction,1,$40+,2025-03-06,2025,,full,20,1,0,0,11,Action,"Action, Adventure",Hazelight Studios,Electronic Arts,1
+2050650,Resident Evil 4,1,$20-39.99,2023-03-23,2023,91.0,full,46,1,0,0,14,Action,"Action, Adventure","CAPCOM Co., Ltd.","CAPCOM Co., Ltd.",1
+2054970,Dragon's Dogma 2,1,$20-39.99,2024-03-21,2024,88.0,none,60,1,0,0,14,Action,"Action, RPG","CAPCOM Co., Ltd.","CAPCOM Co., Ltd.",1
+2183900,"Warhammer 40,000: Space Marine 2",1,$40+,2024-09-09,2024,82.0,full,50,1,0,0,17,Action,"Action, Adventure, RPG",Saber Interactive,Focus Entertainment,1
+2186680,"Warhammer 40,000: Rogue Trader",1,$40+,2023-12-07,2023,,none,133,1,1,0,8,Action,"Action, Adventure, Indie, RPG, Strategy",Owlcat Games,Owlcat Games,1
+2195250,EA SPORTS FC™ 24,1,$40+,2023-09-28,2023,,full,40,1,0,0,21,Simulation,"Simulation, Sports",EA Canada,Electronic Arts,1
+2215430,Ghost of Tsushima DIRECTOR'S CUT,1,$40+,2024-05-16,2024,,full,77,1,0,0,26,Action,"Action, Adventure",Nixxes Software,PlayStation Publishing LLC,1
+2246340,Monster Hunter Wilds,1,$20-39.99,2025-02-27,2025,,full,50,1,0,0,15,Action,"Action, Adventure, RPG","CAPCOM Co., Ltd.","CAPCOM Co., Ltd.",1
+2358720,Black Myth: Wukong,1,$40+,2024-08-19,2024,,full,81,1,0,0,15,Action,"Action, Adventure, RPG",Game Science,Game Science,1
+2379780,Balatro,1,$10-19.99,2024-02-20,2024,90.0,full,31,1,1,0,12,Casual,"Casual, Indie, Strategy",LocalThunk,Playstack,1
+2399830,ARK: Survival Ascended,1,$40+,2023-10-25,2023,,full,32,1,0,0,16,Action,"Action, Adventure, Indie, Massively Multiplayer, RPG, Early Access",Grove Street Games,Snail Games USA,1
+2479810,Gray Zone Warfare,1,$20-39.99,2024-04-30,2024,,none,0,1,0,0,12,Action,"Action, Massively Multiplayer, Simulation, Early Access","MADFINGER Games, a.s.","MADFINGER Games, a.s.",1
+2551020,One-armed robber,0,Free,2023-12-15,2023,,none,43,1,0,0,1,Action,"Action, Indie, Simulation, Strategy, Free To Play",Duhndal,Duhndal,1
+2567870,Chained Together,1,<$10,2024-06-19,2024,,none,16,1,0,0,1,Adventure,"Adventure, Casual, Indie, Simulation",Anegar Games,Secret Mode,1
+2622380,ELDEN RING NIGHTREIGN,1,$20-39.99,2025-05-29,2025,,full,37,1,0,0,15,Action,"Action, RPG","FromSoftware, Inc.",Bandai Namco Entertainment,1
+2623190,The Elder Scrolls IV: Oblivion Remastered,1,$40+,2025-04-22,2025,,none,60,1,0,0,9,RPG,RPG,Bethesda Game Studios,Bethesda Softworks,1
+2669320,EA SPORTS FC™ 25,1,$40+,2024-09-26,2024,,full,39,1,0,0,21,Simulation,"Simulation, Sports",EA Canada,Electronic Arts,1
+2670630,Supermarket Simulator,1,$10-19.99,2025-06-19,2025,,full,15,1,1,0,20,Casual,"Casual, Indie, Simulation",Nokta Games,Nokta Games,1
+2694490,Path of Exile 2,1,$20-39.99,2024-12-06,2024,,full,0,1,0,0,9,Action,"Action, Adventure, Massively Multiplayer, RPG, Early Access",Grinding Gear Games,Grinding Gear Games,1
+2709570,Supermarket Together,0,Free,2024-08-09,2024,,none,54,1,0,0,14,Casual,"Casual, Indie, Simulation, Free To Play",DeadDevsTellNoLies,DeadDevsTellNoLies,1
+2835570,Buckshot Roulette,1,<$10,2024-04-04,2024,,none,16,1,0,1,17,Action,"Action, Indie, Simulation",Mike Klubnika,CRITICAL REFLEX,1
+2881650,Content Warning,1,<$10,2024-04-01,2024,,none,48,1,0,0,12,Action,"Action, Adventure, Indie",Philip,Evil Landfall?,1
+3070070,TCG Card Shop Simulator,1,$10-19.99,2026-09-14,2026,,full,50,1,0,0,12,Simulation,Simulation,OPNeon Games,OPNeon Games,1
+3097560,Liar's Bar,1,<$10,2024-10-02,2024,,none,0,1,0,0,4,Casual,"Casual, Indie, Simulation, Strategy, Early Access",Curve Animation,Curve Animation,1
+3132990,Black Myth: Wukong Benchmark Tool,0,Free,2024-08-12,2024,,none,0,1,0,0,12,Free To Play,"Free To Play, Utilities",Game Science,Game Science,1
+3164500,Schedule I,1,$10-19.99,2025-03-24,2025,,full,13,1,0,0,1,Action,"Action, Indie, Simulation, Strategy, Early Access",TVGS,TVGS,1
+3240220,Grand Theft Auto V Enhanced,1,$40+,2025-03-04,2025,,none,77,1,0,0,13,Action,"Action, Adventure, Racing",Rockstar North,Rockstar Games,1
+3241660,R.E.P.O.,1,<$10,2025-02-26,2025,,none,0,1,0,0,1,Action,"Action, Early Access",semiwork,semiwork,1
