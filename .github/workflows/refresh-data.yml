@@ -1,1 +1,91 @@
+name: Refresh dashboard data
+
+# Rebuilds the database from tables/*.csv, refreshes it from Steam and SteamSpy, writes the
+# dashboards' JSON files into deploy/site/data/, commits them and starts the site deploy.
+# Takes about 15 to 25 minutes. Run it by hand from the Actions tab with "Run workflow".
+
+on:
+  schedule:
+    - cron: "17 */12 * * *"   # every 12 hours; GitHub may start it a few minutes late
+  workflow_dispatch:
+
+permissions:
+  contents: write    # commit the data files
+  actions: write     # start the site deploy afterwards
+
+concurrency:
+  group: refresh-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: ci_only_password   # a throwaway database that exists only during this job
+          POSTGRES_DB: steamscope
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+
+    env:
+      DB_USER: postgres
+      DB_PASSWORD: ci_only_password
+      DB_HOST: localhost
+      DB_PORT: "5432"
+      DB_NAME: steamscope
+      PGPASSWORD: ci_only_password
+      REFRESH_HOURS: "0"      # api.py's own scheduler is not used here
+      SNAPSHOT_HOURS: "12"    # shown on the website; keep in step with the cron line above
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install requirements
+        run: pip install -r requirements.txt
+
+      - name: Load the seed tables
+        run: |
+          python steamscope_db.py
+          psql -h localhost -U postgres -d steamscope -f steamscope_setup.sql
+
+      - name: Refresh from Steam and SteamSpy
+        run: python refresh_data.py
+
+      - name: Export the dashboard data
+        run: python tools/export_snapshot.py
+
+      - name: Commit the data
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add deploy/site/data
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No data changes."
+          else
+            git commit -m "Refresh dashboard data"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      # Pushes made with the built-in token do not start other workflows, so start the deploy here.
+      - name: Deploy the site
+        if: steps.commit.outputs.changed == 'true'
+        run: gh workflow run paid-site.yml --ref main
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
