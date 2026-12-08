@@ -14,7 +14,44 @@
   // Change this when api.py is hosted somewhere else.
   var API_BASE = (window.STEAMSCOPE_API_BASE || "http://127.0.0.1:8000").replace(/\/$/, "");
 
+  // Two ways to get the data:
+  //   live   - from api.py (your own computer: localhost, 127.0.0.1 or a file opened from disk)
+  //   static - from the JSON files in data/, written every few hours by tools/export_snapshot.py
+  //            (the published website). Add ?static to the address to try it on your computer.
+  // To force one, set window.STEAMSCOPE_MODE = "live" or "static" before this script.
+  var LOCAL = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) || location.protocol === "file:";
+  var STATIC = window.STEAMSCOPE_MODE ? window.STEAMSCOPE_MODE === "static"
+    : /[?&]static\b/.test(location.search) || (!window.STEAMSCOPE_API_BASE && !LOCAL);
+
+  function getFile(name) {
+    return fetch("data/" + name, { cache: "no-cache" }).then(function (res) {
+      if (!res.ok) throw new Error("data/" + name + " returned " + res.status);
+      return res.json();
+    });
+  }
+  // Answers the same calls as api.py, from the JSON files.
+  function staticApi(path) {
+    var u = new URL(path, "http://x"), cc = (u.searchParams.get("cc") || "us").toLowerCase();
+    if (u.pathname === "/api/games") return getFile("games.json");
+    if (u.pathname === "/api/refresh-status") {
+      return getFile("status.json").then(function (s) {
+        return { running: false, last_error: null, last_success_at: s.refreshed_at, refresh_hours: s.refresh_hours };
+      });
+    }
+    if (u.pathname === "/api/steam-specials") return getFile("specials-" + cc + ".json");
+    if (u.pathname === "/api/live-prices") {
+      var want = (u.searchParams.get("appids") || "").split(",").filter(Boolean);
+      return getFile("prices-" + cc + ".json").then(function (all) {
+        var prices = {};
+        want.forEach(function (id) { if (all.prices[id] !== undefined) prices[id] = all.prices[id]; });
+        return { cc: all.cc, fetched_at: all.fetched_at, prices: prices };
+      });
+    }
+    return Promise.reject(new Error("Not available on the published site: " + u.pathname));
+  }
+
   function api(path, timeoutMs) {
+    if (STATIC) return staticApi(path);
     var ctrl = "AbortController" in window ? new AbortController() : null;
     var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, timeoutMs || 8000) : null;
     return fetch(API_BASE + path, ctrl ? { signal: ctrl.signal } : {})
@@ -37,8 +74,10 @@
     box.id = "api-offline";
     box.className = "api-offline";
     box.setAttribute("role", "alert");
-    box.innerHTML = "<strong>The SteamScope API is not running.</strong> All data on these dashboards is live " +
-      "and comes from it. Start it with <code>python api.py</code> in the website folder, then reload this page.";
+    box.innerHTML = STATIC
+      ? "<strong>The dashboard data could not be loaded.</strong> Please reload the page in a moment."
+      : "<strong>The SteamScope API is not running.</strong> All data on these dashboards is live " +
+        "and comes from it. Start it with <code>python api.py</code> in the website folder, then reload this page.";
     main.insertBefore(box, main.firstChild);
   }
   function loadGames() {
@@ -143,7 +182,10 @@
 
   function setSourceBadge(el, data) {
     if (!el) return;
-    if (data.refreshed_at) {
+    if (STATIC && data.refreshed_at) {
+      el.dataset.state = "live";
+      el.textContent = "Updated " + when(data.refreshed_at) + (data.refresh_hours ? " · refreshed every " + data.refresh_hours + " hours" : "");
+    } else if (data.refreshed_at) {
       el.dataset.state = "live";
       el.textContent = "Live data · updated " + when(data.refreshed_at);
     } else {
@@ -159,6 +201,17 @@
     if (!box) return;
     var text = box.querySelector(".ds-text"), btn = box.querySelector("button");
     var wasRunning = false;
+    if (STATIC) {
+      btn.hidden = true;
+      api("/api/refresh-status").then(function (st) {
+        box.hidden = false;
+        box.dataset.state = "live";
+        text.textContent = st.last_success_at
+          ? "Data updated " + when(st.last_success_at) + (st.refresh_hours ? ". Refreshed every " + st.refresh_hours + " hours." : ".")
+          : "Data update time unknown.";
+      }).catch(function () { box.hidden = true; });
+      return;
+    }
 
     function post(path) {
       return fetch(API_BASE + path, { method: "POST" }).then(function (r) { return r.json(); });
@@ -202,6 +255,7 @@
 
   window.SteamScope = {
     API_BASE: API_BASE,
+    STATIC: STATIC,
     api: api,
     loadGames: loadGames,
     setSourceBadge: setSourceBadge,

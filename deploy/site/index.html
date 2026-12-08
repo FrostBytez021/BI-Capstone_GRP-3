@@ -213,7 +213,7 @@
       <div class="container reveal">
         <p class="eyebrow">Client: Steam (Valve)</p>
         <h2>SteamScope</h2>
-        <p class="prose">SteamScope is our business intelligence study of game sales on Steam. We collected 990 games from four public sources, cleaned them with documented rules and modelled them as a star schema in PostgreSQL. Every number on the website is live: owners, revenue, reviews, prices and players online are refreshed from Steam and SteamSpy. The SteamScope dashboard answers three questions for Steam: where the revenue sits, which games drive it, and how prices move during Steam's sales. Epic Games Store is included as a competitor for comparison.</p>
+        <p class="prose">SteamScope is our business intelligence study of game sales on Steam. We collected 990 games from four public sources, cleaned them with documented rules and modelled them as a star schema in PostgreSQL. Owners, revenue, reviews, prices and players online are refreshed from Steam and SteamSpy every few hours. The SteamScope dashboard answers three questions for Steam: where the revenue sits, which games drive it, and how prices move during Steam's sales. Epic Games Store is included as a competitor for comparison.</p>
         <ul class="facts">
           <li><strong>990</strong><span>games after cleaning (747 paid)</span></li>
           <li><strong>5</strong><span>public sources: SteamSpy, Store, Reviews, Web API and Wikidata</span></li>
@@ -586,7 +586,7 @@
           </div>
           <span class="source-badge" id="kpi-source">Loading data…</span>
         </div>
-        <p class="dash-lede">The headline numbers for Steam's catalogue, updated from Steam and SteamSpy every few hours while the SteamScope API runs. Revenue is an estimate: SteamSpy's owner midpoint times the US launch price, before Steam's 30% cut, discounts and refunds.</p>
+        <p class="dash-lede">The headline numbers for Steam's catalogue, refreshed from Steam and SteamSpy every few hours. Revenue is an estimate: SteamSpy's owner midpoint times the US launch price, before Steam's 30% cut, discounts and refunds.</p>
 
         <div class="findings">
           <h3>Key findings</h3>
@@ -694,11 +694,11 @@
         <div class="dash-head">
           <div>
             <p class="eyebrow">Prices &amp; sales</p>
-            <h2>What is on sale right now?</h2>
+            <h2>What is on sale?</h2>
           </div>
           <span class="source-badge" id="live-source">Loading…</span>
         </div>
-        <p class="dash-lede">Steam prices for the games in the study and how deep the discounts go, live from Steam. Check it during Steam's seasonal sales.</p>
+        <p class="dash-lede">Steam prices for the games in the study and how deep the discounts go, refreshed every few hours from Steam. Check it during Steam's seasonal sales.</p>
 
         <div class="sale-strip" id="live-sales" aria-label="Steam sale calendar"></div>
 

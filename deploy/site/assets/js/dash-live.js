@@ -23,6 +23,7 @@ source: $("live-source"), tiles: $("live-tiles"), sales: $("live-sales"),
   ];
   var REFRESH_MS = 10 * 60 * 1000;
   var games = [], byId = {}, custom = [], refreshTimer = null, busy = false;
+  if (S.STATIC && els.refresh) els.refresh.hidden = true;
 
   // ---------------------------------------------------------------- sale calendar
   function until(ms) {
@@ -153,10 +154,10 @@ source: $("live-source"), tiles: $("live-tiles"), sales: $("live-sales"),
         li.appendChild(C.el("span", "", F.money(it.final, cc)));
         els.specials.appendChild(li);
       });
-      els.specialsNote.textContent = items.length ? "Whole Steam store, from Steam's featured specials." : "Steam is not featuring any specials right now.";
+      els.specialsNote.textContent = items.length ? "Whole Steam store, from Steam's featured specials." : "Steam was not featuring any specials at the last update.";
     }).catch(function () {
       els.specials.textContent = "";
-      els.specialsNote.textContent = "Needs the API (python api.py) to read Steam's featured specials.";
+      els.specialsNote.textContent = S.STATIC ? "Featured specials are not available right now." : "Needs the API (python api.py) to read Steam's featured specials.";
     });
   }
 
@@ -178,7 +179,7 @@ source: $("live-source"), tiles: $("live-tiles"), sales: $("live-sales"),
         console.info("SteamScope live prices unavailable:", live.error && live.error.message);
         els.source.dataset.state = "error";
         els.source.textContent = "Steam not reachable";
-        els.updated.textContent = "Could not reach Steam through api.py. Try Refresh in a minute.";
+        els.updated.textContent = S.STATIC ? "Price data could not be loaded. Please reload the page." : "Could not reach Steam through api.py. Try Refresh in a minute.";
         return;
       }
       var rows = list.map(function (g) {
@@ -189,12 +190,17 @@ source: $("live-source"), tiles: $("live-tiles"), sales: $("live-sales"),
         return row;
       });
       els.source.dataset.state = "live";
-      els.source.textContent = "Live from Steam";
-      els.updated.textContent = "Updated " + new Date(live.fetched_at * 1000).toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" }) + " · refreshes every 10 minutes";
+      if (S.STATIC) {
+        els.source.textContent = "Steam prices";
+        els.updated.textContent = "Updated " + new Date(live.fetched_at * 1000).toLocaleString(undefined, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) + " · refreshed every few hours";
+      } else {
+        els.source.textContent = "Live from Steam";
+        els.updated.textContent = "Updated " + new Date(live.fetched_at * 1000).toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" }) + " · refreshes every 10 minutes";
+      }
       render(rows, cc, isLive);
       renderSpecials(cc);
       clearTimeout(refreshTimer);
-      if (isLive) refreshTimer = setTimeout(function () { refreshTimer = null; if (!document.hidden) load(); }, REFRESH_MS);
+      if (isLive && !S.STATIC) refreshTimer = setTimeout(function () { refreshTimer = null; if (!document.hidden) load(); }, REFRESH_MS);
     }).finally(function () {
       busy = false;
       els.refresh.disabled = false;
