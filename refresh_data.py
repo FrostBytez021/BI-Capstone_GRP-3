@@ -66,11 +66,19 @@ class Throttle:
 # ------------------------------------------------------------------ sources
 def fetch_steamspy(ids, log):
     """Owners, SteamSpy price and positive/negative counts. 'all' pages are sorted by owners and
-    allow one request a minute; games not found there are looked up one by one."""
+    allow one request a minute; games not found there are looked up one by one.
+    If SteamSpy does not answer, the refresh carries on without it: games keep their last known
+    owners, and prices, reviews and players online are still updated."""
     want, found = set(ids), {}
     for page in range(0, 8):
         _step(f"SteamSpy owners, page {page + 1}", len(found), len(want))
-        data = get_json("https://steamspy.com/api.php", {"request": "all", "page": page}, timeout=90)
+        try:
+            data = get_json("https://steamspy.com/api.php", {"request": "all", "page": page}, timeout=90)
+        except Exception as exc:
+            log(f"SteamSpy page {page + 1} unavailable ({exc}); keeping the last known owners")
+            if not found:
+                return found          # SteamSpy is down: skip the one-by-one lookups too
+            break
         if not data:
             break
         for k, v in data.items():
@@ -80,12 +88,18 @@ def fetch_steamspy(ids, log):
             break
         time.sleep(61)
     missing = [i for i in ids if i not in found][:300]
+    failures = 0
     for n, app_id in enumerate(missing):
         _step("SteamSpy owners, single games", n, len(missing))
         try:
             found[app_id] = get_json("https://steamspy.com/api.php", {"request": "appdetails", "appid": app_id})
+            failures = 0
         except Exception as exc:
             log(f"SteamSpy {app_id}: {exc}")
+            failures += 1
+            if failures >= 5:         # five misses in a row: SteamSpy is not answering, stop asking
+                log("SteamSpy is not answering; skipping the remaining one-by-one lookups")
+                break
         time.sleep(1.1)
     return found
 

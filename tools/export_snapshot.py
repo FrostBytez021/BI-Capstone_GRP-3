@@ -68,7 +68,7 @@ def main():
     data.update(source="snapshot", refresh_running=False, refresh_hours=HOURS,
                 exported_at=datetime.now(timezone.utc).isoformat())
     write(out, "games.json", data)
-    write(out, "status.json", {"refreshed_at": data["refreshed_at"], "refresh_hours": HOURS,
+    write(out, "status.json", {"refreshed_at": data["refreshed_at"], "data_to": data["data_to"], "refresh_hours": HOURS,
                                "exported_at": data["exported_at"], "games": len(data["games"])})
     if args.skip_steam:
         return
