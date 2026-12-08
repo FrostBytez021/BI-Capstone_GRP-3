@@ -35,7 +35,7 @@
     if (u.pathname === "/api/games") return getFile("games.json");
     if (u.pathname === "/api/refresh-status") {
       return getFile("status.json").then(function (s) {
-        return { running: false, last_error: null, last_success_at: s.refreshed_at, refresh_hours: s.refresh_hours };
+        return { running: false, last_error: null, last_success_at: s.refreshed_at, refresh_hours: s.refresh_hours, data_to: s.data_to };
       });
     }
     if (u.pathname === "/api/steam-specials") return getFile("specials-" + cc + ".json");
@@ -182,9 +182,11 @@
 
   function setSourceBadge(el, data) {
     if (!el) return;
-    if (STATIC && data.refreshed_at) {
-      el.dataset.state = "live";
-      el.textContent = "Updated " + when(data.refreshed_at) + (data.refresh_hours ? " · refreshed every " + data.refresh_hours + " hours" : "");
+    if (STATIC) {
+      el.dataset.state = data.refreshed_at ? "live" : "snapshot";
+      el.textContent = data.refreshed_at
+        ? "Updated " + when(data.refreshed_at) + (data.refresh_hours ? " · refreshed every " + data.refresh_hours + " hours" : "")
+        : "Data as of " + (data.data_to || "the last export");
     } else if (data.refreshed_at) {
       el.dataset.state = "live";
       el.textContent = "Live data · updated " + when(data.refreshed_at);
@@ -208,7 +210,7 @@
         box.dataset.state = "live";
         text.textContent = st.last_success_at
           ? "Data updated " + when(st.last_success_at) + (st.refresh_hours ? ". Refreshed every " + st.refresh_hours + " hours." : ".")
-          : "Data update time unknown.";
+          : "Data as of " + (st.data_to || "the last export") + ". Live refresh has not run yet.";
       }).catch(function () { box.hidden = true; });
       return;
     }
