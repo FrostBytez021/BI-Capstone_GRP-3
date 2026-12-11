@@ -21,3 +21,5 @@ bridge_game_store.csv,1264
 fact_competitor_metrics.csv,990
 agg_publisher_overlap.csv,450
 agg_genre_overlap.csv,23
+vw_dim_game_media.csv,990
+vw_fact_screenshot.csv,3958

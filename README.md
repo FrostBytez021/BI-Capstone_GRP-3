@@ -44,13 +44,31 @@ running, the dashboards show a notice saying so (there is no offline copy).
 
 | Tab | Question | Id | Script | Data |
 |---|---|---|---|---|
+| Game Explorer | Which games are people into? | `#dash-games` | `dash-games.js` | live + `data/details.json` |
+| My games | Is my game on sale? | `#dash-favorites` | `dash-games.js` | live + sale calendar |
 | Overview | What does Steam want to know? | `#dashboard` | `dash-start.js` | live + sale calendar |
 | Revenue & KPIs | Where does Steam's revenue come from? | `#dash-kpi` | `dash-kpi.js` | live |
-| Find a game | How is a specific game doing? | `#dash-explorer` | `dash-explorer.js` | live |
 | Prices & sales | What is on sale right now? | `#dash-live` | `dash-live.js` | live Steam store API via `api.py` |
 | Market & genres | Which genres and publishers lead the market? | `#dash-market` | `dash-market.js` | live |
 | Steam vs rival stores | Where could rival stores take sales from Steam? | `#dash-rivals` | `dash-rivals.js` | live players + `bridge_game_store`, `fact_competitor_metrics` |
-| More (coming soon) | placeholders for the teammates | `#dash-more` | none | |
+| Models & what-if | What drives purchases and ratings? | `#dash-models` | `dash-models.js` | live (models refit in the browser) |
+| All games table | Every game, filterable, CSV export | `#dash-explorer` | `dash-explorer.js` | live |
+
+**Game details:** clicking a game anywhere opens a pop-up (`SteamScope.openGame(id)`) with cover, description,
+release date, developer/publisher, tags, owners, players online, ratings, price and sale status, platforms,
+languages, achievements, DLC and screenshots. Description, cover, tags and screenshots come from
+`data/details.json`, built by `python tools/build_details.py` from `tables/vw_dim_game_media.csv` and
+`tables/vw_fact_screenshot.csv` (both from the October Steam scrape; the workflow rebuilds the file).
+
+**Favorites and sale alerts:** the star on any game saves it in the visitor's browser (localStorage, no account).
+*My games* sorts saved games into on sale now, sale soon (a Steam seasonal sale within 14 days) and later,
+shows a pop-up note when a saved game goes on sale, and can send browser notifications if the visitor allows them.
+Sale dates live in `SALES` in `dash-live.js`.
+
+**Models:** (1) linear regression of log(owners) for paid games on price, rating, age, multiplayer, languages,
+Mac/Linux, achievements and genres; (2) logistic regression of "80%+ positive reviews" on the same traits
+(without rating). Both are fitted on the current data each time the page loads; the what-if form scores a
+described game with both.
 
 **Rival stores:** the store list comes from `dim_store` (Steam, Epic, GOG). Epic has data (274 games,
 via Wikidata). GOG has none yet: run `epic_integration.py` locally (GOG catalogue + IsThereAnyDeal are
@@ -66,10 +84,10 @@ KPI definitions (one place: `assets/js/data.js`, `SteamScope.kpi`), matching the
 - **Top 10** ranked by revenue, ties broken by `total_reviews` (owner brackets tie).
 - **Genre medians** only for genres with 10+ games.
 
-## Adding a dashboard (for the teammate)
+## Adding a dashboard
 
 1. Add a `<section id="dash-yourname" class="section dash">` inside `#view-dash` in `index.html`,
-   above `#dash-more`, copying the structure of `#dash-kpi` (`.dash-head`, `.findings`, `.kpi-row`,
+   copying the structure of `#dash-kpi` (`.dash-head`, `.findings`, `.kpi-row`,
    `.panel-grid`, `.panel`). Title it with the question it answers. Any id starting with `dash-`
    becomes its own page automatically.
 2. Create `assets/js/dash-yourname.js` and add a `<script>` tag for it at the end of `index.html`.
@@ -78,10 +96,8 @@ KPI definitions (one place: `assets/js/data.js`, `SteamScope.kpi`), matching the
    `SSCharts.hbar(element, rows, { title, valueLabel })`; format with `SteamScope.fmt`.
 4. Need another table (e.g. Epic overlap, reviews)? Add an endpoint in `api.py`. To keep it live,
    update that table in `refresh()` in `refresh_data.py`.
-5. Add a link in the sidebar (`.side-nav` in `index.html`), swap the "soon" item in the **SteamScope Dashboard** menu for a link,
-   turn its "Coming soon" card on the Overview into a link, and remove its card in `#dash-more`.
-
-Placeholders waiting: Models & what-if, Methodology & data dictionary (add more as needed).
+5. Add a link in the sidebar (`.side-nav`), in the **SteamScope Dashboard** menu, and a card on the Overview.
+   To open a game's details from your dashboard, call `SteamScope.openGame(appId)`.
 
 ## API endpoints (`api.py`)
 
