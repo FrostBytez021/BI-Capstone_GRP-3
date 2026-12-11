@@ -208,6 +208,7 @@ source: $("live-source"), tiles: $("live-tiles"), sales: $("live-sales"),
   }
 
   S.live = {
+    sales: function () { return SALES.slice(); },
     nextSale: function () {
       var now = Date.now();
       var s = SALES.filter(function (x) { return new Date(x.end) > now; })[0];

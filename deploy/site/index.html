@@ -47,21 +47,20 @@
             <li><a href="#about-estimates">Estimating sales</a></li>
             <li><a href="#about-data">Where the data comes from</a></li>
             <li><a href="#about-model">Data at a glance</a></li>
-            <li><a href="#dash-more">Methodology &amp; data dictionary</a></li>
           </ul>
         </div>
         <div class="has-dropdown">
           <button type="button" class="nav-link nav-trigger" aria-expanded="false" aria-haspopup="true" aria-controls="dd-dashboard">SteamScope Dashboard <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.25 6 8l4-3.75"/></svg></button>
           <ul class="dropdown" id="dd-dashboard">
+            <li><a href="#dash-games">Game Explorer</a></li>
+            <li><a href="#dash-favorites">My games &amp; sale alerts</a></li>
             <li><a href="#dashboard">Overview</a></li>
             <li><a href="#dash-kpi">Revenue &amp; KPIs</a></li>
-            <li><a href="#dash-explorer">Find a game</a></li>
             <li><a href="#dash-live">Prices &amp; sales</a></li>
-            <!-- TEAMMATE: when a section below is ready, give it its own <section id="dash-...">
-                 and swap its "soon" item for a link, e.g. <li><a href="#dash-market">Market &amp; genres</a></li> -->
             <li><a href="#dash-market">Market &amp; genres</a></li>
             <li><a href="#dash-rivals">Steam vs rival stores</a></li>
-            <li><span class="dd-soon">Models &amp; what-if (soon)</span></li>
+            <li><a href="#dash-models">Models &amp; what-if</a></li>
+            <li><a href="#dash-explorer">All games table</a></li>
           </ul>
         </div>
         <div class="has-dropdown">
@@ -76,9 +75,11 @@
         <div class="has-dropdown">
           <button type="button" class="nav-link nav-trigger" aria-expanded="false" aria-haspopup="true" aria-controls="dd-team">Meet the team <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.25 6 8l4-3.75"/></svg></button>
           <ul class="dropdown" id="dd-team">
-            <li><span class="dd-soon">Coming soon</span></li>
+            <li><a href="#contact">Our team</a></li>
+            <li><a href="#projects-top">Our projects</a></li>
           </ul>
         </div>
+        <a href="#dash-favorites" class="nav-link nav-fav" title="My games" aria-label="My games"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg><span class="nav-fav-count" hidden></span></a>
         <a href="#contact" class="nav-button">Get in touch <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.25 6 8l4-3.75"/></svg></a>
       </nav>
     </div>
@@ -221,15 +222,42 @@
           <li><strong>274</strong><span>of the games also sold on Epic</span></li>
         </ul>
         <a class="btn btn-ghost" href="#about-top" style="margin-top:40px;margin-right:12px">About the project <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.25 6 8l4-3.75"/></svg></a>
-        <a class="btn btn-solid" href="#dashboard" style="margin-top:40px">Open the dashboard <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.25 6 8l4-3.75"/></svg></a>
+        <a class="btn btn-solid" href="#dash-games" style="margin-top:40px">Open the dashboard <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.25 6 8l4-3.75"/></svg></a>
       </div>
     </section>
 
-    <section id="contact" class="section">
-      <div class="container reveal center">
-        <h2>Have a data science project in mind?</h2>
-        <!-- TODO: point this at the team's real contact address, e.g. href="mailto:team@example.com" -->
-        <a class="btn btn-solid" href="#contact">Get in touch <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.25 6 8l4-3.75"/></svg></a>
+    <section id="contact" class="section contact">
+      <div class="container reveal">
+        <div class="contact-head">
+          <h2>Contact us</h2>
+          <p class="prose">Have a data science project in mind? Reach the team behind SteamScope directly.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-team">
+            <h3>Team</h3>
+            <ul class="team-list">
+              <li><span class="avatar" aria-hidden="true">MC</span><div><strong>Carlos, Mikaela Angela</strong><a href="mailto:mikaelaangela.carlos.sci@ust.edu.ph">mikaelaangela.carlos.sci@ust.edu.ph</a></div><button type="button" class="btn-small copy" data-copy="mikaelaangela.carlos.sci@ust.edu.ph">Copy</button></li>
+              <li><span class="avatar" aria-hidden="true">DD</span><div><strong>Dayag, Drei Cerise</strong><a href="mailto:dreicerise.dayag.sci@ust.edu.ph">dreicerise.dayag.sci@ust.edu.ph</a></div><button type="button" class="btn-small copy" data-copy="dreicerise.dayag.sci@ust.edu.ph">Copy</button></li>
+              <li><span class="avatar" aria-hidden="true">AH</span><div><strong>Habaluyas, Althea Marie</strong><a href="mailto:altheamarie.habaluyas.sci@ust.edu.ph">altheamarie.habaluyas.sci@ust.edu.ph</a></div><button type="button" class="btn-small copy" data-copy="altheamarie.habaluyas.sci@ust.edu.ph">Copy</button></li>
+              <li><span class="avatar" aria-hidden="true">MO</span><div><strong>Oliva, Maria Camela</strong><a href="mailto:mariacamela.oliva.sci@ust.edu.ph">mariacamela.oliva.sci@ust.edu.ph</a></div><button type="button" class="btn-small copy" data-copy="mariacamela.oliva.sci@ust.edu.ph">Copy</button></li>
+            </ul>
+          </div>
+          <div class="contact-side">
+            <div class="contact-card">
+              <h3>Call us</h3>
+              <p class="big">1-800-MCREG</p>
+            </div>
+            <div class="contact-card">
+              <h3>Visit us</h3>
+              <p>Ortigas, Pasig City</p>
+            </div>
+            <a class="contact-card link" href="#projects-top">
+              <h3>Portfolio</h3>
+              <p>Projects the team made</p>
+              <span class="q-go">See our projects</span>
+            </a>
+          </div>
+        </div>
       </div>
     </section>
     </div>
@@ -376,7 +404,7 @@
     <section id="about-dashboard-cta" class="section">
       <div class="container reveal center">
         <h2>See what the data says</h2>
-        <a class="btn btn-solid" href="#dashboard">SteamScope Dashboard <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.25 6 8l4-3.75"/></svg></a>
+        <a class="btn btn-solid" href="#dash-games">SteamScope Dashboard <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.25 6 8l4-3.75"/></svg></a>
       </div>
     </section>
 
@@ -482,7 +510,7 @@
         <p class="prose">SteamScope is our business intelligence study of game sales on Steam. It brings public data from 990 games into 22 linked tables and turns them into dashboards on revenue, prices, genres and rival stores.</p>
         <div class="actions">
           <a class="btn btn-ghost" href="#about-top">About SteamScope <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.25 6 8l4-3.75"/></svg></a>
-          <a class="btn btn-solid" href="#dashboard">Open the dashboard <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.25 6 8l4-3.75"/></svg></a>
+          <a class="btn btn-solid" href="#dash-games">Open the dashboard <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.25 6 8l4-3.75"/></svg></a>
         </div>
       </div>
     </section>
@@ -496,16 +524,16 @@
           <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span class="lbl">Dashboards</span><span class="side-hint">Hide</span>
         </button>
         <nav id="side-nav" class="side-nav" aria-label="Dashboards">
+          <a href="#dash-games" title="Game Explorer"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="11" rx="4"/><path d="M8 11v3M6.5 12.5h3"/><circle cx="15.5" cy="12" r="1"/><circle cx="17.5" cy="14" r="1"/></svg><span class="lbl">Game Explorer</span></a>
+          <a href="#dash-favorites" title="My games"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg><span class="lbl">My games</span></a>
           <a href="#dashboard" title="Overview"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg><span class="lbl">Overview</span></a>
           <p class="side-group">Dashboards</p>
           <a href="#dash-kpi" title="Revenue &amp; KPIs"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg><span class="lbl">Revenue &amp; KPIs</span></a>
-          <a href="#dash-explorer" title="Find a game"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg><span class="lbl">Find a game</span></a>
           <a href="#dash-live" title="Prices &amp; sales"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8L3 12z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg><span class="lbl">Prices &amp; sales</span></a>
           <a href="#dash-market" title="Market &amp; genres"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v9h9a9 9 0 1 1-9-9z"/><path d="M15 3.5A9 9 0 0 1 20.5 9H15z"/></svg><span class="lbl">Market &amp; genres</span></a>
           <a href="#dash-rivals" title="Steam vs rival stores"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h11l-3-3M20 17H9l3 3"/></svg><span class="lbl">Steam vs rival stores</span></a>
-          <!-- TEAMMATE: add a link here for each new dashboard section, e.g. <a href="#dash-models">...</a> -->
-          <p class="side-group">Coming soon</p>
-          <a href="#dash-more" class="is-soon" title="More (coming soon)"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg><span class="lbl">More dashboards</span></a>
+          <a href="#dash-models" title="Models &amp; what-if"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19l5-6 4 3 7-9"/><circle cx="20" cy="7" r="1.5"/></svg><span class="lbl">Models &amp; what-if</span></a>
+          <a href="#dash-explorer" title="All games table"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM4 10h16M4 15h16M10 5v14"/></svg><span class="lbl">All games table</span></a>
           <div class="data-status" id="data-status" hidden aria-live="polite">
             <p class="ds-text">Checking data…</p>
             <button type="button" class="btn-small">Refresh now</button>
@@ -514,7 +542,68 @@
         </nav>
       </aside>
       <div class="dash-main">
-    <!-- ---------------------------------------------------------------- Overview: start page of the dashboard -->
+    <!-- ---------------------------------------------------------------- Game Explorer (start page) -->
+    <section id="dash-games" class="section dash">
+      <div class="container">
+        <div class="dash-head">
+          <div>
+            <p class="eyebrow">SteamScope</p>
+            <h2>Game Explorer</h2>
+          </div>
+          <span class="source-badge" id="gx-source">Loading data…</span>
+        </div>
+
+        <div class="gx-top">
+          <div class="gx-genres" id="gx-genres" role="list" aria-label="Genres"></div>
+          <form class="gx-search" id="gx-search" role="search">
+            <label for="gx-q" class="gx-search-label">Search here too!</label>
+            <div class="gx-box">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>
+              <input id="gx-q" type="search" placeholder="Which games are you into?" autocomplete="off">
+              <button type="button" id="gx-clear" aria-label="Clear search">&times;</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="gx-bar">
+          <h3 id="gx-title">Most played right now</h3>
+          <div class="field gx-sort">
+            <label for="gx-sort">Sort by</label>
+            <select id="gx-sort">
+              <option value="players">Players online</option>
+              <option value="revenue">Est. revenue</option>
+              <option value="rating">Rating</option>
+              <option value="discount">Biggest discount</option>
+              <option value="newest">Newest</option>
+              <option value="price">Lowest price</option>
+            </select>
+          </div>
+        </div>
+        <div class="gx-grid" id="gx-grid" aria-live="polite"></div>
+        <button type="button" class="btn-small show-more" id="gx-more" hidden>Show more</button>
+      </div>
+    </section>
+
+    <!-- ---------------------------------------------------------------- Favorites and sale alerts -->
+    <section id="dash-favorites" class="section dash">
+      <div class="container">
+        <div class="dash-head">
+          <div>
+            <p class="eyebrow">My games</p>
+            <h2>Is my game on sale?</h2>
+          </div>
+          <span class="source-badge" id="fav-source">Loading data…</span>
+        </div>
+        <ul class="kpi-row" id="fav-tiles" aria-label="Favorites summary"></ul>
+        <div class="fav-actions">
+          <button type="button" class="btn-small" id="fav-notify">Turn on sale alerts</button>
+          <span class="note" id="fav-notify-note"></span>
+        </div>
+        <div class="fav-list" id="fav-list"></div>
+      </div>
+    </section>
+
+    <!-- ---------------------------------------------------------------- Overview -->
     <section id="dashboard" class="section dash">
       <div class="container">
         <div class="dash-head">
@@ -524,7 +613,7 @@
           </div>
           <span class="source-badge" id="start-source">Loading data…</span>
         </div>
-        <p class="dash-lede">Pick a question. Each one opens a dashboard with the answer, the numbers behind it and a way to dig deeper.</p>
+
 
         <div class="q-grid">
           <a class="q-card" href="#dash-kpi">
@@ -534,7 +623,7 @@
             <span class="q-go">See the revenue dashboard</span>
           </a>
           <div class="q-card">
-            <span class="q-label">Find a game</span>
+            <span class="q-label">Game Explorer</span>
             <h3>How is a specific game doing?</h3>
             <form class="q-search" id="q-search-form">
               <label class="sr-only" for="q-search">Game name</label>
@@ -542,7 +631,7 @@
               <button type="submit" class="btn-small">Look up</button>
             </form>
             <p class="q-answer small" id="q-games">…</p>
-            <a class="q-go" href="#dash-explorer">Browse all games</a>
+            <a class="q-go" href="#dash-games">Browse all games</a>
           </div>
           <a class="q-card" href="#dash-live">
             <span class="q-label">Prices &amp; sales</span>
@@ -565,14 +654,14 @@
             <p class="q-answer" id="q-rivals">…</p>
             <span class="q-go">See the competition dashboard</span>
           </a>
+          <a class="q-card" href="#dash-models">
+            <span class="q-label">Models &amp; what-if</span>
+            <h3>What drives a game's purchases and rating?</h3>
+            <p class="q-answer">Two models, and a calculator to test a game idea.</p>
+            <span class="q-go">Try the what-if</span>
+          </a>
         </div>
 
-        <h3 class="q-soon-title">Coming soon</h3>
-        <!-- TEAMMATE: turn a card below into a link (<a class="q-card" href="#dash-...">) when its dashboard is ready -->
-        <div class="q-grid soon">
-          <div class="q-card is-soon"><span class="q-label">Models &amp; what-if</span><h3>What drives a game's rating and revenue?</h3></div>
-          <div class="q-card is-soon"><span class="q-label">Methodology</span><h3>Where do these numbers come from?</h3></div>
-        </div>
       </div>
     </section>
 
@@ -586,7 +675,7 @@
           </div>
           <span class="source-badge" id="kpi-source">Loading data…</span>
         </div>
-        <p class="dash-lede">The headline numbers for Steam's catalogue, refreshed from Steam and SteamSpy every few hours. Revenue is an estimate: SteamSpy's owner midpoint times the US launch price, before Steam's 30% cut, discounts and refunds.</p>
+        <p class="dash-lede">Estimated gross revenue: SteamSpy owners × US price, before Steam's 30% cut.</p>
 
         <div class="findings">
           <h3>Key findings</h3>
@@ -598,7 +687,7 @@
         <div class="panel-grid">
           <div class="panel">
             <h3>Top 10 paid games by estimated revenue</h3>
-            <p class="panel-sub">Click a game to open it in the explorer.</p>
+            <p class="panel-sub">Click a game for details.</p>
             <div id="kpi-top10"></div>
           </div>
           <div class="panel">
@@ -608,8 +697,75 @@
           </div>
           <div class="panel span-2">
             <h3>Share of paid revenue by price tier</h3>
-            <p class="panel-sub">Which launch prices earn the most of Steam's estimated revenue. Hover for game counts.</p>
+            <p class="panel-sub">Which launch prices earn the most.</p>
             <div id="kpi-tier"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------------------------------------------------------------- Models & what-if -->
+    <section id="dash-models" class="section dash">
+      <div class="container">
+        <div class="dash-head">
+          <div>
+            <p class="eyebrow">Models &amp; what-if</p>
+            <h2>What drives purchases and ratings?</h2>
+          </div>
+          <span class="source-badge" id="md-source">Loading data…</span>
+        </div>
+        <p class="dash-lede">Two models fitted on the current data. They refit after every refresh.</p>
+        <div class="findings">
+          <h3>Key findings</h3>
+          <ul id="md-findings"><li>Loading…</li></ul>
+        </div>
+
+        <div class="panel wi-panel">
+          <h3>What if a game had…</h3>
+          <div class="wi-grid">
+            <form class="wi-form" onsubmit="return false">
+              <div class="field">
+                <label for="wi-preset">Start from a game</label>
+                <select id="wi-preset"><option value="">Choose a top game</option></select>
+              </div>
+              <div class="wi-range"><label for="wi-price">Price</label><input type="range" id="wi-price" min="0" max="70" step="1" value="20"><output id="wi-price-v"></output></div>
+              <div class="wi-range"><label for="wi-rating">Positive reviews</label><input type="range" id="wi-rating" min="40" max="99" step="1" value="85"><output id="wi-rating-v"></output></div>
+              <div class="wi-range"><label for="wi-year">Release year</label><input type="range" id="wi-year" min="2000" max="2026" step="1" value="2022"><output id="wi-year-v"></output></div>
+              <div class="wi-range"><label for="wi-lang">Languages</label><input type="range" id="wi-lang" min="1" max="30" step="1" value="10"><output id="wi-lang-v"></output></div>
+              <div class="wi-checks">
+                <label><input type="checkbox" id="wi-multi" checked> Multiplayer</label>
+                <label><input type="checkbox" id="wi-mac"> Mac or Linux</label>
+                <label><input type="checkbox" id="wi-ach" checked> Achievements</label>
+              </div>
+              <fieldset class="wi-genres">
+                <legend>Genres</legend>
+                <label><input type="checkbox" value="Action" checked> Action</label>
+                <label><input type="checkbox" value="Adventure"> Adventure</label>
+                <label><input type="checkbox" value="Indie"> Indie</label>
+                <label><input type="checkbox" value="RPG"> RPG</label>
+                <label><input type="checkbox" value="Strategy"> Strategy</label>
+                <label><input type="checkbox" value="Simulation"> Simulation</label>
+                <label><input type="checkbox" value="Casual"> Casual</label>
+              </fieldset>
+            </form>
+            <ul class="kpi-row wi-out" aria-live="polite">
+              <li class="kpi"><p class="kpi-label">Predicted purchases</p><p class="kpi-value" id="wi-owners">…</p><p class="kpi-sub" id="wi-owners-range"></p></li>
+              <li class="kpi"><p class="kpi-label">Predicted revenue</p><p class="kpi-value" id="wi-revenue">…</p><p class="kpi-sub" id="wi-revenue-sub"></p></li>
+              <li class="kpi"><p class="kpi-label">Well rated</p><p class="kpi-value" id="wi-rated">…</p><p class="kpi-sub" id="wi-rated-sub"></p></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="panel-grid">
+          <div class="panel">
+            <h3>Model 1: what drives purchases</h3>
+            <p class="panel-sub" id="md-owners-fit">Linear regression on log(owners).</p>
+            <div class="fx" id="md-owners-fx"></div>
+          </div>
+          <div class="panel">
+            <h3>Model 2: what makes a game well rated</h3>
+            <p class="panel-sub" id="md-rating-fit">Logistic regression on 80%+ positive reviews.</p>
+            <div class="fx" id="md-rating-fx"></div>
           </div>
         </div>
       </div>
@@ -625,7 +781,7 @@
           </div>
           <span class="source-badge" id="ex-source">Loading data…</span>
         </div>
-        <p class="dash-lede">Look up any of the 990 games to see its estimated sales, price, reviews and rank. Filter, sort by any column, click a game for its details, or download what you see as CSV.</p>
+        <p class="dash-lede">All 990 games with their estimated sales, price and reviews.</p>
 
         <div class="filters" role="search">
           <div class="field">
@@ -698,7 +854,7 @@
           </div>
           <span class="source-badge" id="live-source">Loading…</span>
         </div>
-        <p class="dash-lede">Steam prices for the games in the study and how deep the discounts go, refreshed every few hours from Steam. Check it during Steam's seasonal sales.</p>
+        <p class="dash-lede">Current Steam prices and discounts, and the next seasonal sales.</p>
 
         <div class="sale-strip" id="live-sales" aria-label="Steam sale calendar"></div>
 
@@ -776,7 +932,7 @@
           </div>
           <span class="source-badge" id="mk-source">Loading data…</span>
         </div>
-        <p class="dash-lede">How Steam's market splits by genre, publisher and release year. Change the period or the measure to compare.</p>
+        <p class="dash-lede">How Steam's market splits by genre, publisher and release year.</p>
 
         <div class="filters">
           <div class="field">
@@ -806,18 +962,16 @@
         <div class="panel-grid">
           <div class="panel">
             <h3 id="mk-genre-title">Share by genre</h3>
-            <p class="panel-sub">Top 10 genres. Hover for game counts and median revenue.</p>
+            <p class="panel-sub">Top 10 genres.</p>
             <div id="mk-genre"></div>
           </div>
           <div class="panel">
             <h3 id="mk-pub-title">Top 10 publishers</h3>
-            <p class="panel-sub">Hover for share, game count and ratings.</p>
-            <div id="mk-pub"></div>
+                        <div id="mk-pub"></div>
           </div>
           <div class="panel">
             <h3 id="mk-year-title">By release year</h3>
-            <p class="panel-sub">When the games in the selection came out.</p>
-            <div id="mk-year"></div>
+                        <div id="mk-year"></div>
           </div>
           <div class="panel">
             <h3>Best-rated genres</h3>
@@ -839,7 +993,7 @@
           </div>
           <span class="source-badge" id="rv-source">Loading data…</span>
         </div>
-        <p class="dash-lede">Which of Steam's games are also sold on competing PC stores, how much of Steam's revenue that overlap puts at risk, and which Steam-only hits a rival would most want.</p>
+        <p class="dash-lede">Steam games also sold on rival PC stores, and the revenue that overlap puts at risk.</p>
 
         <div class="filters">
           <div class="field">
@@ -891,34 +1045,19 @@
       </div>
     </section>
 
-    <!-- ---------------------------------------------------------------- Still to come (teammate) -->
-    <!-- TEAMMATE: build each of these as its own <section id="dash-..." class="section dash">
-         above this block, with its script in assets/js/dash-<name>.js. Use SteamScope.loadGames()
-         and SSCharts.hbar() from data.js / charts.js. Remove its card here when it is live. -->
-    <section id="dash-more" class="section dash">
-      <div class="container">
-        <p class="eyebrow">In progress</p>
-        <h2>More SteamScope dashboards</h2>
-        <p class="dash-lede">These parts of the study are being built by another member of the team.</p>
-        <div class="todo-grid">
-          <div class="todo-card" id="todo-models">
-            <h3>Models &amp; what-if</h3>
-            <p>Regression models for rating and revenue, with a what-if calculator.</p>
-            <span class="tag">Coming soon</span>
-          </div>
-          <div class="todo-card" id="todo-method">
-            <h3>Methodology &amp; data dictionary</h3>
-            <p>Sources, cleaning rules, KPI definitions and every table and column in the model.</p>
-            <span class="tag">Coming soon</span>
-          </div>
-        </div>
-      </div>
-    </section>
 
       </div>
       </div>
     </div>
   </main>
+
+  <div class="gm-backdrop" id="gm" hidden>
+    <div class="gm" role="dialog" aria-modal="true" aria-labelledby="gm-title" tabindex="-1">
+      <button type="button" class="gm-close" id="gm-close" aria-label="Close">&times;</button>
+      <div id="gm-body"></div>
+    </div>
+  </div>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
 
   <footer class="site-footer">
     <div class="footer-inner">
@@ -927,8 +1066,6 @@
     </div>
   </footer>
 
-  <!-- To use an API that is not on this computer, set it before data.js:
-       <script>window.STEAMSCOPE_API_BASE = "https://your-api.example.com";</script> -->
   <script src="assets/js/site.js"></script>
   <script src="assets/js/projects.js"></script>
   <script src="assets/js/data.js"></script>
@@ -936,8 +1073,10 @@
   <script src="assets/js/dash-kpi.js"></script>
   <script src="assets/js/dash-explorer.js"></script>
   <script src="assets/js/dash-live.js"></script>
+  <script src="assets/js/dash-games.js"></script>
   <script src="assets/js/dash-market.js"></script>
   <script src="assets/js/dash-rivals.js"></script>
+  <script src="assets/js/dash-models.js"></script>
   <script src="assets/js/dash-start.js"></script>
 </body>
 </html>

@@ -88,6 +88,11 @@
     }).then(function (data) {
       data.games.forEach(function (g) {
         g.is_paid = Number(g.is_paid) === 1;
+        // Trust the two prices over Steam's rounded discount field when they disagree
+        if (g.price_usd > 0 && g.us_final != null && g.us_final <= g.price_usd) {
+          var d = Math.round((1 - g.us_final / g.price_usd) * 100);
+          if (Math.abs(d - (g.us_discount || 0)) > 1) g.us_discount = d;
+        }
         g.on_epic = Number(g.on_epic) === 1;
         if (!Array.isArray(g.genres)) g.genres = [];
         g.stores = Array.isArray(g.stores) ? g.stores.map(Number) : [1];

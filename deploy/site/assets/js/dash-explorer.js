@@ -107,7 +107,7 @@
         if (c.key === "name") td.title = g.name;
         tr.appendChild(td);
       });
-      var open = function () { showDetail(g); };
+      var open = function () { if (S.openGame) S.openGame(g.app_id); else showDetail(g); };
       tr.addEventListener("click", open);
       tr.addEventListener("keydown", function (e) { if (e.key === "Enter") open(); });
       els.body.appendChild(tr);
@@ -215,6 +215,7 @@
 
   S.explorer = {
     focus: function (id) {
+      if (S.openGame) { S.openGame(id); return; }
       var g = all.filter(function (x) { return x.app_id === id; })[0];
       if (!g) return;
       els.q.value = g.name; els.genre.value = ""; els.tier.value = ""; els.type.value = ""; els.pos.value = "";
@@ -223,6 +224,7 @@
       else root.scrollIntoView({ behavior: "smooth" });
     },
     search: function (q) {
+      if (S.gameSearch) { S.gameSearch(q); return; }
       els.q.value = q; els.genre.value = ""; els.tier.value = ""; els.type.value = ""; els.pos.value = "";
       state.page = 0;
       if (all.length) {
